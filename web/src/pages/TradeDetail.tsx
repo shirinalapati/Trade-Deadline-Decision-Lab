@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { useParams } from "react-router-dom";
+import { KeepLink as Link } from "../lib/nav";
 import { ContributionBars, DotPlot } from "../components/Charts";
 import { ExtLink, Section, Stat, VerdictBadge } from "../components/UI";
 import { useAssumptions } from "../lib/assumptions";

@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { Link } from "react-router-dom";
+import { KeepLink as Link } from "../lib/nav";
 import { ContributionBars } from "../components/Charts";
 import { VerdictBadge } from "../components/UI";
 import { useAssumptions } from "../lib/assumptions";

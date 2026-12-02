@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState, type ReactNode } from "react";
-import { useNavigate } from "react-router-dom";
+import { useKeepNavigate } from "../lib/nav";
 
 /* --------------------------------------------------------------------------------------
    Tooltip
@@ -62,7 +62,7 @@ export function Scatter(props: {
   zeroY?: boolean;
   height?: number;
 }) {
-  const nav = useNavigate();
+  const nav = useKeepNavigate();
   const tip = useTip();
   const W = 760, H = props.height ?? 430, m = { l: 62, r: 20, t: 16, b: 48 };
   const xs = props.points.map((p) => p.x), ys = props.points.map((p) => p.y);
@@ -162,7 +162,7 @@ export function Dumbbell(props: {
   rows: { id: string; label: string; a: number; b: number; highlight?: boolean; tip: ReactNode; href?: string }[];
   xLabel: string; aLabel: string; bLabel: string; fmt?: (v: number) => string;
 }) {
-  const nav = useNavigate();
+  const nav = useKeepNavigate();
   const tip = useTip();
   const rows = useMemo(() => [...props.rows].sort((p, q) => q.b - p.b), [props.rows]);
   const W = 760, rowH = 24, m = { l: 230, r: 20, t: 10, b: 42 };

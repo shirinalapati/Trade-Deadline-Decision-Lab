@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { KeepLink as Link } from "../lib/nav";
 import { Scatter } from "../components/Charts";
 import { ExtLink, Section, Stat, VerdictBadge } from "../components/UI";
 import { useAssumptions } from "../lib/assumptions";

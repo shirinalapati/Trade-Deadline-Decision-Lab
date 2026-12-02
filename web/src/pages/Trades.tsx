@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useKeepNavigate } from "../lib/nav";
 import { VerdictBadge } from "../components/UI";
 import { useAssumptions } from "../lib/assumptions";
 import { teamName, trades } from "../lib/data";
@@ -9,7 +9,7 @@ type SortKey = "date" | "buyer" | "seller" | "gap";
 
 export default function Trades() {
   const { result } = useAssumptions();
-  const nav = useNavigate();
+  const nav = useKeepNavigate();
   const [club, setClub] = useState("all");
   const [verdict, setVerdict] = useState("all");
   const [sort, setSort] = useState<SortKey>("gap");

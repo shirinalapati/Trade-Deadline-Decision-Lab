@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { useNavigate } from "react-router-dom";
+import { useKeepNavigate } from "../lib/nav";
 import { Slider, Stat, VerdictBadge } from "../components/UI";
 import { DEFAULTS, useAssumptions } from "../lib/assumptions";
 import { dataset, teamName, tradeById } from "../lib/data";
@@ -8,7 +8,7 @@ import { evaluateAll } from "../lib/model";
 
 export default function Assumptions() {
   const { a, set, reset, isDefault, result } = useAssumptions();
-  const nav = useNavigate();
+  const nav = useKeepNavigate();
   const base = useMemo(() => evaluateAll(dataset, DEFAULTS), []);
   const rows = useMemo(
     () => result.sides.map((s) => {
