@@ -1,0 +1,4995 @@
+[
+ {
+  "trade": "T01",
+  "player": "Tarik Skubal",
+  "id": 669373,
+  "from": "DET",
+  "to": "LAD",
+  "kind": "mlb",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 0.6176,
+   "central": 5.1998,
+   "high": 9.782
+  },
+  "notes": null,
+  "injury": "May 2026 elbow surgery; returned quickly",
+  "ilAtTrade": false,
+  "proj": {
+   "role": "SP",
+   "age": 29.0,
+   "rateFull": 4.4292,
+   "availability": 0.978,
+   "warPerSeason": 4.3319,
+   "seasons": {
+    "2026": {
+     "IP": 96.7,
+     "ERA": 2.79,
+     "FIP": 2.6,
+     "K%": 0.31,
+     "BB%": 0.037,
+     "bWAR": 2.69,
+     "WAR_used": 2.84,
+     "pace_per_162": 138.3
+    },
+    "2025": {
+     "IP": 195.3,
+     "ERA": 2.21,
+     "FIP": 2.44,
+     "K%": 0.322,
+     "BB%": 0.044,
+     "bWAR": 6.39,
+     "WAR_used": 6.28,
+     "pace_per_162": 195.3
+    },
+    "2024": {
+     "IP": 192.0,
+     "ERA": 2.39,
+     "FIP": 2.49,
+     "K%": 0.303,
+     "BB%": 0.046,
+     "bWAR": 6.66,
+     "WAR_used": 6.49,
+     "pace_per_162": 192.0
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 51,
+  "gamesMissed": 0,
+  "salary": 32.0,
+  "salaryShare": 1.0,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-02 (arbitration record $32M; FA after 2026)",
+  "preTradeLine": {
+   "G": 16,
+   "GS": 16,
+   "IP": 96.7,
+   "ERA": 2.79,
+   "FIP": 2.6,
+   "K%": 0.31,
+   "BB%": 0.037,
+   "HR": 10
+  },
+  "statcast": {
+   "PA": 372,
+   "wOBA": 0.272,
+   "xwOBA": 0.269,
+   "K%": 0.312,
+   "BB%": 0.038,
+   "Barrel%": 0.075,
+   "HardHit%": 0.362,
+   "GB%": 0.467,
+   "Whiff%": 0.327,
+   "pitches": 1432,
+   "FB_velo": 96.7
+  },
+  "rosWar": 1.3637,
+  "totalWar": 1.3637,
+  "retro": {
+   "war": 1.94,
+   "surplus": 11.6893
+  }
+ },
+ {
+  "trade": "T01",
+  "player": "Zyhir Hope",
+  "id": 814307,
+  "from": "LAD",
+  "to": "DET",
+  "kind": "prospect",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 65.0,
+   "central": 75.0,
+   "high": 90.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P1",
+  "top100": 25.0,
+  "orgRankOld": 5.0,
+  "orgRankNew": 2.0,
+  "rankSource": "MLB.com 2026-08-02 (LAD No. 5; MLB No. 25)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T01",
+  "player": "River Ryan",
+  "id": 689981,
+  "from": "LAD",
+  "to": "DET",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 20.0,
+   "central": 27.0,
+   "high": 33.5
+  },
+  "notes": "MLB debut 2024; prospect eligible",
+  "injury": "Triple-A IL (hamstring); 2024 Tommy John",
+  "ilAtTrade": true,
+  "tier": "P3",
+  "top100": 68.0,
+  "orgRankOld": 7.0,
+  "orgRankNew": 5.0,
+  "rankSource": "MLB.com 2026-08-02 (LAD No. 7; MLB No. 68)",
+  "retro": {
+   "war": 0.08,
+   "surplus": 0.6513
+  }
+ },
+ {
+  "trade": "T01",
+  "player": "Brady Smith",
+  "id": 806224,
+  "from": "LAD",
+  "to": "DET",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 3.0,
+   "central": 5.5,
+   "high": 8.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P5",
+  "top100": null,
+  "orgRankOld": 17.0,
+  "orgRankNew": 14.0,
+  "rankSource": "MLB.com 2026-08-02 (LAD No. 17)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T02",
+  "player": "Adley Rutschman",
+  "id": 668939,
+  "from": "BAL",
+  "to": "BOS",
+  "kind": "mlb",
+  "pos": "C",
+  "isPitcher": false,
+  "value": {
+   "low": 10.4019,
+   "central": 18.6626,
+   "high": 26.9234
+  },
+  "notes": "Baltimore also sent cash (amount not reported). MLBTR's post-deadline 2027 arbitration projection ($9.1M) is not used ex ante.",
+  "injury": "IL since Jul 20 (left wrist inflammation); expected back mid-August; third IL stint of 2026",
+  "ilAtTrade": true,
+  "proj": {
+   "role": "H",
+   "age": 28.0,
+   "rateFull": 2.6124,
+   "availability": 0.9358,
+   "warPerSeason": 2.4447,
+   "seasons": {
+    "2026": {
+     "PA": 284,
+     "bWAR": 1.95,
+     "wOBA": 0.3398,
+     "xwOBA": 0.3484,
+     "WAR_used": 2.05,
+     "pace_per_162": 403.2
+    },
+    "2025": {
+     "PA": 365,
+     "bWAR": 1.94,
+     "wOBA": 0.3049,
+     "xwOBA": 0.3261,
+     "WAR_used": 2.27,
+     "pace_per_162": 365.0
+    },
+    "2024": {
+     "PA": 638,
+     "bWAR": 3.14,
+     "wOBA": 0.3193,
+     "xwOBA": 0.3225,
+     "WAR_used": 3.23,
+     "pace_per_162": 638.0
+    }
+   }
+  },
+  "path": {
+   "2027": 2.4447
+  },
+  "gamesLeft": 51,
+  "gamesMissed": 13,
+  "salary": 7.25,
+  "salaryShare": 1.0,
+  "controlThrough": 2027,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "arb3"
+  },
+  "contractSource": "MLB.com 2026-08-03 (one more arbitration season; FA after 2027); B-Ref salary",
+  "preTradeLine": {
+   "G": 67,
+   "PA": 284,
+   "AVG": ".251",
+   "OBP": ".331",
+   "SLG": ".433",
+   "HR": 8,
+   "BB": 30,
+   "SO": 40
+  },
+  "statcast": {
+   "PA": 283,
+   "wOBA": 0.34,
+   "xwOBA": 0.348,
+   "K%": 0.141,
+   "BB%": 0.106,
+   "Barrel%": 0.071,
+   "HardHit%": 0.42,
+   "GB%": 0.387,
+   "Whiff%": 0.158,
+   "pitches": 1162
+  },
+  "rosWar": 0.5734,
+  "totalWar": 3.0181,
+  "retro": {
+   "war": 0.63,
+   "surplus": 4.8264
+  }
+ },
+ {
+  "trade": "T02",
+  "player": "Jake Rogers",
+  "id": 668670,
+  "from": "BAL",
+  "to": "BOS",
+  "kind": "mlb",
+  "pos": "C",
+  "isPitcher": false,
+  "value": {
+   "low": 0.2772,
+   "central": 0.8075,
+   "high": 1.3378
+  },
+  "notes": "Acquired by BAL from DET on Jul 30",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "H",
+   "age": 31.0,
+   "rateFull": 1.2019,
+   "availability": 0.4171,
+   "warPerSeason": 0.5013,
+   "seasons": {
+    "2026": {
+     "PA": 116,
+     "bWAR": 0.03,
+     "wOBA": 0.2574,
+     "xwOBA": 0.2649,
+     "WAR_used": 0.07,
+     "pace_per_162": 164.7
+    },
+    "2025": {
+     "PA": 142,
+     "bWAR": 0.2,
+     "wOBA": 0.2848,
+     "xwOBA": 0.2749,
+     "WAR_used": 0.14,
+     "pace_per_162": 142.0
+    },
+    "2024": {
+     "PA": 337,
+     "bWAR": 0.93,
+     "wOBA": 0.2737,
+     "xwOBA": 0.2999,
+     "WAR_used": 1.3,
+     "pace_per_162": 337.0
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 51,
+  "gamesMissed": 0,
+  "salary": 3.05,
+  "salaryShare": 1.0,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "Cot's via Wayback (research_contracts_2026.csv): final arbitration year, free agent after 2026; B-Ref salary",
+  "preTradeLine": {
+   "G": 37,
+   "PA": 116,
+   "AVG": ".163",
+   "OBP": ".270",
+   "SLG": ".296",
+   "HR": 3,
+   "BB": 14,
+   "SO": 33
+  },
+  "statcast": {
+   "PA": 115,
+   "wOBA": 0.257,
+   "xwOBA": 0.265,
+   "K%": 0.287,
+   "BB%": 0.122,
+   "Barrel%": 0.074,
+   "HardHit%": 0.397,
+   "GB%": 0.338,
+   "Whiff%": 0.284,
+   "pitches": 458
+  },
+  "rosWar": 0.1578,
+  "totalWar": 0.1578,
+  "retro": {
+   "war": 0.2,
+   "surplus": 1.302
+  }
+ },
+ {
+  "trade": "T02",
+  "player": "Carlos Narváez",
+  "id": 665966,
+  "from": "BOS",
+  "to": "BAL",
+  "kind": "mlb",
+  "pos": "C",
+  "isPitcher": false,
+  "value": {
+   "low": 18.5688,
+   "central": 28.3956,
+   "high": 38.2224
+  },
+  "notes": "2025 6th in AL ROY voting; .535 OPS in 2026",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "H",
+   "age": 27.0,
+   "rateFull": 1.4486,
+   "availability": 0.7367,
+   "warPerSeason": 1.0672,
+   "seasons": {
+    "2026": {
+     "PA": 197,
+     "bWAR": -0.31,
+     "wOBA": 0.2578,
+     "xwOBA": 0.2708,
+     "WAR_used": -0.2,
+     "pace_per_162": 279.7
+    },
+    "2025": {
+     "PA": 446,
+     "bWAR": 2.8,
+     "wOBA": 0.3222,
+     "xwOBA": 0.2957,
+     "WAR_used": 2.3,
+     "pace_per_162": 446.0
+    },
+    "2024": {
+     "PA": 15,
+     "bWAR": 0.11,
+     "pace_per_162": 15.0
+    }
+   }
+  },
+  "path": {
+   "2027": 1.0672,
+   "2028": 1.0672,
+   "2029": 1.0672,
+   "2030": 0.7725
+  },
+  "gamesLeft": 49,
+  "gamesMissed": 0,
+  "salary": 0.8,
+  "salaryShare": 1.0,
+  "controlThrough": 2030,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "pre",
+   "2028": "arb1",
+   "2029": "arb2",
+   "2030": "arb3"
+  },
+  "contractSource": "Cot's via Wayback (research_contracts_2026.csv); pre-arb 2027, arbitration 2028-30 (est.)",
+  "preTradeLine": {
+   "G": 62,
+   "PA": 197,
+   "AVG": ".187",
+   "OBP": ".260",
+   "SLG": ".275",
+   "HR": 3,
+   "BB": 14,
+   "SO": 66
+  },
+  "statcast": {
+   "PA": 192,
+   "wOBA": 0.258,
+   "xwOBA": 0.271,
+   "K%": 0.344,
+   "BB%": 0.073,
+   "Barrel%": 0.071,
+   "HardHit%": 0.381,
+   "GB%": 0.389,
+   "Whiff%": 0.34,
+   "pitches": 808
+  },
+  "rosWar": 0.3228,
+  "totalWar": 4.2969,
+  "retro": {
+   "war": -0.55,
+   "surplus": -6.3999
+  }
+ },
+ {
+  "trade": "T02",
+  "player": "Anthony Eyanson",
+  "id": 809254,
+  "from": "BOS",
+  "to": "BAL",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 28.0,
+   "central": 37.0,
+   "high": 45.0
+  },
+  "notes": "2025 3rd round; 1.32 ERA 94 K in 68.1 IP (A+/AA) in 2026",
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P2",
+  "top100": 49.0,
+  "orgRankOld": 2.0,
+  "orgRankNew": 1.0,
+  "rankSource": "MLB.com 2026-08-03 (BOS No. 2; MLB No. 49)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T02",
+  "player": "Kyson Witherspoon",
+  "id": 804817,
+  "from": "BOS",
+  "to": "BAL",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 5.0,
+   "central": 11.0,
+   "high": 15.0
+  },
+  "notes": "2025 No. 15 overall pick; preseason Top 100; 4.78 ERA at High-A",
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P4",
+  "top100": null,
+  "orgRankOld": 4.0,
+  "orgRankNew": 6.0,
+  "rankSource": "MLB.com 2026-08-03 (BOS No. 4)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T02",
+  "player": "Enddy Azocar",
+  "id": 821150,
+  "from": "BOS",
+  "to": "BAL",
+  "kind": "prospect",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 8.0,
+   "central": 16.0,
+   "high": 20.0
+  },
+  "notes": "19 years old; .885 OPS at High-A",
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P4",
+  "top100": null,
+  "orgRankOld": 5.0,
+  "orgRankNew": 7.0,
+  "rankSource": "MLB.com 2026-08-03 (BOS No. 5)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T02",
+  "player": "PTBNL (BOS to BAL)",
+  "id": null,
+  "from": "BOS",
+  "to": "BAL",
+  "kind": "fixed",
+  "pos": null,
+  "isPitcher": false,
+  "value": {
+   "low": 0.0,
+   "central": 0.5,
+   "high": 1.0
+  },
+  "notes": "Player to be named later or cash",
+  "injury": null,
+  "ilAtTrade": false,
+  "fixed": 0.5,
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T03",
+  "player": "Foster Griffin",
+  "id": 656492,
+  "from": "WSH",
+  "to": "CLE",
+  "kind": "mlb",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 4.6662,
+   "central": 7.379,
+   "high": 10.0917
+  },
+  "notes": "2026 All-Star; 3.06 ERA in 129.1 IP. Contract may include up to $1M in performance bonuses (terms unverified).",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "SP",
+   "age": 30.0,
+   "rateFull": 2.6693,
+   "availability": 1.0802,
+   "warPerSeason": 2.8833,
+   "seasons": {
+    "2026": {
+     "IP": 129.3,
+     "ERA": 3.06,
+     "FIP": 4.09,
+     "K%": 0.221,
+     "BB%": 0.057,
+     "bWAR": 3.34,
+     "WAR_used": 2.6,
+     "pace_per_162": 183.6
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 49,
+  "gamesMissed": 0,
+  "salary": 5.5,
+  "salaryShare": 1.0,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-04 (one-year deal; FA after 2026); B-Ref salary",
+  "preTradeLine": {
+   "G": 22,
+   "GS": 22,
+   "IP": 129.3,
+   "ERA": 3.06,
+   "FIP": 4.09,
+   "K%": 0.221,
+   "BB%": 0.057,
+   "HR": 19
+  },
+  "statcast": {
+   "PA": 520,
+   "wOBA": 0.303,
+   "xwOBA": 0.313,
+   "K%": 0.221,
+   "BB%": 0.058,
+   "Barrel%": 0.092,
+   "HardHit%": 0.376,
+   "GB%": 0.465,
+   "Whiff%": 0.244,
+   "pitches": 2056,
+   "FB_velo": 91.4
+  },
+  "rosWar": 0.8074,
+  "totalWar": 0.8074,
+  "retro": {
+   "war": -0.07,
+   "surplus": -2.4754
+  }
+ },
+ {
+  "trade": "T03",
+  "player": "Will Dion",
+  "id": 702021,
+  "from": "CLE",
+  "to": "WSH",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 0.2,
+   "central": 1.0,
+   "high": 1.5
+  },
+  "notes": "MLB debut 2026 (4.58 ERA in 12 games)",
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P7",
+  "top100": null,
+  "orgRankOld": null,
+  "orgRankNew": null,
+  "rankSource": "MLB.com 2026-08-04 (unranked)",
+  "retro": {
+   "war": 0.72,
+   "surplus": 7.8241
+  }
+ },
+ {
+  "trade": "T03",
+  "player": "Josh Hartle",
+  "id": 691776,
+  "from": "CLE",
+  "to": "WSH",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 1.5,
+   "central": 3.5,
+   "high": 5.0
+  },
+  "notes": "3.86 ERA in 19 starts at Double-A",
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P6",
+  "top100": null,
+  "orgRankOld": 25.0,
+  "orgRankNew": 29.0,
+  "rankSource": "MLB.com 2026-08-04 (CLE No. 25)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T03",
+  "player": "Nick Mitchell",
+  "id": 814455,
+  "from": "CLE",
+  "to": "WSH",
+  "kind": "prospect",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 0.3,
+   "central": 1.2,
+   "high": 2.0
+  },
+  "notes": ".718 OPS at Double-A",
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P7",
+  "top100": null,
+  "orgRankOld": null,
+  "orgRankNew": null,
+  "rankSource": "MLB.com 2026-08-04 (unranked)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T03",
+  "player": "Kendeglys Virguez",
+  "id": 802068,
+  "from": "CLE",
+  "to": "WSH",
+  "kind": "prospect",
+  "pos": "RP",
+  "isPitcher": true,
+  "value": {
+   "low": 0.2,
+   "central": 1.0,
+   "high": 1.5
+  },
+  "notes": "4.13 ERA in relief at AA/A+",
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P7",
+  "top100": null,
+  "orgRankOld": null,
+  "orgRankNew": null,
+  "rankSource": "MLB.com 2026-08-04 (unranked)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T04",
+  "player": "Luis García Jr.",
+  "id": 671277,
+  "from": "WSH",
+  "to": "NYY",
+  "kind": "mlb",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 8.1794,
+   "central": 15.2728,
+   "high": 22.3663
+  },
+  "notes": "23 HR .560 SLG at trade",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "H",
+   "age": 26.0,
+   "rateFull": 2.0495,
+   "availability": 0.8918,
+   "warPerSeason": 1.8278,
+   "seasons": {
+    "2026": {
+     "PA": 374,
+     "bWAR": 2.17,
+     "wOBA": 0.379,
+     "xwOBA": 0.3555,
+     "WAR_used": 1.8,
+     "pace_per_162": 535.1
+    },
+    "2025": {
+     "PA": 526,
+     "bWAR": 0.35,
+     "wOBA": 0.3109,
+     "xwOBA": 0.3396,
+     "WAR_used": 0.99,
+     "pace_per_162": 526.0
+    },
+    "2024": {
+     "PA": 528,
+     "bWAR": 2.15,
+     "wOBA": 0.3342,
+     "xwOBA": 0.3354,
+     "WAR_used": 2.18,
+     "pace_per_162": 528.0
+    }
+   }
+  },
+  "path": {
+   "2027": 2.0062
+  },
+  "gamesLeft": 50,
+  "gamesMissed": 0,
+  "salary": 6.875,
+  "salaryShare": 1.0,
+  "controlThrough": 2027,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "arb4"
+  },
+  "contractSource": "MLB.com 2026-08-02 (club control through 2027); Super Two, final (4th) arbitration year in 2027 per Cot's",
+  "preTradeLine": {
+   "G": 104,
+   "PA": 374,
+   "AVG": ".283",
+   "OBP": ".313",
+   "SLG": ".560",
+   "HR": 23,
+   "BB": 16,
+   "SO": 61
+  },
+  "statcast": {
+   "PA": 371,
+   "wOBA": 0.379,
+   "xwOBA": 0.356,
+   "K%": 0.164,
+   "BB%": 0.043,
+   "Barrel%": 0.125,
+   "HardHit%": 0.458,
+   "GB%": 0.438,
+   "Whiff%": 0.195,
+   "pitches": 1341
+  },
+  "rosWar": 0.5641,
+  "totalWar": 2.5704,
+  "retro": {
+   "war": 0.6,
+   "surplus": 4.5632
+  }
+ },
+ {
+  "trade": "T04",
+  "player": "Jake Bird",
+  "id": 656234,
+  "from": "NYY",
+  "to": "WSH",
+  "kind": "mlb",
+  "pos": "RP",
+  "isPitcher": true,
+  "value": {
+   "low": 0.5697,
+   "central": 1.5175,
+   "high": 2.4492
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "RP",
+   "age": 30.0,
+   "rateFull": 0.3996,
+   "availability": 0.7802,
+   "warPerSeason": 0.3118,
+   "seasons": {
+    "2026": {
+     "IP": 30.3,
+     "ERA": 5.93,
+     "FIP": 4.35,
+     "K%": 0.223,
+     "BB%": 0.079,
+     "bWAR": -0.41,
+     "WAR_used": -0.2,
+     "pace_per_162": 43.4
+    },
+    "2025": {
+     "IP": 110.7,
+     "ERA": 5.53,
+     "FIP": 3.91,
+     "K%": 0.266,
+     "BB%": 0.101,
+     "bWAR": -0.06,
+     "WAR_used": 1.07,
+     "pace_per_162": 55.3
+    },
+    "2024": {
+     "IP": 40.0,
+     "ERA": 4.5,
+     "FIP": 5.41,
+     "K%": 0.168,
+     "BB%": 0.135,
+     "bWAR": 0.39,
+     "WAR_used": 0.14,
+     "pace_per_162": 40.0
+    }
+   }
+  },
+  "path": {
+   "2027": 0.1991,
+   "2028": 0.0864
+  },
+  "gamesLeft": 50,
+  "gamesMissed": 0,
+  "salary": 0.975,
+  "salaryShare": 1.0,
+  "controlThrough": 2028,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "arb2",
+   "2028": "arb3"
+  },
+  "contractSource": "Cot's via Wayback (research_contracts_2026.csv); 3.051 service entering 2026",
+  "preTradeLine": {
+   "G": 36,
+   "GS": 0,
+   "IP": 30.3,
+   "ERA": 5.93,
+   "FIP": 4.35,
+   "K%": 0.223,
+   "BB%": 0.079,
+   "HR": 4
+  },
+  "statcast": {
+   "PA": 139,
+   "wOBA": 0.374,
+   "xwOBA": 0.34,
+   "K%": 0.223,
+   "BB%": 0.079,
+   "Barrel%": 0.098,
+   "HardHit%": 0.38,
+   "GB%": 0.435,
+   "Whiff%": 0.268,
+   "pitches": 545,
+   "FB_velo": 94.5
+  },
+  "rosWar": 0.0962,
+  "totalWar": 0.3817,
+  "retro": {
+   "war": 0.11,
+   "surplus": 0.9183
+  }
+ },
+ {
+  "trade": "T04",
+  "player": "Jack Cebert",
+  "id": 701411,
+  "from": "NYY",
+  "to": "WSH",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 3.0,
+   "central": 5.5,
+   "high": 8.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P5",
+  "top100": null,
+  "orgRankOld": 14.0,
+  "orgRankNew": 14.0,
+  "rankSource": "MLB.com 2026-08-02 (NYY No. 14)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T04",
+  "player": "Ben Grable",
+  "id": 695066,
+  "from": "NYY",
+  "to": "WSH",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 1.5,
+   "central": 3.5,
+   "high": 5.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P6",
+  "top100": null,
+  "orgRankOld": 25.0,
+  "orgRankNew": 26.0,
+  "rankSource": "MLB.com 2026-08-02 (NYY No. 25)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T04",
+  "player": "Yovanny Cruz",
+  "id": 672442,
+  "from": "NYY",
+  "to": "WSH",
+  "kind": "prospect",
+  "pos": "RP",
+  "isPitcher": true,
+  "value": {
+   "low": 1.5,
+   "central": 3.5,
+   "high": 5.0
+  },
+  "notes": "Age 26; MLB debut May 2026",
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P6",
+  "top100": null,
+  "orgRankOld": null,
+  "orgRankNew": 30.0,
+  "rankSource": "MLB.com 2026-08-02 (WSH No. 30 after trade)",
+  "retro": {
+   "war": -0.38,
+   "surplus": -4.5007
+  }
+ },
+ {
+  "trade": "T05",
+  "player": "Connelly Early",
+  "id": 813349,
+  "from": "BOS",
+  "to": "WSH",
+  "kind": "mlb",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 52.8158,
+   "central": 77.4957,
+   "high": 102.1756
+  },
+  "notes": "3.44 ERA in 17 starts",
+  "injury": "IL with left arm inflammation; expected back in August",
+  "ilAtTrade": true,
+  "proj": {
+   "role": "SP",
+   "age": 24.0,
+   "rateFull": 2.0147,
+   "availability": 0.8221,
+   "warPerSeason": 1.6563,
+   "seasons": {
+    "2026": {
+     "IP": 91.7,
+     "ERA": 3.44,
+     "FIP": 4.6,
+     "K%": 0.238,
+     "BB%": 0.087,
+     "bWAR": 1.7,
+     "WAR_used": 0.9,
+     "pace_per_162": 139.8
+    },
+    "2025": {
+     "IP": 19.3,
+     "ERA": 2.33,
+     "FIP": 0.9,
+     "K%": 0.367,
+     "BB%": 0.051,
+     "bWAR": 0.58,
+     "WAR_used": 0.78,
+     "pace_per_162": 19.3
+    }
+   }
+  },
+  "path": {
+   "2027": 1.8207,
+   "2028": 1.9851,
+   "2029": 2.1495,
+   "2030": 2.1495,
+   "2031": 2.1495
+  },
+  "gamesLeft": 58,
+  "gamesMissed": 12,
+  "salary": 0.79,
+  "salaryShare": 1.0,
+  "controlThrough": 2031,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "pre",
+   "2028": "pre",
+   "2029": "arb1",
+   "2030": "arb2",
+   "2031": "arb3"
+  },
+  "contractSource": "MLB.com 2026-07-26 (control through 2031; arbitration from 2029)",
+  "preTradeLine": {
+   "G": 17,
+   "GS": 17,
+   "IP": 91.7,
+   "ERA": 3.44,
+   "FIP": 4.6,
+   "K%": 0.238,
+   "BB%": 0.087,
+   "HR": 15
+  },
+  "statcast": {
+   "PA": 387,
+   "wOBA": 0.324,
+   "xwOBA": 0.322,
+   "K%": 0.24,
+   "BB%": 0.088,
+   "Barrel%": 0.106,
+   "HardHit%": 0.409,
+   "GB%": 0.441,
+   "Whiff%": 0.237,
+   "pitches": 1529,
+   "FB_velo": 93.4
+  },
+  "rosWar": 0.4703,
+  "totalWar": 10.7247,
+  "retro": {
+   "war": 0.21,
+   "surplus": 2.0713
+  }
+ },
+ {
+  "trade": "T05",
+  "player": "Curtis Mead",
+  "id": 678554,
+  "from": "WSH",
+  "to": "BOS",
+  "kind": "mlb",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 28.4171,
+   "central": 42.4847,
+   "high": 56.5523
+  },
+  "notes": "xwOBA .359 (85th percentile) per article",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "H",
+   "age": 25.0,
+   "rateFull": 1.3991,
+   "availability": 0.8309,
+   "warPerSeason": 1.1625,
+   "seasons": {
+    "2026": {
+     "PA": 327,
+     "bWAR": 1.84,
+     "wOBA": 0.3754,
+     "xwOBA": 0.3585,
+     "WAR_used": 1.61,
+     "pace_per_162": 498.5
+    },
+    "2025": {
+     "PA": 264,
+     "bWAR": -0.21,
+     "wOBA": 0.2846,
+     "xwOBA": 0.2908,
+     "WAR_used": -0.14,
+     "pace_per_162": 264.0
+    },
+    "2024": {
+     "PA": 132,
+     "bWAR": -0.49,
+     "wOBA": 0.2617,
+     "xwOBA": 0.2858,
+     "WAR_used": -0.35,
+     "pace_per_162": 132.0
+    }
+   }
+  },
+  "path": {
+   "2027": 1.3287,
+   "2028": 1.4949,
+   "2029": 1.4949,
+   "2030": 1.4949
+  },
+  "gamesLeft": 60,
+  "gamesMissed": 0,
+  "salary": 0.78,
+  "salaryShare": 1.0,
+  "controlThrough": 2030,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "pre",
+   "2028": "arb1",
+   "2029": "arb2",
+   "2030": "arb3"
+  },
+  "contractSource": "MLB.com 2026-07-26 (not FA-eligible until 2031)",
+  "preTradeLine": {
+   "G": 86,
+   "PA": 322,
+   "AVG": ".256",
+   "OBP": ".351",
+   "SLG": ".505",
+   "HR": 17,
+   "BB": 37,
+   "SO": 62
+  },
+  "statcast": {
+   "PA": 319,
+   "wOBA": 0.375,
+   "xwOBA": 0.358,
+   "K%": 0.194,
+   "BB%": 0.116,
+   "Barrel%": 0.11,
+   "HardHit%": 0.425,
+   "GB%": 0.37,
+   "Whiff%": 0.179,
+   "pitches": 1376
+  },
+  "rosWar": 0.4306,
+  "totalWar": 6.2438,
+  "retro": {
+   "war": 0.13,
+   "surplus": 1.1753
+  }
+ },
+ {
+  "trade": "T06",
+  "player": "Marcelo Mayer",
+  "id": 691785,
+  "from": "BOS",
+  "to": "SF",
+  "kind": "mlb",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 10.8131,
+   "central": 17.4739,
+   "high": 24.1346
+  },
+  "notes": "Former No. 4 overall pick (2021)",
+  "injury": "IL since late June (left ulna bone stress reaction)",
+  "ilAtTrade": true,
+  "proj": {
+   "role": "H",
+   "age": 23.0,
+   "rateFull": 0.5471,
+   "availability": 0.5395,
+   "warPerSeason": 0.2952,
+   "seasons": {
+    "2026": {
+     "PA": 228,
+     "bWAR": -0.05,
+     "wOBA": 0.2819,
+     "xwOBA": 0.2603,
+     "WAR_used": -0.26,
+     "pace_per_162": 323.7
+    },
+    "2025": {
+     "PA": 136,
+     "bWAR": 0.28,
+     "wOBA": 0.2978,
+     "xwOBA": 0.2637,
+     "WAR_used": 0.08,
+     "pace_per_162": 136.0
+    }
+   }
+  },
+  "path": {
+   "2027": 0.4031,
+   "2028": 0.511,
+   "2029": 0.6189,
+   "2030": 0.7268,
+   "2031": 0.7268
+  },
+  "gamesLeft": 50,
+  "gamesMissed": 25,
+  "salary": 0.78,
+  "salaryShare": 1.0,
+  "controlThrough": 2031,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "pre",
+   "2028": "pre",
+   "2029": "arb1",
+   "2030": "arb2",
+   "2031": "arb3"
+  },
+  "contractSource": "Control estimate (debuted 2025)",
+  "preTradeLine": {
+   "G": 70,
+   "PA": 228,
+   "AVG": ".220",
+   "OBP": ".282",
+   "SLG": ".312",
+   "HR": 3,
+   "BB": 16,
+   "SO": 44
+  },
+  "statcast": {
+   "PA": 227,
+   "wOBA": 0.282,
+   "xwOBA": 0.26,
+   "K%": 0.194,
+   "BB%": 0.07,
+   "Barrel%": 0.061,
+   "HardHit%": 0.36,
+   "GB%": 0.518,
+   "Whiff%": 0.265,
+   "pitches": 836
+  },
+  "rosWar": 0.0456,
+  "totalWar": 3.0322,
+  "retro": {
+   "war": -0.07,
+   "surplus": -1.0239
+  }
+ },
+ {
+  "trade": "T06",
+  "player": "Erik Miller",
+  "id": 669062,
+  "from": "SF",
+  "to": "BOS",
+  "kind": "mlb",
+  "pos": "RP",
+  "isPitcher": true,
+  "value": {
+   "low": 6.0955,
+   "central": 10.4158,
+   "high": 14.7361
+  },
+  "notes": "15.7% walk rate; 31.7% strikeout rate",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "RP",
+   "age": 28.0,
+   "rateFull": 0.8806,
+   "availability": 0.7402,
+   "warPerSeason": 0.6519,
+   "seasons": {
+    "2026": {
+     "IP": 32.7,
+     "ERA": 2.76,
+     "FIP": 3.34,
+     "K%": 0.317,
+     "BB%": 0.155,
+     "bWAR": 0.73,
+     "WAR_used": 0.57,
+     "pace_per_162": 46.4
+    },
+    "2025": {
+     "IP": 30.0,
+     "ERA": 1.5,
+     "FIP": 3.96,
+     "K%": 0.172,
+     "BB%": 0.156,
+     "bWAR": 1.61,
+     "WAR_used": 1.14,
+     "pace_per_162": 30.0
+    },
+    "2024": {
+     "IP": 67.3,
+     "ERA": 3.88,
+     "FIP": 3.66,
+     "K%": 0.306,
+     "BB%": 0.134,
+     "bWAR": 0.42,
+     "WAR_used": 0.59,
+     "pace_per_162": 67.3
+    }
+   }
+  },
+  "path": {
+   "2027": 0.6519,
+   "2028": 0.6519,
+   "2029": 0.5449
+  },
+  "gamesLeft": 51,
+  "gamesMissed": 0,
+  "salary": 0.81,
+  "salaryShare": 1.0,
+  "controlThrough": 2029,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "arb1",
+   "2028": "arb2",
+   "2029": "arb3"
+  },
+  "contractSource": "Cot's via Wayback (research_contracts_2026.csv); arbitration-eligible 2027-29",
+  "preTradeLine": {
+   "G": 38,
+   "GS": 0,
+   "IP": 32.7,
+   "ERA": 2.76,
+   "FIP": 3.34,
+   "K%": 0.317,
+   "BB%": 0.155,
+   "HR": 2
+  },
+  "statcast": {
+   "PA": 138,
+   "wOBA": 0.29,
+   "xwOBA": 0.279,
+   "K%": 0.326,
+   "BB%": 0.145,
+   "Barrel%": 0.068,
+   "HardHit%": 0.274,
+   "GB%": 0.534,
+   "Whiff%": 0.345,
+   "pitches": 644,
+   "FB_velo": 96.9
+  },
+  "rosWar": 0.2052,
+  "totalWar": 2.0539,
+  "retro": {
+   "war": 0.12,
+   "surplus": 1.1041
+  }
+ },
+ {
+  "trade": "T06",
+  "player": "Carlos Gutierrez",
+  "id": 806872,
+  "from": "SF",
+  "to": "BOS",
+  "kind": "prospect",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 4.0,
+   "central": 7.0,
+   "high": 9.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P5",
+  "top100": null,
+  "orgRankOld": null,
+  "orgRankNew": 14.0,
+  "rankSource": "MLB.com 2026-08-04 (BOS No. 14 after trade)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T07",
+  "player": "Clay Holmes",
+  "id": 605280,
+  "from": "NYM",
+  "to": "CHC",
+  "kind": "mlb",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": -0.8343,
+   "central": 0.5277,
+   "high": 1.8897
+  },
+  "notes": "Option asymmetry: he keeps it only if he pitches poorly",
+  "injury": "IL since May 15 (fractured right fibula); on rehab assignment",
+  "ilAtTrade": true,
+  "proj": {
+   "role": "SP",
+   "age": 33.0,
+   "rateFull": 2.3537,
+   "availability": 0.6065,
+   "warPerSeason": 1.4276,
+   "seasons": {
+    "2026": {
+     "IP": 52.7,
+     "ERA": 2.39,
+     "FIP": 3.21,
+     "K%": 0.209,
+     "BB%": 0.084,
+     "bWAR": 1.77,
+     "WAR_used": 1.45,
+     "pace_per_162": 74.8
+    },
+    "2025": {
+     "IP": 165.7,
+     "ERA": 3.53,
+     "FIP": 4.1,
+     "K%": 0.182,
+     "BB%": 0.093,
+     "bWAR": 2.14,
+     "WAR_used": 1.76,
+     "pace_per_162": 165.7
+    },
+    "2024": {
+     "IP": 63.0,
+     "ERA": 3.14,
+     "FIP": 3.02,
+     "K%": 0.251,
+     "BB%": 0.081,
+     "bWAR": 0.62,
+     "WAR_used": 0.94,
+     "pace_per_162": 63.0
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 50,
+  "gamesMissed": 4,
+  "salary": 13.0,
+  "salaryShare": 1.0,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-03 ($12M 2027 option he is near-certain to decline); B-Ref salary",
+  "preTradeLine": {
+   "G": 9,
+   "GS": 9,
+   "IP": 52.7,
+   "ERA": 2.39,
+   "FIP": 3.21,
+   "K%": 0.209,
+   "BB%": 0.084,
+   "HR": 3
+  },
+  "statcast": {
+   "PA": 215,
+   "wOBA": 0.265,
+   "xwOBA": 0.308,
+   "K%": 0.209,
+   "BB%": 0.084,
+   "Barrel%": 0.053,
+   "HardHit%": 0.44,
+   "GB%": 0.553,
+   "Whiff%": 0.219,
+   "pitches": 828,
+   "FB_velo": 93.7
+  },
+  "rosWar": 0.4054,
+  "totalWar": 0.4054,
+  "retro": {
+   "war": 0.2,
+   "surplus": -1.7579
+  }
+ },
+ {
+  "trade": "T07",
+  "player": "Tyrone Taylor",
+  "id": 621438,
+  "from": "NYM",
+  "to": "CHC",
+  "kind": "mlb",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 1.6154,
+   "central": 2.8103,
+   "high": 4.0052
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "H",
+   "age": 32.0,
+   "rateFull": 2.3517,
+   "availability": 0.49,
+   "warPerSeason": 1.1523,
+   "seasons": {
+    "2026": {
+     "PA": 159,
+     "bWAR": 0.81,
+     "wOBA": 0.3432,
+     "xwOBA": 0.3089,
+     "WAR_used": 0.58,
+     "pace_per_162": 225.8
+    },
+    "2025": {
+     "PA": 341,
+     "bWAR": 0.99,
+     "wOBA": 0.273,
+     "xwOBA": 0.299,
+     "WAR_used": 1.37,
+     "pace_per_162": 341.0
+    },
+    "2024": {
+     "PA": 345,
+     "bWAR": 1.98,
+     "wOBA": 0.321,
+     "xwOBA": 0.3056,
+     "WAR_used": 1.75,
+     "pace_per_162": 345.0
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 50,
+  "gamesMissed": 0,
+  "salary": 3.8,
+  "salaryShare": 1.0,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-03 (FA after 2026); B-Ref salary",
+  "preTradeLine": {
+   "G": 67,
+   "PA": 159,
+   "AVG": ".241",
+   "OBP": ".290",
+   "SLG": ".503",
+   "HR": 10,
+   "BB": 9,
+   "SO": 31
+  },
+  "statcast": {
+   "PA": 155,
+   "wOBA": 0.343,
+   "xwOBA": 0.309,
+   "K%": 0.2,
+   "BB%": 0.058,
+   "Barrel%": 0.119,
+   "HardHit%": 0.364,
+   "GB%": 0.364,
+   "Whiff%": 0.24,
+   "pitches": 599
+  },
+  "rosWar": 0.3556,
+  "totalWar": 0.3556,
+  "retro": {
+   "war": 0.87,
+   "surplus": 8.5754
+  }
+ },
+ {
+  "trade": "T07",
+  "player": "Jefferson Rojas",
+  "id": 800473,
+  "from": "CHC",
+  "to": "NYM",
+  "kind": "prospect",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 28.0,
+   "central": 36.0,
+   "high": 45.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P3",
+  "top100": 63.0,
+  "orgRankOld": 2.0,
+  "orgRankNew": 1.0,
+  "rankSource": "MLB.com 2026-08-03 (CHC No. 2; MLB No. 63)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T08",
+  "player": "Luis Castillo",
+  "id": 622491,
+  "from": "SEA",
+  "to": "CWS",
+  "kind": "mlb",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": -19.6424,
+   "central": -16.0071,
+   "high": -12.3718
+  },
+  "notes": "5.06 ERA; 19.4% K rate (career low)",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "SP",
+   "age": 33.0,
+   "rateFull": 1.2008,
+   "availability": 0.9488,
+   "warPerSeason": 1.1393,
+   "seasons": {
+    "2026": {
+     "IP": 99.7,
+     "ERA": 5.06,
+     "FIP": 4.57,
+     "K%": 0.194,
+     "BB%": 0.072,
+     "bWAR": -0.57,
+     "WAR_used": -0.04,
+     "pace_per_162": 143.7
+    },
+    "2025": {
+     "IP": 180.7,
+     "ERA": 3.54,
+     "FIP": 3.87,
+     "K%": 0.217,
+     "BB%": 0.062,
+     "bWAR": 2.25,
+     "WAR_used": 1.85,
+     "pace_per_162": 180.7
+    },
+    "2024": {
+     "IP": 175.3,
+     "ERA": 3.64,
+     "FIP": 3.91,
+     "K%": 0.243,
+     "BB%": 0.065,
+     "bWAR": 1.92,
+     "WAR_used": 1.45,
+     "pace_per_162": 175.3
+    }
+   }
+  },
+  "path": {
+   "2027": 0.7598
+  },
+  "gamesLeft": 53,
+  "gamesMissed": 0,
+  "salary": 22.75,
+  "salaryShare": 1.0,
+  "controlThrough": 2027,
+  "futureSalaries": {
+   "2027": 22.75
+  },
+  "futureStatus": {},
+  "contractSource": "Cot's via Wayback (research_contracts_2026.csv); MLB.com reported $24.15M; $25M 2028 vesting option (180 IP in 2027)",
+  "preTradeLine": {
+   "G": 20,
+   "GS": 17,
+   "IP": 99.7,
+   "ERA": 5.06,
+   "FIP": 4.57,
+   "K%": 0.194,
+   "BB%": 0.072,
+   "HR": 16
+  },
+  "statcast": {
+   "PA": 438,
+   "wOBA": 0.354,
+   "xwOBA": 0.337,
+   "K%": 0.196,
+   "BB%": 0.071,
+   "Barrel%": 0.097,
+   "HardHit%": 0.417,
+   "GB%": 0.376,
+   "Whiff%": 0.232,
+   "pitches": 1768,
+   "FB_velo": 95.3
+  },
+  "rosWar": 0.3727,
+  "totalWar": 1.1325,
+  "retro": {
+   "war": -0.92,
+   "surplus": -18.0292
+  }
+ },
+ {
+  "trade": "T08",
+  "player": "Seranthony Domínguez",
+  "id": 622554,
+  "from": "CWS",
+  "to": "SEA",
+  "kind": "mlb",
+  "pos": "RP",
+  "isPitcher": true,
+  "value": {
+   "low": -9.2228,
+   "central": -7.5557,
+   "high": -5.8886
+  },
+  "notes": "White Sox sent cash to cover his salary (modelled as a separate cash asset)",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "RP",
+   "age": 31.0,
+   "rateFull": 0.5171,
+   "availability": 0.9717,
+   "warPerSeason": 0.5024,
+   "seasons": {
+    "2026": {
+     "IP": 37.3,
+     "ERA": 4.1,
+     "FIP": 4.78,
+     "K%": 0.278,
+     "BB%": 0.142,
+     "bWAR": 0.41,
+     "WAR_used": 0.34,
+     "pace_per_162": 55.3
+    },
+    "2025": {
+     "IP": 125.3,
+     "ERA": 3.16,
+     "FIP": 3.46,
+     "K%": 0.303,
+     "BB%": 0.138,
+     "bWAR": 0.52,
+     "WAR_used": 0.92,
+     "pace_per_162": 62.7
+    },
+    "2024": {
+     "IP": 117.3,
+     "ERA": 4.45,
+     "FIP": 4.68,
+     "K%": 0.267,
+     "BB%": 0.082,
+     "bWAR": 0.18,
+     "WAR_used": 0.09,
+     "pace_per_162": 58.7
+    }
+   }
+  },
+  "path": {
+   "2027": 0.3621
+  },
+  "gamesLeft": 51,
+  "gamesMissed": 0,
+  "salary": 7.0,
+  "salaryShare": 1.0,
+  "controlThrough": 2027,
+  "futureSalaries": {
+   "2027": 12.0
+  },
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-01 ($7M 2026; $10M 2027; $2M buyout on 2028 mutual option)",
+  "preTradeLine": {
+   "G": 42,
+   "GS": 0,
+   "IP": 37.3,
+   "ERA": 4.1,
+   "FIP": 4.78,
+   "K%": 0.278,
+   "BB%": 0.142,
+   "HR": 6
+  },
+  "statcast": {
+   "PA": 158,
+   "wOBA": 0.318,
+   "xwOBA": 0.332,
+   "K%": 0.285,
+   "BB%": 0.133,
+   "Barrel%": 0.098,
+   "HardHit%": 0.37,
+   "GB%": 0.402,
+   "Whiff%": 0.294,
+   "pitches": 713,
+   "FB_velo": 97.3
+  },
+  "rosWar": 0.1582,
+  "totalWar": 0.5203,
+  "retro": {
+   "war": 0.58,
+   "surplus": 3.2972
+  }
+ },
+ {
+  "trade": "T08",
+  "player": "Boston Smith",
+  "id": 695722,
+  "from": "CWS",
+  "to": "SEA",
+  "kind": "prospect",
+  "pos": "C",
+  "isPitcher": false,
+  "value": {
+   "low": 4.0,
+   "central": 7.0,
+   "high": 9.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P5",
+  "top100": null,
+  "orgRankOld": 15.0,
+  "orgRankNew": 14.0,
+  "rankSource": "MLB.com 2026-08-01 (CHW No. 15)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T08",
+  "player": "Nolan Jones",
+  "id": 666134,
+  "from": "CWS",
+  "to": "SEA",
+  "kind": "fixed",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 0.0,
+   "central": 0.5,
+   "high": 1.0
+  },
+  "notes": "Minor League outfielder at trade; $2M 2026 salary (off 40-man)",
+  "injury": null,
+  "ilAtTrade": false,
+  "fixed": 0.5,
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T08",
+  "player": "Cash (covers Domínguez salary)",
+  "id": null,
+  "from": "CWS",
+  "to": "SEA",
+  "kind": "cash",
+  "pos": null,
+  "isPitcher": false,
+  "value": {
+   "low": 13.4,
+   "central": 13.4,
+   "high": 13.4
+  },
+  "notes": "Amount not reported; modelled as the rest of 2026 salary + 2027 salary + $2M buyout (discounted). MLB.com: Seattle received money to account for Domínguez",
+  "injury": null,
+  "ilAtTrade": false,
+  "fixed": 13.4,
+  "retro": {
+   "war": 0.0,
+   "surplus": 13.4
+  }
+ },
+ {
+  "trade": "T09",
+  "player": "José Soriano",
+  "id": 667755,
+  "from": "LAA",
+  "to": "TOR",
+  "kind": "mlb",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 28.8942,
+   "central": 43.8181,
+   "high": 58.742
+  },
+  "notes": "3.29 ERA in 22 starts",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "SP",
+   "age": 27.0,
+   "rateFull": 2.6133,
+   "availability": 1.0273,
+   "warPerSeason": 2.6846,
+   "seasons": {
+    "2026": {
+     "IP": 123.0,
+     "ERA": 3.29,
+     "FIP": 3.78,
+     "K%": 0.249,
+     "BB%": 0.112,
+     "bWAR": 2.71,
+     "WAR_used": 2.36,
+     "pace_per_162": 174.6
+    },
+    "2025": {
+     "IP": 169.0,
+     "ERA": 4.26,
+     "FIP": 3.73,
+     "K%": 0.21,
+     "BB%": 0.108,
+     "bWAR": 1.95,
+     "WAR_used": 2.64,
+     "pace_per_162": 169.0
+    },
+    "2024": {
+     "IP": 113.0,
+     "ERA": 3.42,
+     "FIP": 3.8,
+     "K%": 0.207,
+     "BB%": 0.096,
+     "bWAR": 1.94,
+     "WAR_used": 1.86,
+     "pace_per_162": 113.0
+    }
+   }
+  },
+  "path": {
+   "2027": 2.6846,
+   "2028": 2.6846
+  },
+  "gamesLeft": 50,
+  "gamesMissed": 0,
+  "salary": 2.9,
+  "salaryShare": 1.0,
+  "controlThrough": 2028,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "arb2",
+   "2028": "arb3"
+  },
+  "contractSource": "MLB.com 2026-08-03 (control through 2028 per Toronto coverage); B-Ref salary",
+  "preTradeLine": {
+   "G": 22,
+   "GS": 22,
+   "IP": 123.0,
+   "ERA": 3.29,
+   "FIP": 3.78,
+   "K%": 0.249,
+   "BB%": 0.112,
+   "HR": 12
+  },
+  "statcast": {
+   "PA": 505,
+   "wOBA": 0.293,
+   "xwOBA": 0.321,
+   "K%": 0.251,
+   "BB%": 0.111,
+   "Barrel%": 0.08,
+   "HardHit%": 0.375,
+   "GB%": 0.523,
+   "Whiff%": 0.314,
+   "pitches": 2047,
+   "FB_velo": 96.7
+  },
+  "rosWar": 0.8066,
+  "totalWar": 6.1758,
+  "retro": {
+   "war": -0.2,
+   "surplus": -3.1318
+  }
+ },
+ {
+  "trade": "T09",
+  "player": "Arjun Nimmala",
+  "id": 805796,
+  "from": "TOR",
+  "to": "LAA",
+  "kind": "prospect",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 40.0,
+   "central": 48.0,
+   "high": 55.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P2",
+  "top100": 43.0,
+  "orgRankOld": 2.0,
+  "orgRankNew": 2.0,
+  "rankSource": "MLB.com 2026-08-03 (MLB No. 43)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T09",
+  "player": "Eddie Micheletti Jr.",
+  "id": 804446,
+  "from": "TOR",
+  "to": "LAA",
+  "kind": "prospect",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 0.3,
+   "central": 1.2,
+   "high": 2.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P7",
+  "top100": null,
+  "orgRankOld": null,
+  "orgRankNew": null,
+  "rankSource": "MLB.com 2026-08-03 (not in TOR Top 30)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T09",
+  "player": "Angel Rivero",
+  "id": 821022,
+  "from": "TOR",
+  "to": "LAA",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 0.2,
+   "central": 1.0,
+   "high": 1.5
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P7",
+  "top100": null,
+  "orgRankOld": null,
+  "orgRankNew": null,
+  "rankSource": "MLB.com 2026-08-03 (not in TOR Top 30)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T10",
+  "player": "Freddy Peralta",
+  "id": 642547,
+  "from": "NYM",
+  "to": "TB",
+  "kind": "mlb",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 2.416,
+   "central": 4.5519,
+   "high": 6.6879
+  },
+  "notes": "4.99 ERA in 113.2 IP",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "SP",
+   "age": 30.0,
+   "rateFull": 1.9904,
+   "availability": 0.995,
+   "warPerSeason": 1.9804,
+   "seasons": {
+    "2026": {
+     "IP": 113.7,
+     "ERA": 4.99,
+     "FIP": 4.45,
+     "K%": 0.221,
+     "BB%": 0.094,
+     "bWAR": -0.46,
+     "WAR_used": 0.07,
+     "pace_per_162": 162.6
+    },
+    "2025": {
+     "IP": 176.7,
+     "ERA": 2.7,
+     "FIP": 3.64,
+     "K%": 0.282,
+     "BB%": 0.091,
+     "bWAR": 5.53,
+     "WAR_used": 4.35,
+     "pace_per_162": 176.7
+    },
+    "2024": {
+     "IP": 173.7,
+     "ERA": 3.68,
+     "FIP": 4.15,
+     "K%": 0.276,
+     "BB%": 0.094,
+     "bWAR": 2.41,
+     "WAR_used": 1.77,
+     "pace_per_162": 173.7
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 52,
+  "gamesMissed": 0,
+  "salary": 8.0,
+  "salaryShare": 1.0,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-02 ($8M; FA after 2026)",
+  "preTradeLine": {
+   "G": 22,
+   "GS": 22,
+   "IP": 113.7,
+   "ERA": 4.99,
+   "FIP": 4.45,
+   "K%": 0.221,
+   "BB%": 0.094,
+   "HR": 17
+  },
+  "statcast": {
+   "PA": 509,
+   "wOBA": 0.353,
+   "xwOBA": 0.303,
+   "K%": 0.22,
+   "BB%": 0.094,
+   "Barrel%": 0.052,
+   "HardHit%": 0.382,
+   "GB%": 0.419,
+   "Whiff%": 0.268,
+   "pitches": 2094,
+   "FB_velo": 94.2
+  },
+  "rosWar": 0.6357,
+  "totalWar": 0.6357,
+  "retro": {
+   "war": 1.19,
+   "surplus": 13.0833
+  }
+ },
+ {
+  "trade": "T10",
+  "player": "Aidan Smith",
+  "id": 806223,
+  "from": "TB",
+  "to": "NYM",
+  "kind": "prospect",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 4.0,
+   "central": 7.0,
+   "high": 9.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P5",
+  "top100": null,
+  "orgRankOld": 15.0,
+  "orgRankNew": 12.0,
+  "rankSource": "MLB.com 2026-08-02 (TB No. 15)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T10",
+  "player": "Gary Gill Hill",
+  "id": 804541,
+  "from": "TB",
+  "to": "NYM",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 1.5,
+   "central": 3.5,
+   "high": 5.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P6",
+  "top100": null,
+  "orgRankOld": 26.0,
+  "orgRankNew": 17.0,
+  "rankSource": "MLB.com 2026-08-02 (TB No. 26)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T10",
+  "player": "Émilien Pitre",
+  "id": 692150,
+  "from": "TB",
+  "to": "NYM",
+  "kind": "prospect",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 2.0,
+   "central": 4.5,
+   "high": 6.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P6",
+  "top100": null,
+  "orgRankOld": 27.0,
+  "orgRankNew": 15.0,
+  "rankSource": "MLB.com 2026-08-02 (TB No. 27)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T11",
+  "player": "Kevin Gausman",
+  "id": 592332,
+  "from": "TOR",
+  "to": "CHC",
+  "kind": "mlb",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": -1.399,
+   "central": 1.1046,
+   "high": 3.6082
+  },
+  "notes": "4.38 ERA",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "SP",
+   "age": 35.0,
+   "rateFull": 2.3668,
+   "availability": 1.0917,
+   "warPerSeason": 2.5839,
+   "seasons": {
+    "2026": {
+     "IP": 127.3,
+     "ERA": 4.38,
+     "FIP": 3.5,
+     "K%": 0.235,
+     "BB%": 0.067,
+     "bWAR": 0.98,
+     "WAR_used": 1.72,
+     "pace_per_162": 182.2
+    },
+    "2025": {
+     "IP": 193.0,
+     "ERA": 3.59,
+     "FIP": 3.41,
+     "K%": 0.244,
+     "BB%": 0.065,
+     "bWAR": 3.96,
+     "WAR_used": 3.96,
+     "pace_per_162": 193.0
+    },
+    "2024": {
+     "IP": 181.0,
+     "ERA": 3.83,
+     "FIP": 3.77,
+     "K%": 0.214,
+     "BB%": 0.074,
+     "bWAR": 1.09,
+     "WAR_used": 1.3,
+     "pace_per_162": 181.0
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 51,
+  "gamesMissed": 0,
+  "salary": 23.0,
+  "salaryShare": 1.0,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-02 (final year of 5/$110M); B-Ref salary",
+  "preTradeLine": {
+   "G": 23,
+   "GS": 23,
+   "IP": 127.3,
+   "ERA": 4.38,
+   "FIP": 3.5,
+   "K%": 0.235,
+   "BB%": 0.067,
+   "HR": 15
+  },
+  "statcast": {
+   "PA": 532,
+   "wOBA": 0.318,
+   "xwOBA": 0.307,
+   "K%": 0.239,
+   "BB%": 0.066,
+   "Barrel%": 0.077,
+   "HardHit%": 0.388,
+   "GB%": 0.404,
+   "Whiff%": 0.269,
+   "pitches": 2142,
+   "FB_velo": 93.9
+  },
+  "rosWar": 0.7451,
+  "totalWar": 0.7451,
+  "retro": {
+   "war": 0.12,
+   "surplus": -5.8713
+  }
+ },
+ {
+  "trade": "T11",
+  "player": "Ty Southisene",
+  "id": 807257,
+  "from": "CHC",
+  "to": "TOR",
+  "kind": "prospect",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 4.0,
+   "central": 7.0,
+   "high": 9.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P5",
+  "top100": null,
+  "orgRankOld": 13.0,
+  "orgRankNew": 17.0,
+  "rankSource": "MLB.com 2026-08-02 (CHC No. 13)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T11",
+  "player": "Brett Bateman",
+  "id": 703520,
+  "from": "CHC",
+  "to": "TOR",
+  "kind": "prospect",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 2.0,
+   "central": 4.5,
+   "high": 6.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P6",
+  "top100": null,
+  "orgRankOld": 21.0,
+  "orgRankNew": 20.0,
+  "rankSource": "MLB.com 2026-08-02 (CHC No. 21)",
+  "retro": {
+   "war": 2.19,
+   "surplus": 24.2833
+  }
+ },
+ {
+  "trade": "T12",
+  "player": "Casey Mize",
+  "id": 663554,
+  "from": "DET",
+  "to": "SD",
+  "kind": "mlb",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 2.8568,
+   "central": 4.8946,
+   "high": 6.9325
+  },
+  "notes": "2.70 ERA in 16 starts",
+  "injury": "Nagging groin injury (two IL stints); velocity down ~1.5 mph in last start",
+  "ilAtTrade": false,
+  "proj": {
+   "role": "SP",
+   "age": 29.0,
+   "rateFull": 2.6048,
+   "availability": 0.7544,
+   "warPerSeason": 1.9651,
+   "seasons": {
+    "2026": {
+     "IP": 86.7,
+     "ERA": 2.7,
+     "FIP": 2.57,
+     "K%": 0.249,
+     "BB%": 0.056,
+     "bWAR": 2.6,
+     "WAR_used": 2.61,
+     "pace_per_162": 123.1
+    },
+    "2025": {
+     "IP": 149.0,
+     "ERA": 3.87,
+     "FIP": 3.88,
+     "K%": 0.222,
+     "BB%": 0.057,
+     "bWAR": 1.66,
+     "WAR_used": 1.59,
+     "pace_per_162": 149.0
+    },
+    "2024": {
+     "IP": 102.3,
+     "ERA": 4.49,
+     "FIP": 3.94,
+     "K%": 0.173,
+     "BB%": 0.064,
+     "bWAR": 0.26,
+     "WAR_used": 0.7,
+     "pace_per_162": 102.3
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 50,
+  "gamesMissed": 0,
+  "salary": 6.15,
+  "salaryShare": 1.0,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-03 (FA after 2026); B-Ref salary",
+  "preTradeLine": {
+   "G": 16,
+   "GS": 16,
+   "IP": 86.7,
+   "ERA": 2.7,
+   "FIP": 2.57,
+   "K%": 0.249,
+   "BB%": 0.056,
+   "HR": 5
+  },
+  "statcast": {
+   "PA": 339,
+   "wOBA": 0.268,
+   "xwOBA": 0.273,
+   "K%": 0.251,
+   "BB%": 0.056,
+   "Barrel%": 0.064,
+   "HardHit%": 0.36,
+   "GB%": 0.335,
+   "Whiff%": 0.278,
+   "pitches": 1318,
+   "FB_velo": 93.5
+  },
+  "rosWar": 0.6065,
+  "totalWar": 0.6065,
+  "retro": {
+   "war": -1.27,
+   "surplus": -16.1153
+  }
+ },
+ {
+  "trade": "T12",
+  "player": "Gage Workman",
+  "id": 669398,
+  "from": "DET",
+  "to": "SD",
+  "kind": "fixed",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 0.0,
+   "central": 0.3,
+   "high": 0.6
+  },
+  "notes": "Fringe infielder",
+  "injury": null,
+  "ilAtTrade": false,
+  "fixed": 0.3,
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T12",
+  "player": "Kash Mayfield",
+  "id": 824026,
+  "from": "SD",
+  "to": "DET",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 5.0,
+   "central": 11.0,
+   "high": 15.0
+  },
+  "notes": "2024 No. 25 overall pick",
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P4",
+  "top100": null,
+  "orgRankOld": 2.0,
+  "orgRankNew": 6.0,
+  "rankSource": "MLB.com 2026-08-03 (SD No. 2)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T12",
+  "player": "Jackson Wolf",
+  "id": 680232,
+  "from": "SD",
+  "to": "DET",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 0.2,
+   "central": 1.0,
+   "high": 1.5
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P7",
+  "top100": null,
+  "orgRankOld": null,
+  "orgRankNew": null,
+  "rankSource": "MLB.com 2026-08-04 (unranked)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T13",
+  "player": "Robbie Ray",
+  "id": 592662,
+  "from": "SF",
+  "to": "SD",
+  "kind": "mlb",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 0.5175,
+   "central": 2.3927,
+   "high": 4.2679
+  },
+  "notes": "3.08 ERA in 22 games",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "SP",
+   "age": 34.0,
+   "rateFull": 2.0095,
+   "availability": 0.8998,
+   "warPerSeason": 1.8082,
+   "seasons": {
+    "2026": {
+     "IP": 122.7,
+     "ERA": 3.08,
+     "FIP": 4.36,
+     "K%": 0.209,
+     "BB%": 0.111,
+     "bWAR": 2.11,
+     "WAR_used": 1.39,
+     "pace_per_162": 174.2
+    },
+    "2025": {
+     "IP": 182.3,
+     "ERA": 3.65,
+     "FIP": 3.92,
+     "K%": 0.246,
+     "BB%": 0.097,
+     "bWAR": 3.0,
+     "WAR_used": 2.75,
+     "pace_per_162": 182.3
+    },
+    "2024": {
+     "IP": 30.7,
+     "ERA": 4.7,
+     "FIP": 4.95,
+     "K%": 0.333,
+     "BB%": 0.116,
+     "bWAR": 0.01,
+     "WAR_used": -0.1,
+     "pace_per_162": 30.7
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 50,
+  "gamesMissed": 0,
+  "salary": 25.0,
+  "salaryShare": 0.5,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-03 (teams split remainder of $25M; FA after 2026)",
+  "preTradeLine": {
+   "G": 22,
+   "GS": 21,
+   "IP": 122.7,
+   "ERA": 3.08,
+   "FIP": 4.36,
+   "K%": 0.209,
+   "BB%": 0.111,
+   "HR": 15
+  },
+  "statcast": {
+   "PA": 508,
+   "wOBA": 0.313,
+   "xwOBA": 0.324,
+   "K%": 0.211,
+   "BB%": 0.112,
+   "Barrel%": 0.084,
+   "HardHit%": 0.375,
+   "GB%": 0.363,
+   "Whiff%": 0.249,
+   "pitches": 2062,
+   "FB_velo": 93.0
+  },
+  "rosWar": 0.5581,
+  "totalWar": 0.5581,
+  "retro": {
+   "war": 0.15,
+   "surplus": -2.1642
+  }
+ },
+ {
+  "trade": "T13",
+  "player": "Miguel Mendez",
+  "id": 700280,
+  "from": "SD",
+  "to": "SF",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 5.0,
+   "central": 11.0,
+   "high": 15.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P4",
+  "top100": null,
+  "orgRankOld": 4.0,
+  "orgRankNew": 13.0,
+  "rankSource": "MLB.com 2026-08-03 (SD No. 4)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T13",
+  "player": "Joniel Hernandez",
+  "id": 836592,
+  "from": "SD",
+  "to": "SF",
+  "kind": "prospect",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 8.0,
+   "central": 16.0,
+   "high": 20.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P4",
+  "top100": null,
+  "orgRankOld": 9.0,
+  "orgRankNew": 21.0,
+  "rankSource": "MLB.com 2026-08-03 (SD No. 9)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T14",
+  "player": "Liam Hicks",
+  "id": 689414,
+  "from": "MIA",
+  "to": "TB",
+  "kind": "mlb",
+  "pos": "C",
+  "isPitcher": false,
+  "value": {
+   "low": 36.7568,
+   "central": 54.3813,
+   "high": 72.0058
+  },
+  "notes": "Former Rule 5 pick",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "H",
+   "age": 27.0,
+   "rateFull": 1.6676,
+   "availability": 1.15,
+   "warPerSeason": 1.9177,
+   "seasons": {
+    "2026": {
+     "PA": 409,
+     "bWAR": 2.61,
+     "wOBA": 0.3604,
+     "xwOBA": 0.309,
+     "WAR_used": 1.72,
+     "pace_per_162": 580.7
+    },
+    "2025": {
+     "PA": 390,
+     "bWAR": 1.34,
+     "wOBA": 0.3287,
+     "xwOBA": 0.3159,
+     "WAR_used": 1.13,
+     "pace_per_162": 390.0
+    }
+   }
+  },
+  "path": {
+   "2027": 1.9177,
+   "2028": 1.9177,
+   "2029": 1.9177,
+   "2030": 1.4577
+  },
+  "gamesLeft": 51,
+  "gamesMissed": 0,
+  "salary": 0.79,
+  "salaryShare": 1.0,
+  "controlThrough": 2030,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "pre",
+   "2028": "arb1",
+   "2029": "arb2",
+   "2030": "arb3"
+  },
+  "contractSource": "MLB.com 2026-08-03 (control through 2030; arbitration from 2028)",
+  "preTradeLine": {
+   "G": 101,
+   "PA": 409,
+   "AVG": ".282",
+   "OBP": ".363",
+   "SLG": ".432",
+   "HR": 14,
+   "BB": 40,
+   "SO": 39
+  },
+  "statcast": {
+   "PA": 405,
+   "wOBA": 0.36,
+   "xwOBA": 0.309,
+   "K%": 0.096,
+   "BB%": 0.094,
+   "Barrel%": 0.037,
+   "HardHit%": 0.295,
+   "GB%": 0.46,
+   "Whiff%": 0.109,
+   "pitches": 1496
+  },
+  "rosWar": 0.525,
+  "totalWar": 7.7359,
+  "retro": {
+   "war": 0.65,
+   "surplus": 7.0401
+  }
+ },
+ {
+  "trade": "T14",
+  "player": "Brayden Taylor",
+  "id": 694966,
+  "from": "TB",
+  "to": "MIA",
+  "kind": "prospect",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 4.0,
+   "central": 7.0,
+   "high": 9.0
+  },
+  "notes": "2023 first-round pick",
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P5",
+  "top100": null,
+  "orgRankOld": 16.0,
+  "orgRankNew": 10.0,
+  "rankSource": "MLB.com 2026-08-03 (TB No. 16)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T14",
+  "player": "Jacob Kisting",
+  "id": 827526,
+  "from": "TB",
+  "to": "MIA",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 1.5,
+   "central": 3.5,
+   "high": 5.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P6",
+  "top100": null,
+  "orgRankOld": 26.0,
+  "orgRankNew": 22.0,
+  "rankSource": "MLB.com 2026-08-03 (TB No. 26)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T14",
+  "player": "Adrian Santana",
+  "id": 803745,
+  "from": "TB",
+  "to": "MIA",
+  "kind": "prospect",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 2.0,
+   "central": 4.5,
+   "high": 6.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P6",
+  "top100": null,
+  "orgRankOld": 27.0,
+  "orgRankNew": 23.0,
+  "rankSource": "MLB.com 2026-08-03 (TB No. 27)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T15",
+  "player": "Luis Arraez",
+  "id": 650333,
+  "from": "SF",
+  "to": "PHI",
+  "kind": "mlb",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 0.0502,
+   "central": 1.659,
+   "high": 3.2678
+  },
+  "notes": "Three-time batting champion",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "H",
+   "age": 29.0,
+   "rateFull": 1.5514,
+   "availability": 1.1125,
+   "warPerSeason": 1.7259,
+   "seasons": {
+    "2026": {
+     "PA": 464,
+     "bWAR": 3.04,
+     "wOBA": 0.3523,
+     "xwOBA": 0.3038,
+     "WAR_used": 2.08,
+     "pace_per_162": 658.8
+    },
+    "2025": {
+     "PA": 675,
+     "bWAR": 1.38,
+     "wOBA": 0.3162,
+     "xwOBA": 0.303,
+     "WAR_used": 1.0,
+     "pace_per_162": 675.0
+    },
+    "2024": {
+     "PA": 672,
+     "bWAR": 1.07,
+     "wOBA": 0.3295,
+     "xwOBA": 0.3304,
+     "WAR_used": 1.09,
+     "pace_per_162": 672.0
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 50,
+  "gamesMissed": 0,
+  "salary": 12.0,
+  "salaryShare": 1.0,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-03 (FA after 2026); B-Ref salary",
+  "preTradeLine": {
+   "G": 105,
+   "PA": 464,
+   "AVG": ".324",
+   "OBP": ".360",
+   "SLG": ".440",
+   "HR": 4,
+   "BB": 25,
+   "SO": 21
+  },
+  "statcast": {
+   "PA": 454,
+   "wOBA": 0.352,
+   "xwOBA": 0.304,
+   "K%": 0.046,
+   "BB%": 0.046,
+   "Barrel%": 0.007,
+   "HardHit%": 0.203,
+   "GB%": 0.391,
+   "Whiff%": 0.079,
+   "pitches": 1727
+  },
+  "rosWar": 0.4788,
+  "totalWar": 0.4788,
+  "retro": {
+   "war": -0.12,
+   "surplus": -5.0344
+  }
+ },
+ {
+  "trade": "T15",
+  "player": "Caleb Kilian",
+  "id": 668873,
+  "from": "SF",
+  "to": "PHI",
+  "kind": "mlb",
+  "pos": "RP",
+  "isPitcher": true,
+  "value": {
+   "low": 3.9901,
+   "central": 6.4368,
+   "high": 9.2062
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "RP",
+   "age": 29.0,
+   "rateFull": 0.4693,
+   "availability": 0.8313,
+   "warPerSeason": 0.3901,
+   "seasons": {
+    "2026": {
+     "IP": 44.3,
+     "ERA": 4.26,
+     "FIP": 3.59,
+     "K%": 0.275,
+     "BB%": 0.104,
+     "bWAR": 0.29,
+     "WAR_used": 0.49,
+     "pace_per_162": 62.9
+    },
+    "2024": {
+     "IP": 10.7,
+     "ERA": 4.22,
+     "FIP": 5.97,
+     "K%": 0.146,
+     "BB%": 0.125,
+     "bWAR": -0.01,
+     "WAR_used": -0.09,
+     "pace_per_162": 10.7
+    }
+   }
+  },
+  "path": {
+   "2027": 0.3901,
+   "2028": 0.27,
+   "2029": 0.1499,
+   "2030": 0.0299,
+   "2031": -0.0902
+  },
+  "gamesLeft": 50,
+  "gamesMissed": 0,
+  "salary": 0.85,
+  "salaryShare": 1.0,
+  "controlThrough": 2031,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "pre",
+   "2028": "pre",
+   "2029": "arb1",
+   "2030": "arb2",
+   "2031": "arb3"
+  },
+  "contractSource": "Cot's via Wayback (research_contracts_2026.csv); MLBTR: controllable through 2031",
+  "preTradeLine": {
+   "G": 45,
+   "GS": 0,
+   "IP": 44.3,
+   "ERA": 4.26,
+   "FIP": 3.59,
+   "K%": 0.275,
+   "BB%": 0.104,
+   "HR": 5
+  },
+  "statcast": {
+   "PA": 188,
+   "wOBA": 0.304,
+   "xwOBA": 0.286,
+   "K%": 0.282,
+   "BB%": 0.096,
+   "Barrel%": 0.076,
+   "HardHit%": 0.356,
+   "GB%": 0.492,
+   "Whiff%": 0.288,
+   "pitches": 736,
+   "FB_velo": 96.6
+  },
+  "rosWar": 0.1204,
+  "totalWar": 0.8701,
+  "retro": {
+   "war": -0.54,
+   "surplus": -6.2879
+  }
+ },
+ {
+  "trade": "T15",
+  "player": "Ramon Marquez",
+  "id": 827408,
+  "from": "PHI",
+  "to": "SF",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 5.0,
+   "central": 11.0,
+   "high": 15.0
+  },
+  "notes": "1.68 ERA across two levels",
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P4",
+  "top100": null,
+  "orgRankOld": 4.0,
+  "orgRankNew": 7.0,
+  "rankSource": "MLB.com 2026-08-03 (PHI No. 4)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T15",
+  "player": "Marty Gair",
+  "id": 700248,
+  "from": "PHI",
+  "to": "SF",
+  "kind": "prospect",
+  "pos": "RP",
+  "isPitcher": true,
+  "value": {
+   "low": 0.2,
+   "central": 1.0,
+   "high": 1.5
+  },
+  "notes": "High-A reliever",
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P7",
+  "top100": null,
+  "orgRankOld": null,
+  "orgRankNew": null,
+  "rankSource": "MLB.com 2026-08-04 (unranked)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T16",
+  "player": "Daulton Varsho",
+  "id": 662139,
+  "from": "TOR",
+  "to": "HOU",
+  "kind": "mlb",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 1.7937,
+   "central": 3.956,
+   "high": 6.1182
+  },
+  "notes": "Toronto also sent cash (amount not reported)",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "H",
+   "age": 29.0,
+   "rateFull": 2.9378,
+   "availability": 0.7242,
+   "warPerSeason": 2.1276,
+   "seasons": {
+    "2026": {
+     "PA": 365,
+     "bWAR": 0.8,
+     "wOBA": 0.3125,
+     "xwOBA": 0.2921,
+     "WAR_used": 0.48,
+     "pace_per_162": 518.2
+    },
+    "2025": {
+     "PA": 271,
+     "bWAR": 2.74,
+     "wOBA": 0.3509,
+     "xwOBA": 0.327,
+     "WAR_used": 2.46,
+     "pace_per_162": 271.0
+    },
+    "2024": {
+     "PA": 513,
+     "bWAR": 4.83,
+     "wOBA": 0.3082,
+     "xwOBA": 0.2667,
+     "WAR_used": 3.93,
+     "pace_per_162": 513.0
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 49,
+  "gamesMissed": 0,
+  "salary": 10.75,
+  "salaryShare": 1.0,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-03 (FA after 2026); B-Ref salary",
+  "preTradeLine": {
+   "G": 99,
+   "PA": 365,
+   "AVG": ".243",
+   "OBP": ".307",
+   "SLG": ".375",
+   "HR": 7,
+   "BB": 29,
+   "SO": 71
+  },
+  "statcast": {
+   "PA": 363,
+   "wOBA": 0.313,
+   "xwOBA": 0.292,
+   "K%": 0.196,
+   "BB%": 0.074,
+   "Barrel%": 0.065,
+   "HardHit%": 0.365,
+   "GB%": 0.399,
+   "Whiff%": 0.203,
+   "pitches": 1385
+  },
+  "rosWar": 0.6435,
+  "totalWar": 0.6435,
+  "retro": {
+   "war": -0.05,
+   "surplus": -3.866
+  }
+ },
+ {
+  "trade": "T16",
+  "player": "Spencer Arrighetti",
+  "id": 681293,
+  "from": "HOU",
+  "to": "TOR",
+  "kind": "mlb",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 13.844,
+   "central": 21.2062,
+   "high": 28.5685
+  },
+  "notes": null,
+  "injury": "IL since Jul 25 (right foot nerve irritation)",
+  "ilAtTrade": true,
+  "proj": {
+   "role": "SP",
+   "age": 26.0,
+   "rateFull": 0.9973,
+   "availability": 0.7645,
+   "warPerSeason": 0.7624,
+   "seasons": {
+    "2026": {
+     "IP": 88.0,
+     "ERA": 4.6,
+     "FIP": 5.07,
+     "K%": 0.225,
+     "BB%": 0.13,
+     "bWAR": 0.64,
+     "WAR_used": 0.31,
+     "pace_per_162": 124.9
+    },
+    "2025": {
+     "IP": 35.3,
+     "ERA": 5.35,
+     "FIP": 5.53,
+     "K%": 0.199,
+     "BB%": 0.128,
+     "bWAR": 0.05,
+     "WAR_used": -0.08,
+     "pace_per_162": 35.3
+    },
+    "2024": {
+     "IP": 145.0,
+     "ERA": 4.53,
+     "FIP": 4.17,
+     "K%": 0.271,
+     "BB%": 0.103,
+     "bWAR": 0.43,
+     "WAR_used": 0.81,
+     "pace_per_162": 145.0
+    }
+   }
+  },
+  "path": {
+   "2027": 0.9153,
+   "2028": 0.9153,
+   "2029": 0.9153
+  },
+  "gamesLeft": 50,
+  "gamesMissed": 15,
+  "salary": 0.78,
+  "salaryShare": 1.0,
+  "controlThrough": 2029,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "pre",
+   "2028": "arb1",
+   "2029": "arb2"
+  },
+  "contractSource": "MLB.com 2026-08-03 (control through 2029)",
+  "preTradeLine": {
+   "G": 17,
+   "GS": 17,
+   "IP": 88.0,
+   "ERA": 4.6,
+   "FIP": 5.07,
+   "K%": 0.225,
+   "BB%": 0.13,
+   "HR": 12
+  },
+  "statcast": {
+   "PA": 383,
+   "wOBA": 0.325,
+   "xwOBA": 0.344,
+   "K%": 0.227,
+   "BB%": 0.131,
+   "Barrel%": 0.077,
+   "HardHit%": 0.306,
+   "GB%": 0.366,
+   "Whiff%": 0.254,
+   "pitches": 1505,
+   "FB_velo": 92.4
+  },
+  "rosWar": 0.1647,
+  "totalWar": 2.9105,
+  "retro": {
+   "war": -0.67,
+   "surplus": -7.7439
+  }
+ },
+ {
+  "trade": "T17",
+  "player": "Heliot Ramos",
+  "id": 671218,
+  "from": "SF",
+  "to": "NYY",
+  "kind": "mlb",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 21.9566,
+   "central": 33.0703,
+   "high": 44.184
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "H",
+   "age": 26.0,
+   "rateFull": 1.5954,
+   "availability": 0.9037,
+   "warPerSeason": 1.4417,
+   "seasons": {
+    "2026": {
+     "PA": 306,
+     "bWAR": 0.98,
+     "wOBA": 0.3273,
+     "xwOBA": 0.3236,
+     "WAR_used": 0.93,
+     "pace_per_162": 434.5
+    },
+    "2025": {
+     "PA": 695,
+     "bWAR": 1.2,
+     "wOBA": 0.3238,
+     "xwOBA": 0.3204,
+     "WAR_used": 1.1,
+     "pace_per_162": 695.0
+    },
+    "2024": {
+     "PA": 518,
+     "bWAR": 2.28,
+     "wOBA": 0.3493,
+     "xwOBA": 0.3385,
+     "WAR_used": 2.04,
+     "pace_per_162": 518.0
+    }
+   }
+  },
+  "path": {
+   "2027": 1.6224,
+   "2028": 1.6224,
+   "2029": 1.6224
+  },
+  "gamesLeft": 49,
+  "gamesMissed": 0,
+  "salary": 0.81,
+  "salaryShare": 1.0,
+  "controlThrough": 2029,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "arb1",
+   "2028": "arb2",
+   "2029": "arb3"
+  },
+  "contractSource": "Cot's via Wayback (research_contracts_2026.csv); arbitration-eligible 2027-29",
+  "preTradeLine": {
+   "G": 74,
+   "PA": 306,
+   "AVG": ".264",
+   "OBP": ".304",
+   "SLG": ".424",
+   "HR": 9,
+   "BB": 16,
+   "SO": 82
+  },
+  "statcast": {
+   "PA": 302,
+   "wOBA": 0.327,
+   "xwOBA": 0.324,
+   "K%": 0.272,
+   "BB%": 0.05,
+   "Barrel%": 0.135,
+   "HardHit%": 0.483,
+   "GB%": 0.536,
+   "Whiff%": 0.283,
+   "pitches": 1198
+  },
+  "rosWar": 0.4361,
+  "totalWar": 5.3033,
+  "retro": {
+   "war": -0.44,
+   "surplus": -5.1679
+  }
+ },
+ {
+  "trade": "T17",
+  "player": "Henry Lalane",
+  "id": 700649,
+  "from": "NYY",
+  "to": "SF",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 5.0,
+   "central": 11.0,
+   "high": 15.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P4",
+  "top100": null,
+  "orgRankOld": 5.0,
+  "orgRankNew": 9.0,
+  "rankSource": "MLB.com 2026-08-03 (NYY No. 5)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T17",
+  "player": "Kaeden Kent",
+  "id": 809763,
+  "from": "NYY",
+  "to": "SF",
+  "kind": "prospect",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 4.0,
+   "central": 7.0,
+   "high": 9.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P5",
+  "top100": null,
+  "orgRankOld": 13.0,
+  "orgRankNew": 22.0,
+  "rankSource": "MLB.com 2026-08-03 (NYY No. 13)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T18",
+  "player": "Taylor Ward",
+  "id": 621493,
+  "from": "BAL",
+  "to": "SEA",
+  "kind": "mlb",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 2.4641,
+   "central": 5.0984,
+   "high": 7.7327
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "H",
+   "age": 32.0,
+   "rateFull": 2.5921,
+   "availability": 1.1435,
+   "warPerSeason": 2.964,
+   "seasons": {
+    "2026": {
+     "PA": 506,
+     "bWAR": 2.65,
+     "wOBA": 0.339,
+     "xwOBA": 0.3465,
+     "WAR_used": 2.81,
+     "pace_per_162": 718.4
+    },
+    "2025": {
+     "PA": 663,
+     "bWAR": 2.97,
+     "wOBA": 0.346,
+     "xwOBA": 0.3337,
+     "WAR_used": 2.62,
+     "pace_per_162": 663.0
+    },
+    "2024": {
+     "PA": 663,
+     "bWAR": 2.25,
+     "wOBA": 0.3332,
+     "xwOBA": 0.3482,
+     "WAR_used": 2.67,
+     "pace_per_162": 663.0
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 49,
+  "gamesMissed": 0,
+  "salary": 12.175,
+  "salaryShare": 1.0,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-03 ($12.175M; FA after 2026)",
+  "preTradeLine": {
+   "G": 111,
+   "PA": 506,
+   "AVG": ".246",
+   "OBP": ".383",
+   "SLG": ".346",
+   "HR": 7,
+   "BB": 87,
+   "SO": 103
+  },
+  "statcast": {
+   "PA": 502,
+   "wOBA": 0.339,
+   "xwOBA": 0.346,
+   "K%": 0.205,
+   "BB%": 0.169,
+   "Barrel%": 0.055,
+   "HardHit%": 0.39,
+   "GB%": 0.374,
+   "Whiff%": 0.193,
+   "pitches": 2126
+  },
+  "rosWar": 0.784,
+  "totalWar": 0.784,
+  "retro": {
+   "war": -0.92,
+   "surplus": -14.0482
+  }
+ },
+ {
+  "trade": "T18",
+  "player": "Alex Hoppe",
+  "id": 695380,
+  "from": "SEA",
+  "to": "BAL",
+  "kind": "fixed",
+  "pos": "RP",
+  "isPitcher": true,
+  "value": {
+   "low": 0.0,
+   "central": 0.5,
+   "high": 1.0
+  },
+  "notes": "Reliever; unranked",
+  "injury": null,
+  "ilAtTrade": false,
+  "fixed": 0.5,
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T18",
+  "player": "Brock Moore",
+  "id": 822160,
+  "from": "SEA",
+  "to": "BAL",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 0.2,
+   "central": 1.0,
+   "high": 1.5
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P7",
+  "top100": null,
+  "orgRankOld": null,
+  "orgRankNew": null,
+  "rankSource": "MLB.com 2026-08-03 (outside SEA Top 30)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T18",
+  "player": "Harrison Kreiling",
+  "id": 801653,
+  "from": "SEA",
+  "to": "BAL",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 0.2,
+   "central": 1.0,
+   "high": 1.5
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P7",
+  "top100": null,
+  "orgRankOld": null,
+  "orgRankNew": null,
+  "rankSource": "MLB.com 2026-08-03 (outside SEA Top 30)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T19",
+  "player": "Lars Nootbaar",
+  "id": 663457,
+  "from": "STL",
+  "to": "ARI",
+  "kind": "mlb",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 4.1212,
+   "central": 8.6796,
+   "high": 13.2379
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "H",
+   "age": 28.0,
+   "rateFull": 1.8667,
+   "availability": 0.6731,
+   "warPerSeason": 1.2564,
+   "seasons": {
+    "2026": {
+     "PA": 183,
+     "bWAR": 0.21,
+     "wOBA": 0.3105,
+     "xwOBA": 0.3337,
+     "WAR_used": 0.39,
+     "pace_per_162": 259.8
+    },
+    "2025": {
+     "PA": 583,
+     "bWAR": 1.36,
+     "wOBA": 0.3095,
+     "xwOBA": 0.3181,
+     "WAR_used": 1.57,
+     "pace_per_162": 583.0
+    },
+    "2024": {
+     "PA": 405,
+     "bWAR": 1.58,
+     "wOBA": 0.3396,
+     "xwOBA": 0.3596,
+     "WAR_used": 1.92,
+     "pace_per_162": 405.0
+    }
+   }
+  },
+  "path": {
+   "2027": 1.2564
+  },
+  "gamesLeft": 50,
+  "gamesMissed": 0,
+  "salary": 5.35,
+  "salaryShare": 1.0,
+  "controlThrough": 2027,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "arb3"
+  },
+  "contractSource": "MLB.com 2026-08-04 (control through 2027; final arbitration after 2026); B-Ref salary",
+  "preTradeLine": {
+   "G": 48,
+   "PA": 183,
+   "AVG": ".234",
+   "OBP": ".333",
+   "SLG": ".354",
+   "HR": 3,
+   "BB": 24,
+   "SO": 40
+  },
+  "statcast": {
+   "PA": 181,
+   "wOBA": 0.31,
+   "xwOBA": 0.334,
+   "K%": 0.221,
+   "BB%": 0.127,
+   "Barrel%": 0.092,
+   "HardHit%": 0.513,
+   "GB%": 0.479,
+   "Whiff%": 0.193,
+   "pitches": 764
+  },
+  "rosWar": 0.3878,
+  "totalWar": 1.6442,
+  "retro": {
+   "war": 0.3,
+   "surplus": 1.7147
+  }
+ },
+ {
+  "trade": "T19",
+  "player": "Daniel Eagen",
+  "id": 811666,
+  "from": "ARI",
+  "to": "STL",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 5.0,
+   "central": 11.0,
+   "high": 15.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P4",
+  "top100": null,
+  "orgRankOld": 5.0,
+  "orgRankNew": 17.0,
+  "rankSource": "MLB.com 2026-08-04 (ARI No. 5; now STL No. 17)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T19",
+  "player": "Sandro Santana",
+  "id": 811139,
+  "from": "ARI",
+  "to": "STL",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 1.5,
+   "central": 3.5,
+   "high": 5.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P6",
+  "top100": null,
+  "orgRankOld": 26.0,
+  "orgRankNew": 22.0,
+  "rankSource": "MLB.com 2026-08-04 (ARI No. 26; now STL No. 22)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T19",
+  "player": "PTBNL (ARI to STL)",
+  "id": null,
+  "from": "ARI",
+  "to": "STL",
+  "kind": "fixed",
+  "pos": null,
+  "isPitcher": false,
+  "value": {
+   "low": 0.0,
+   "central": 0.5,
+   "high": 1.0
+  },
+  "notes": "Player to be named later",
+  "injury": null,
+  "ilAtTrade": false,
+  "fixed": 0.5,
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T20",
+  "player": "Jo Adell",
+  "id": 666176,
+  "from": "LAA",
+  "to": "CLE",
+  "kind": "mlb",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 5.3845,
+   "central": 10.3922,
+   "high": 15.3999
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "H",
+   "age": 27.0,
+   "rateFull": 1.3136,
+   "availability": 1.0791,
+   "warPerSeason": 1.4175,
+   "seasons": {
+    "2026": {
+     "PA": 456,
+     "bWAR": -0.23,
+     "wOBA": 0.3004,
+     "xwOBA": 0.3222,
+     "WAR_used": 0.19,
+     "pace_per_162": 647.5
+    },
+    "2025": {
+     "PA": 573,
+     "bWAR": 1.41,
+     "wOBA": 0.3411,
+     "xwOBA": 0.3673,
+     "WAR_used": 2.05,
+     "pace_per_162": 573.0
+    },
+    "2024": {
+     "PA": 451,
+     "bWAR": 0.79,
+     "wOBA": 0.307,
+     "xwOBA": 0.3154,
+     "WAR_used": 0.95,
+     "pace_per_162": 451.0
+    }
+   }
+  },
+  "path": {
+   "2027": 1.4175
+  },
+  "gamesLeft": 49,
+  "gamesMissed": 0,
+  "salary": 5.2,
+  "salaryShare": 1.0,
+  "controlThrough": 2027,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "arb3"
+  },
+  "contractSource": "MLB.com 2026-08-04 (club control through 2027); B-Ref salary",
+  "preTradeLine": {
+   "G": 111,
+   "PA": 456,
+   "AVG": ".239",
+   "OBP": ".287",
+   "SLG": ".395",
+   "HR": 16,
+   "BB": 16,
+   "SO": 108
+  },
+  "statcast": {
+   "PA": 452,
+   "wOBA": 0.3,
+   "xwOBA": 0.322,
+   "K%": 0.239,
+   "BB%": 0.035,
+   "Barrel%": 0.085,
+   "HardHit%": 0.44,
+   "GB%": 0.39,
+   "Whiff%": 0.268,
+   "pitches": 1775
+  },
+  "rosWar": 0.3973,
+  "totalWar": 1.8148,
+  "retro": {
+   "war": 0.77,
+   "surplus": 7.0248
+  }
+ },
+ {
+  "trade": "T20",
+  "player": "Jacob Cozart",
+  "id": 695524,
+  "from": "CLE",
+  "to": "LAA",
+  "kind": "prospect",
+  "pos": "C",
+  "isPitcher": false,
+  "value": {
+   "low": 4.0,
+   "central": 7.0,
+   "high": 9.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P5",
+  "top100": null,
+  "orgRankOld": 18.0,
+  "orgRankNew": 18.0,
+  "rankSource": "MLB.com 2026-08-04 (CLE No. 18; 2024 second-round pick)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T21",
+  "player": "Luke Weaver",
+  "id": 596133,
+  "from": "NYM",
+  "to": "PIT",
+  "kind": "mlb",
+  "pos": "RP",
+  "isPitcher": true,
+  "value": {
+   "low": 4.8764,
+   "central": 9.0091,
+   "high": 13.1419
+  },
+  "notes": "Mets sent cash covering most of his remaining salary",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "RP",
+   "age": 32.0,
+   "rateFull": 1.0287,
+   "availability": 1.1132,
+   "warPerSeason": 1.1451,
+   "seasons": {
+    "2026": {
+     "IP": 44.0,
+     "ERA": 1.84,
+     "FIP": 2.82,
+     "K%": 0.266,
+     "BB%": 0.065,
+     "bWAR": 1.83,
+     "WAR_used": 1.58,
+     "pace_per_162": 62.5
+    },
+    "2025": {
+     "IP": 64.7,
+     "ERA": 3.62,
+     "FIP": 3.89,
+     "K%": 0.275,
+     "BB%": 0.076,
+     "bWAR": 0.76,
+     "WAR_used": 0.65,
+     "pace_per_162": 64.7
+    },
+    "2024": {
+     "IP": 84.0,
+     "ERA": 2.89,
+     "FIP": 3.33,
+     "K%": 0.311,
+     "BB%": 0.079,
+     "bWAR": 1.81,
+     "WAR_used": 1.53,
+     "pace_per_162": 84.0
+    }
+   }
+  },
+  "path": {
+   "2027": 0.9844
+  },
+  "gamesLeft": 49,
+  "gamesMissed": 0,
+  "salary": 9.5,
+  "salaryShare": 0.077,
+  "controlThrough": 2027,
+  "futureSalaries": {
+   "2027": 5.0
+  },
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-03 (two-year $22M deal; Pirates pay ~$238K of 2026 and $5M of the $11M 2027 salary)",
+  "preTradeLine": {
+   "G": 42,
+   "GS": 0,
+   "IP": 44.0,
+   "ERA": 1.84,
+   "FIP": 2.82,
+   "K%": 0.266,
+   "BB%": 0.065,
+   "HR": 3
+  },
+  "statcast": {
+   "PA": 167,
+   "wOBA": 0.229,
+   "xwOBA": 0.263,
+   "K%": 0.269,
+   "BB%": 0.06,
+   "Barrel%": 0.081,
+   "HardHit%": 0.342,
+   "GB%": 0.441,
+   "Whiff%": 0.304,
+   "pitches": 644,
+   "FB_velo": 95.3
+  },
+  "rosWar": 0.3111,
+  "totalWar": 1.2955,
+  "retro": {
+   "war": 0.03,
+   "surplus": 0.111
+  }
+ },
+ {
+  "trade": "T21",
+  "player": "Sammy Stafura",
+  "id": 806230,
+  "from": "PIT",
+  "to": "NYM",
+  "kind": "prospect",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 8.0,
+   "central": 16.0,
+   "high": 20.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P4",
+  "top100": null,
+  "orgRankOld": 9.0,
+  "orgRankNew": 10.0,
+  "rankSource": "MLB.com 2026-08-03 (PIT No. 9; now NYM No. 10)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T22",
+  "player": "Dustin May",
+  "id": 669160,
+  "from": "STL",
+  "to": "MIL",
+  "kind": "mlb",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": -1.5378,
+   "central": -0.5103,
+   "high": 0.5171
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "SP",
+   "age": 28.0,
+   "rateFull": 1.1326,
+   "availability": 0.8576,
+   "warPerSeason": 0.9713,
+   "seasons": {
+    "2026": {
+     "IP": 109.0,
+     "ERA": 4.38,
+     "FIP": 3.14,
+     "K%": 0.231,
+     "BB%": 0.076,
+     "bWAR": 0.63,
+     "WAR_used": 1.39,
+     "pace_per_162": 154.8
+    },
+    "2025": {
+     "IP": 264.7,
+     "ERA": 4.96,
+     "FIP": 4.87,
+     "K%": 0.211,
+     "BB%": 0.096,
+     "bWAR": -0.68,
+     "WAR_used": -0.62,
+     "pace_per_162": 132.3
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 51,
+  "gamesMissed": 0,
+  "salary": 12.5,
+  "salaryShare": 1.0,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-04 ($12.5M; $20M mutual option for 2027 with $0.5M buyout)",
+  "preTradeLine": {
+   "G": 21,
+   "GS": 21,
+   "IP": 109.0,
+   "ERA": 4.38,
+   "FIP": 3.14,
+   "K%": 0.231,
+   "BB%": 0.076,
+   "HR": 7
+  },
+  "statcast": {
+   "PA": 456,
+   "wOBA": 0.313,
+   "xwOBA": 0.308,
+   "K%": 0.232,
+   "BB%": 0.077,
+   "Barrel%": 0.065,
+   "HardHit%": 0.461,
+   "GB%": 0.432,
+   "Whiff%": 0.224,
+   "pitches": 1752,
+   "FB_velo": 96.8
+  },
+  "rosWar": 0.3058,
+  "totalWar": 0.3058,
+  "retro": {
+   "war": -0.27,
+   "surplus": -6.7144
+  }
+ },
+ {
+  "trade": "T22",
+  "player": "JoJo Romero",
+  "id": 668941,
+  "from": "STL",
+  "to": "MIL",
+  "kind": "mlb",
+  "pos": "RP",
+  "isPitcher": true,
+  "value": {
+   "low": 0.6054,
+   "central": 1.4396,
+   "high": 2.2737
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "RP",
+   "age": 29.0,
+   "rateFull": 0.7886,
+   "availability": 1.0116,
+   "warPerSeason": 0.7977,
+   "seasons": {
+    "2026": {
+     "IP": 43.0,
+     "ERA": 3.35,
+     "FIP": 4.0,
+     "K%": 0.231,
+     "BB%": 0.086,
+     "bWAR": 0.7,
+     "WAR_used": 0.51,
+     "pace_per_162": 61.1
+    },
+    "2025": {
+     "IP": 61.0,
+     "ERA": 2.07,
+     "FIP": 3.28,
+     "K%": 0.216,
+     "BB%": 0.114,
+     "bWAR": 1.71,
+     "WAR_used": 1.56,
+     "pace_per_162": 61.0
+    },
+    "2024": {
+     "IP": 59.0,
+     "ERA": 3.36,
+     "FIP": 4.26,
+     "K%": 0.21,
+     "BB%": 0.066,
+     "bWAR": 0.83,
+     "WAR_used": 0.46,
+     "pace_per_162": 59.0
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 51,
+  "gamesMissed": 0,
+  "salary": 4.26,
+  "salaryShare": 1.0,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-04 ($4.26M; free agent after 2026)",
+  "preTradeLine": {
+   "G": 44,
+   "GS": 0,
+   "IP": 43.0,
+   "ERA": 3.35,
+   "FIP": 4.0,
+   "K%": 0.231,
+   "BB%": 0.086,
+   "HR": 5
+  },
+  "statcast": {
+   "PA": 181,
+   "wOBA": 0.324,
+   "xwOBA": 0.336,
+   "K%": 0.238,
+   "BB%": 0.077,
+   "Barrel%": 0.081,
+   "HardHit%": 0.431,
+   "GB%": 0.488,
+   "Whiff%": 0.236,
+   "pitches": 729,
+   "FB_velo": 93.9
+  },
+  "rosWar": 0.2483,
+  "totalWar": 0.2483,
+  "retro": {
+   "war": 0.18,
+   "surplus": 0.7059
+  }
+ },
+ {
+  "trade": "T22",
+  "player": "Alexander Frias",
+  "id": 825484,
+  "from": "MIL",
+  "to": "STL",
+  "kind": "prospect",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 4.0,
+   "central": 7.0,
+   "high": 9.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P5",
+  "top100": null,
+  "orgRankOld": 11.0,
+  "orgRankNew": 4.0,
+  "rankSource": "MLB.com 2026-08-04 (MIL No. 11; now STL No. 4)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T22",
+  "player": "Josiah Ragsdale",
+  "id": 828824,
+  "from": "MIL",
+  "to": "STL",
+  "kind": "prospect",
+  "pos": "OF",
+  "isPitcher": false,
+  "value": {
+   "low": 4.0,
+   "central": 7.0,
+   "high": 9.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P5",
+  "top100": null,
+  "orgRankOld": 13.0,
+  "orgRankNew": 10.0,
+  "rankSource": "MLB.com 2026-08-04 (MIL No. 13; now STL No. 10)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T23",
+  "player": "Ryan Zeferjahn",
+  "id": 666171,
+  "from": "LAA",
+  "to": "CHC",
+  "kind": "mlb",
+  "pos": "RP",
+  "isPitcher": true,
+  "value": {
+   "low": 5.6139,
+   "central": 9.4594,
+   "high": 13.2977
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "RP",
+   "age": 28.0,
+   "rateFull": 0.5035,
+   "availability": 0.9752,
+   "warPerSeason": 0.491,
+   "seasons": {
+    "2026": {
+     "IP": 51.7,
+     "ERA": 3.66,
+     "FIP": 3.77,
+     "K%": 0.335,
+     "BB%": 0.143,
+     "bWAR": 0.68,
+     "WAR_used": 0.66,
+     "pace_per_162": 73.4
+    },
+    "2025": {
+     "IP": 57.0,
+     "ERA": 4.74,
+     "FIP": 5.36,
+     "K%": 0.284,
+     "BB%": 0.136,
+     "bWAR": 0.45,
+     "WAR_used": 0.16,
+     "pace_per_162": 57.0
+    },
+    "2024": {
+     "IP": 17.0,
+     "ERA": 2.12,
+     "FIP": 2.45,
+     "K%": 0.281,
+     "BB%": 0.094,
+     "bWAR": 0.48,
+     "WAR_used": 0.43,
+     "pace_per_162": 17.0
+    }
+   }
+  },
+  "path": {
+   "2027": 0.491,
+   "2028": 0.491,
+   "2029": 0.3502,
+   "2030": 0.2093
+  },
+  "gamesLeft": 50,
+  "gamesMissed": 0,
+  "salary": 0.78,
+  "salaryShare": 1.0,
+  "controlThrough": 2030,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "pre",
+   "2028": "arb1",
+   "2029": "arb2",
+   "2030": "arb3"
+  },
+  "contractSource": "MLB.com 2026-08-04 (pre-arbitration until 2028; control through 2030)",
+  "preTradeLine": {
+   "G": 45,
+   "GS": 0,
+   "IP": 51.7,
+   "ERA": 3.66,
+   "FIP": 3.77,
+   "K%": 0.335,
+   "BB%": 0.143,
+   "HR": 5
+  },
+  "statcast": {
+   "PA": 217,
+   "wOBA": 0.283,
+   "xwOBA": 0.268,
+   "K%": 0.341,
+   "BB%": 0.124,
+   "Barrel%": 0.056,
+   "HardHit%": 0.352,
+   "GB%": 0.417,
+   "Whiff%": 0.346,
+   "pitches": 971,
+   "FB_velo": 97.0
+  },
+  "rosWar": 0.1516,
+  "totalWar": 1.6931,
+  "retro": {
+   "war": -0.03,
+   "surplus": -0.5759
+  }
+ },
+ {
+  "trade": "T23",
+  "player": "Moisés Ballesteros",
+  "id": 694208,
+  "from": "CHC",
+  "to": "LAA",
+  "kind": "mlb",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 17.8675,
+   "central": 27.5515,
+   "high": 37.2356
+  },
+  "notes": "Cubs No. 1 prospect entering 2026; .231/.303/.385 in 59 games before a June demotion",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "H",
+   "age": 22.0,
+   "rateFull": 1.3755,
+   "availability": 0.4141,
+   "warPerSeason": 0.5696,
+   "seasons": {
+    "2026": {
+     "PA": 175,
+     "bWAR": 0.1,
+     "wOBA": 0.3098,
+     "xwOBA": 0.3097,
+     "WAR_used": 0.1,
+     "pace_per_162": 248.5
+    },
+    "2025": {
+     "PA": 66,
+     "bWAR": 0.51,
+     "wOBA": 0.4046,
+     "xwOBA": 0.3354,
+     "WAR_used": 0.32,
+     "pace_per_162": 66.0
+    }
+   }
+  },
+  "path": {
+   "2027": 0.6524,
+   "2028": 0.7353,
+   "2029": 0.8181,
+   "2030": 0.9009,
+   "2031": 0.9837
+  },
+  "gamesLeft": 50,
+  "gamesMissed": 0,
+  "salary": 0.78,
+  "salaryShare": 1.0,
+  "controlThrough": 2031,
+  "futureSalaries": {},
+  "futureStatus": {
+   "2027": "pre",
+   "2028": "pre",
+   "2029": "arb1",
+   "2030": "arb2",
+   "2031": "arb3"
+  },
+  "contractSource": "Control estimate (debuted May 2025)",
+  "preTradeLine": {
+   "G": 59,
+   "PA": 175,
+   "AVG": ".231",
+   "OBP": ".303",
+   "SLG": ".385",
+   "HR": 6,
+   "BB": 17,
+   "SO": 36
+  },
+  "statcast": {
+   "PA": 174,
+   "wOBA": 0.31,
+   "xwOBA": 0.31,
+   "K%": 0.207,
+   "BB%": 0.098,
+   "Barrel%": 0.09,
+   "HardHit%": 0.467,
+   "GB%": 0.467,
+   "Whiff%": 0.269,
+   "pitches": 660
+  },
+  "rosWar": 0.1758,
+  "totalWar": 4.2663,
+  "retro": {
+   "war": -0.86,
+   "surplus": -9.8719
+  }
+ },
+ {
+  "trade": "T23",
+  "player": "Mason McGwire",
+  "id": 702576,
+  "from": "CHC",
+  "to": "LAA",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 3.0,
+   "central": 5.5,
+   "high": 8.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P5",
+  "top100": null,
+  "orgRankOld": 18.0,
+  "orgRankNew": 15.0,
+  "rankSource": "MLB.com 2026-08-04 (CHC No. 18; now LAA No. 15)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T24",
+  "player": "Jeff Hoffman",
+  "id": 656546,
+  "from": "TOR",
+  "to": "MIN",
+  "kind": "mlb",
+  "pos": "RP",
+  "isPitcher": true,
+  "value": {
+   "low": -8.1025,
+   "central": -5.8634,
+   "high": -3.6242
+  },
+  "notes": "Toronto also sent cash (amount not reported)",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "RP",
+   "age": 33.0,
+   "rateFull": 0.6033,
+   "availability": 1.13,
+   "warPerSeason": 0.6817,
+   "seasons": {
+    "2026": {
+     "IP": 48.0,
+     "ERA": 3.94,
+     "FIP": 2.49,
+     "K%": 0.349,
+     "BB%": 0.084,
+     "bWAR": -0.2,
+     "WAR_used": 0.5,
+     "pace_per_162": 68.2
+    },
+    "2025": {
+     "IP": 68.0,
+     "ERA": 4.37,
+     "FIP": 4.89,
+     "K%": 0.293,
+     "BB%": 0.094,
+     "bWAR": 0.5,
+     "WAR_used": 0.2,
+     "pace_per_162": 68.0
+    },
+    "2024": {
+     "IP": 66.3,
+     "ERA": 2.17,
+     "FIP": 2.51,
+     "K%": 0.336,
+     "BB%": 0.06,
+     "bWAR": 2.18,
+     "WAR_used": 2.18,
+     "pace_per_162": 66.3
+    }
+   }
+  },
+  "path": {
+   "2027": 0.5185
+  },
+  "gamesLeft": 49,
+  "gamesMissed": 0,
+  "salary": 11.0,
+  "salaryShare": 1.0,
+  "controlThrough": 2027,
+  "futureSalaries": {
+   "2027": 11.0
+  },
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-04 (three-year $33M deal; free agent after 2027; Twins pay the ~$3.25M left in 2026)",
+  "preTradeLine": {
+   "G": 51,
+   "GS": 0,
+   "IP": 48.0,
+   "ERA": 3.94,
+   "FIP": 2.49,
+   "K%": 0.349,
+   "BB%": 0.084,
+   "HR": 4
+  },
+  "statcast": {
+   "PA": 210,
+   "wOBA": 0.328,
+   "xwOBA": 0.287,
+   "K%": 0.357,
+   "BB%": 0.067,
+   "Barrel%": 0.085,
+   "HardHit%": 0.35,
+   "GB%": 0.453,
+   "Whiff%": 0.378,
+   "pitches": 905,
+   "FB_velo": 96.5
+  },
+  "rosWar": 0.1825,
+  "totalWar": 0.7009,
+  "retro": {
+   "war": 0.65,
+   "surplus": 3.3846
+  }
+ },
+ {
+  "trade": "T24",
+  "player": "Dasan Hill",
+  "id": 815598,
+  "from": "MIN",
+  "to": "TOR",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 5.0,
+   "central": 11.0,
+   "high": 15.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P4",
+  "top100": null,
+  "orgRankOld": 7.0,
+  "orgRankNew": 6.0,
+  "rankSource": "MLB.com 2026-08-04 (MIN No. 7; now TOR No. 6)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T24",
+  "player": "John Klein",
+  "id": 804619,
+  "from": "MIN",
+  "to": "TOR",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 3.0,
+   "central": 5.5,
+   "high": 8.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P5",
+  "top100": null,
+  "orgRankOld": 17.0,
+  "orgRankNew": 25.0,
+  "rankSource": "MLB.com 2026-08-04 (MIN No. 17; now TOR No. 25)",
+  "retro": {
+   "war": 0.01,
+   "surplus": -0.1279
+  }
+ },
+ {
+  "trade": "T24",
+  "player": "Dameury Pena",
+  "id": 808365,
+  "from": "MIN",
+  "to": "TOR",
+  "kind": "prospect",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 0.3,
+   "central": 1.2,
+   "high": 2.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P7",
+  "top100": null,
+  "orgRankOld": null,
+  "orgRankNew": null,
+  "rankSource": "MLB.com 2026-08-04 (unranked)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T24",
+  "player": "International bonus pool space (MIN to TOR)",
+  "id": null,
+  "from": "MIN",
+  "to": "TOR",
+  "kind": "fixed",
+  "pos": null,
+  "isPitcher": false,
+  "value": {
+   "low": 0.0,
+   "central": 0.5,
+   "high": 1.0
+  },
+  "notes": "Amount not reported",
+  "injury": null,
+  "ilAtTrade": false,
+  "fixed": 0.5,
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T25",
+  "player": "Kris Bubic",
+  "id": 663460,
+  "from": "KC",
+  "to": "LAD",
+  "kind": "mlb",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 0.3723,
+   "central": 1.3454,
+   "high": 2.3184
+  },
+  "notes": null,
+  "injury": "60-day IL since May 15 (forearm, then shoulder); on a throwing progression",
+  "ilAtTrade": true,
+  "proj": {
+   "role": "SP",
+   "age": 28.0,
+   "rateFull": 2.9733,
+   "availability": 0.526,
+   "warPerSeason": 1.5638,
+   "seasons": {
+    "2026": {
+     "IP": 50.3,
+     "ERA": 4.11,
+     "FIP": 3.71,
+     "K%": 0.246,
+     "BB%": 0.126,
+     "bWAR": 0.83,
+     "WAR_used": 0.86,
+     "pace_per_162": 71.5
+    },
+    "2025": {
+     "IP": 116.3,
+     "ERA": 2.55,
+     "FIP": 2.89,
+     "K%": 0.244,
+     "BB%": 0.082,
+     "bWAR": 3.09,
+     "WAR_used": 2.97,
+     "pace_per_162": 116.3
+    },
+    "2024": {
+     "IP": 30.3,
+     "ERA": 2.67,
+     "FIP": 1.94,
+     "K%": 0.322,
+     "BB%": 0.041,
+     "bWAR": 0.71,
+     "WAR_used": 0.96,
+     "pace_per_162": 30.3
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 50,
+  "gamesMissed": 20,
+  "salary": 6.15,
+  "salaryShare": 1.0,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "MLB.com 2026-08-04 (free agent after 2026); B-Ref salary",
+  "preTradeLine": {
+   "G": 9,
+   "GS": 9,
+   "IP": 50.3,
+   "ERA": 4.11,
+   "FIP": 3.71,
+   "K%": 0.246,
+   "BB%": 0.126,
+   "HR": 4
+  },
+  "statcast": {
+   "PA": 206,
+   "wOBA": 0.287,
+   "xwOBA": 0.327,
+   "K%": 0.248,
+   "BB%": 0.126,
+   "Barrel%": 0.078,
+   "HardHit%": 0.395,
+   "GB%": 0.457,
+   "Whiff%": 0.261,
+   "pitches": 812,
+   "FB_velo": 91.6
+  },
+  "rosWar": 0.2896,
+  "totalWar": 0.2896,
+  "retro": {
+   "war": 0.25,
+   "surplus": 0.9087
+  }
+ },
+ {
+  "trade": "T25",
+  "player": "Carlos Duran",
+  "id": 679922,
+  "from": "LAD",
+  "to": "KC",
+  "kind": "prospect",
+  "pos": "RP",
+  "isPitcher": true,
+  "value": {
+   "low": 0.2,
+   "central": 1.0,
+   "high": 1.5
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P7",
+  "top100": null,
+  "orgRankOld": null,
+  "orgRankNew": null,
+  "rankSource": "MLB.com 2026-08-04 (unranked; 40-man reliever, 3.38 ERA at Triple-A)",
+  "retro": {
+   "war": -0.09,
+   "surplus": -1.2479
+  }
+ },
+ {
+  "trade": "T26",
+  "player": "Nathaniel Lowe",
+  "id": 663993,
+  "from": "CIN",
+  "to": "CLE",
+  "kind": "mlb",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 2.1071,
+   "central": 3.237,
+   "high": 4.3669
+  },
+  "notes": "Cincinnati also sent cash (amount not reported)",
+  "injury": null,
+  "ilAtTrade": false,
+  "proj": {
+   "role": "H",
+   "age": 30.0,
+   "rateFull": 1.3143,
+   "availability": 0.8459,
+   "warPerSeason": 1.1118,
+   "seasons": {
+    "2026": {
+     "PA": 276,
+     "bWAR": 0.79,
+     "wOBA": 0.3664,
+     "xwOBA": 0.3513,
+     "WAR_used": 0.61,
+     "pace_per_162": 391.9
+    },
+    "2025": {
+     "PA": 609,
+     "bWAR": 0.1,
+     "wOBA": 0.3092,
+     "xwOBA": 0.3042,
+     "WAR_used": -0.03,
+     "pace_per_162": 609.0
+    },
+    "2024": {
+     "PA": 565,
+     "bWAR": 3.02,
+     "wOBA": 0.3461,
+     "xwOBA": 0.3335,
+     "WAR_used": 2.72,
+     "pace_per_162": 565.0
+    }
+   }
+  },
+  "path": {},
+  "gamesLeft": 49,
+  "gamesMissed": 0,
+  "salary": 1.75,
+  "salaryShare": 1.0,
+  "controlThrough": 2026,
+  "futureSalaries": {},
+  "futureStatus": {},
+  "contractSource": "FanGraphs contract history (minor-league deal, $1.75M when selected 2026-03-23); MLB.com Feb 2026 (Reds minor-league deal)",
+  "preTradeLine": {
+   "G": 83,
+   "PA": 276,
+   "AVG": ".266",
+   "OBP": ".341",
+   "SLG": ".480",
+   "HR": 12,
+   "BB": 28,
+   "SO": 70
+  },
+  "statcast": {
+   "PA": 269,
+   "wOBA": 0.366,
+   "xwOBA": 0.351,
+   "K%": 0.26,
+   "BB%": 0.097,
+   "Barrel%": 0.096,
+   "HardHit%": 0.427,
+   "GB%": 0.41,
+   "Whiff%": 0.218,
+   "pitches": 1174
+  },
+  "rosWar": 0.3363,
+  "totalWar": 0.3363,
+  "retro": {
+   "war": -0.3,
+   "surplus": -3.5999
+  }
+ },
+ {
+  "trade": "T26",
+  "player": "Alejandro Rivera",
+  "id": 821122,
+  "from": "CLE",
+  "to": "CIN",
+  "kind": "prospect",
+  "pos": "SP",
+  "isPitcher": true,
+  "value": {
+   "low": 0.2,
+   "central": 1.0,
+   "high": 1.5
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P7",
+  "top100": null,
+  "orgRankOld": null,
+  "orgRankNew": null,
+  "rankSource": "MLB.com 2026-08-04 (unranked)",
+  "retro": {
+   "war": 0.0,
+   "surplus": 0.0
+  }
+ },
+ {
+  "trade": "T26",
+  "player": "Juan Brito",
+  "id": 682877,
+  "from": "CLE",
+  "to": "CIN",
+  "kind": "prospect",
+  "pos": "IF",
+  "isPitcher": false,
+  "value": {
+   "low": 2.0,
+   "central": 4.5,
+   "high": 6.0
+  },
+  "notes": null,
+  "injury": null,
+  "ilAtTrade": false,
+  "tier": "P6",
+  "top100": null,
+  "orgRankOld": 29.0,
+  "orgRankNew": null,
+  "rankSource": "MLB.com 2026-08-04 (CLE No. 29; designated for assignment that day)",
+  "retro": {
+   "war": 0.33,
+   "surplus": 3.4561
+  }
+ }
+]

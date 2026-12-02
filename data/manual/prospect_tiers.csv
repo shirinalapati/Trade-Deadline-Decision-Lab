@@ -1,0 +1,8 @@
+tier,label,hit_low,hit_central,hit_high,pit_low,pit_central,pit_high,source_notes
+P1,MLB Top 25 overall,65,75,90,45,65,80,"Clemens (FanGraphs 2026-07-02) FV values (60 FV hitter $82M / pitcher $70M; 55 FV $55M / $45M) mixed by the 2026 FV distribution of ranks 1-25; low = Edwards 2018 restated to 2026 $; high = Creagh & DiMiceli (TPOP 2018) ranks 1-25"
+P2,MLB Top 26-50,40,48,55,28,37,45,"Clemens 2026: 7x55 FV + 18x50 FV (hitter $45M, pitcher $33.5M at 50 FV); low = Edwards; high = TPOP ranks 26-50 restated"
+P3,MLB Top 51-100,28,36,45,20,27,33.5,"Clemens 2026 50 FV (hitter $45M, pitcher $33.5M) = high; central = Edwards 50 FV restated; low = TPOP ranks 51-100 (final-appearance basis)"
+P4,Organization top 10 (not Top 100),8,16,20,5,11,15,"Clemens 2026 45/45+ FV (hitter $14.5-18.5M, pitcher $9.5-15M); low = Edwards 45/45+; high includes residual 50 FV players"
+P5,Organization 11-20,4,7,9,3,5.5,8,"Clemens 2026 40+/40 FV (hitter $8M/$5.5M, pitcher $7M/$4M), weighted toward 40+"
+P6,Organization 21-30,2,4.5,6,1.5,3.5,5,"Clemens 2026 40/40+ FV weighted toward 40"
+P7,Unranked (outside organization top 30),0.3,1.2,2,0.2,1,1.5,"Clemens 2026 35+ FV (hitter $2.0M, pitcher $1.5M); low = Edwards 35+ (~$0.5M)"

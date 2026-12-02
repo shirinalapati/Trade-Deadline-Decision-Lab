@@ -1,0 +1,95 @@
+trade_id,player,mlbam_id,from_team,to_team,valuation,pos_group,is_pitcher,catcher,top100_rank,org_rank_old,org_rank_new,salary_2026_M,control_through,future_salaries,future_status,il_at_trade,games_missed_ros,salary_share,fixed_value_M,injury_note,rank_source,contract_source,notes
+T01,Tarik Skubal,669373.0,DET,LAD,mlb,SP,1,0,,,,32.0,2026.0,,,0,0.0,1.0,,May 2026 elbow surgery; returned quickly,,MLB.com 2026-08-02 (arbitration record $32M; FA after 2026),
+T01,Zyhir Hope,814307.0,LAD,DET,prospect,OF,0,0,25.0,5.0,2.0,,,,,0,,,,,MLB.com 2026-08-02 (LAD No. 5; MLB No. 25),,
+T01,River Ryan,689981.0,LAD,DET,prospect,SP,1,0,68.0,7.0,5.0,,,,,1,,,,Triple-A IL (hamstring); 2024 Tommy John,MLB.com 2026-08-02 (LAD No. 7; MLB No. 68),,MLB debut 2024; prospect eligible
+T01,Brady Smith,806224.0,LAD,DET,prospect,SP,1,0,,17.0,14.0,,,,,0,,,,,MLB.com 2026-08-02 (LAD No. 17),,
+T02,Adley Rutschman,668939.0,BAL,BOS,mlb,C,0,1,,,,7.25,2027.0,,2027:arb3,1,13.0,1.0,,IL since Jul 20 (left wrist inflammation); expected back mid-August; third IL stint of 2026,,MLB.com 2026-08-03 (one more arbitration season; FA after 2027); B-Ref salary,Baltimore also sent cash (amount not reported). MLBTR's post-deadline 2027 arbitration projection ($9.1M) is not used ex ante.
+T02,Jake Rogers,668670.0,BAL,BOS,mlb,C,0,1,,,,3.05,2026.0,,,0,0.0,1.0,,,,"Cot's via Wayback (research_contracts_2026.csv): final arbitration year, free agent after 2026; B-Ref salary",Acquired by BAL from DET on Jul 30
+T02,Carlos Narváez,665966.0,BOS,BAL,mlb,C,0,1,,,,0.8,2030.0,,2027:pre;2028:arb1;2029:arb2;2030:arb3,0,0.0,1.0,,,,"Cot's via Wayback (research_contracts_2026.csv); pre-arb 2027, arbitration 2028-30 (est.)",2025 6th in AL ROY voting; .535 OPS in 2026
+T02,Anthony Eyanson,809254.0,BOS,BAL,prospect,SP,1,0,49.0,2.0,1.0,,,,,0,,,,,MLB.com 2026-08-03 (BOS No. 2; MLB No. 49),,2025 3rd round; 1.32 ERA 94 K in 68.1 IP (A+/AA) in 2026
+T02,Kyson Witherspoon,804817.0,BOS,BAL,prospect,SP,1,0,,4.0,6.0,,,,,0,,,,,MLB.com 2026-08-03 (BOS No. 4),,2025 No. 15 overall pick; preseason Top 100; 4.78 ERA at High-A
+T02,Enddy Azocar,821150.0,BOS,BAL,prospect,OF,0,0,,5.0,7.0,,,,,0,,,,,MLB.com 2026-08-03 (BOS No. 5),,19 years old; .885 OPS at High-A
+T02,PTBNL (BOS to BAL),,BOS,BAL,fixed,,0,0,,,,,,,,0,,,0.5,,,,Player to be named later or cash
+T03,Foster Griffin,656492.0,WSH,CLE,mlb,SP,1,0,,,,5.5,2026.0,,,0,0.0,1.0,,,,MLB.com 2026-08-04 (one-year deal; FA after 2026); B-Ref salary,2026 All-Star; 3.06 ERA in 129.1 IP. Contract may include up to $1M in performance bonuses (terms unverified).
+T03,Will Dion,702021.0,CLE,WSH,prospect,SP,1,0,,,,,,,,0,,,,,MLB.com 2026-08-04 (unranked),,MLB debut 2026 (4.58 ERA in 12 games)
+T03,Josh Hartle,691776.0,CLE,WSH,prospect,SP,1,0,,25.0,29.0,,,,,0,,,,,MLB.com 2026-08-04 (CLE No. 25),,3.86 ERA in 19 starts at Double-A
+T03,Nick Mitchell,814455.0,CLE,WSH,prospect,OF,0,0,,,,,,,,0,,,,,MLB.com 2026-08-04 (unranked),,.718 OPS at Double-A
+T03,Kendeglys Virguez,802068.0,CLE,WSH,prospect,RP,1,0,,,,,,,,0,,,,,MLB.com 2026-08-04 (unranked),,4.13 ERA in relief at AA/A+
+T04,Luis García Jr.,671277.0,WSH,NYY,mlb,IF,0,0,,,,6.875,2027.0,,2027:arb4,0,0.0,1.0,,,,"MLB.com 2026-08-02 (club control through 2027); Super Two, final (4th) arbitration year in 2027 per Cot's",23 HR .560 SLG at trade
+T04,Jake Bird,656234.0,NYY,WSH,mlb,RP,1,0,,,,0.975,2028.0,,2027:arb2;2028:arb3,0,0.0,1.0,,,,Cot's via Wayback (research_contracts_2026.csv); 3.051 service entering 2026,
+T04,Jack Cebert,701411.0,NYY,WSH,prospect,SP,1,0,,14.0,14.0,,,,,0,,,,,MLB.com 2026-08-02 (NYY No. 14),,
+T04,Ben Grable,695066.0,NYY,WSH,prospect,SP,1,0,,25.0,26.0,,,,,0,,,,,MLB.com 2026-08-02 (NYY No. 25),,
+T04,Yovanny Cruz,672442.0,NYY,WSH,prospect,RP,1,0,,,30.0,,,,,0,,,,,MLB.com 2026-08-02 (WSH No. 30 after trade),,Age 26; MLB debut May 2026
+T05,Connelly Early,813349.0,BOS,WSH,mlb,SP,1,0,,,,0.79,2031.0,,2027:pre;2028:pre;2029:arb1;2030:arb2;2031:arb3,1,12.0,1.0,,IL with left arm inflammation; expected back in August,,MLB.com 2026-07-26 (control through 2031; arbitration from 2029),3.44 ERA in 17 starts
+T05,Curtis Mead,678554.0,WSH,BOS,mlb,IF,0,0,,,,0.78,2030.0,,2027:pre;2028:arb1;2029:arb2;2030:arb3,0,0.0,1.0,,,,MLB.com 2026-07-26 (not FA-eligible until 2031),xwOBA .359 (85th percentile) per article
+T06,Marcelo Mayer,691785.0,BOS,SF,mlb,IF,0,0,,,,0.78,2031.0,,2027:pre;2028:pre;2029:arb1;2030:arb2;2031:arb3,1,25.0,1.0,,IL since late June (left ulna bone stress reaction),,Control estimate (debuted 2025),Former No. 4 overall pick (2021)
+T06,Erik Miller,669062.0,SF,BOS,mlb,RP,1,0,,,,0.81,2029.0,,2027:arb1;2028:arb2;2029:arb3,0,0.0,1.0,,,,Cot's via Wayback (research_contracts_2026.csv); arbitration-eligible 2027-29,15.7% walk rate; 31.7% strikeout rate
+T06,Carlos Gutierrez,806872.0,SF,BOS,prospect,OF,0,0,,,14.0,,,,,0,,,,,MLB.com 2026-08-04 (BOS No. 14 after trade),,
+T07,Clay Holmes,605280.0,NYM,CHC,mlb,SP,1,0,,,,13.0,2026.0,,,1,4.0,1.0,,IL since May 15 (fractured right fibula); on rehab assignment,,MLB.com 2026-08-03 ($12M 2027 option he is near-certain to decline); B-Ref salary,Option asymmetry: he keeps it only if he pitches poorly
+T07,Tyrone Taylor,621438.0,NYM,CHC,mlb,OF,0,0,,,,3.8,2026.0,,,0,0.0,1.0,,,,MLB.com 2026-08-03 (FA after 2026); B-Ref salary,
+T07,Jefferson Rojas,800473.0,CHC,NYM,prospect,IF,0,0,63.0,2.0,1.0,,,,,0,,,,,MLB.com 2026-08-03 (CHC No. 2; MLB No. 63),,
+T08,Luis Castillo,622491.0,SEA,CWS,mlb,SP,1,0,,,,22.75,2027.0,2027:22.75,,0,0.0,1.0,,,,Cot's via Wayback (research_contracts_2026.csv); MLB.com reported $24.15M; $25M 2028 vesting option (180 IP in 2027),5.06 ERA; 19.4% K rate (career low)
+T08,Seranthony Domínguez,622554.0,CWS,SEA,mlb,RP,1,0,,,,7.0,2027.0,2027:12.0,,0,0.0,1.0,,,,MLB.com 2026-08-01 ($7M 2026; $10M 2027; $2M buyout on 2028 mutual option),White Sox sent cash to cover his salary (modelled as a separate cash asset)
+T08,Boston Smith,695722.0,CWS,SEA,prospect,C,0,0,,15.0,14.0,,,,,0,,,,,MLB.com 2026-08-01 (CHW No. 15),,
+T08,Nolan Jones,666134.0,CWS,SEA,fixed,OF,0,0,,,,,,,,0,,,0.5,,,,Minor League outfielder at trade; $2M 2026 salary (off 40-man)
+T08,Cash (covers Domínguez salary),,CWS,SEA,cash,,0,0,,,,,,,,0,,,13.4,,,,Amount not reported; modelled as the rest of 2026 salary + 2027 salary + $2M buyout (discounted). MLB.com: Seattle received money to account for Domínguez
+T09,José Soriano,667755.0,LAA,TOR,mlb,SP,1,0,,,,2.9,2028.0,,2027:arb2;2028:arb3,0,0.0,1.0,,,,MLB.com 2026-08-03 (control through 2028 per Toronto coverage); B-Ref salary,3.29 ERA in 22 starts
+T09,Arjun Nimmala,805796.0,TOR,LAA,prospect,IF,0,0,43.0,2.0,2.0,,,,,0,,,,,MLB.com 2026-08-03 (MLB No. 43),,
+T09,Eddie Micheletti Jr.,804446.0,TOR,LAA,prospect,OF,0,0,,,,,,,,0,,,,,MLB.com 2026-08-03 (not in TOR Top 30),,
+T09,Angel Rivero,821022.0,TOR,LAA,prospect,SP,1,0,,,,,,,,0,,,,,MLB.com 2026-08-03 (not in TOR Top 30),,
+T10,Freddy Peralta,642547.0,NYM,TB,mlb,SP,1,0,,,,8.0,2026.0,,,0,0.0,1.0,,,,MLB.com 2026-08-02 ($8M; FA after 2026),4.99 ERA in 113.2 IP
+T10,Aidan Smith,806223.0,TB,NYM,prospect,OF,0,0,,15.0,12.0,,,,,0,,,,,MLB.com 2026-08-02 (TB No. 15),,
+T10,Gary Gill Hill,804541.0,TB,NYM,prospect,SP,1,0,,26.0,17.0,,,,,0,,,,,MLB.com 2026-08-02 (TB No. 26),,
+T10,Émilien Pitre,692150.0,TB,NYM,prospect,IF,0,0,,27.0,15.0,,,,,0,,,,,MLB.com 2026-08-02 (TB No. 27),,
+T11,Kevin Gausman,592332.0,TOR,CHC,mlb,SP,1,0,,,,23.0,2026.0,,,0,0.0,1.0,,,,MLB.com 2026-08-02 (final year of 5/$110M); B-Ref salary,4.38 ERA
+T11,Ty Southisene,807257.0,CHC,TOR,prospect,IF,0,0,,13.0,17.0,,,,,0,,,,,MLB.com 2026-08-02 (CHC No. 13),,
+T11,Brett Bateman,703520.0,CHC,TOR,prospect,OF,0,0,,21.0,20.0,,,,,0,,,,,MLB.com 2026-08-02 (CHC No. 21),,
+T12,Casey Mize,663554.0,DET,SD,mlb,SP,1,0,,,,6.15,2026.0,,,0,0.0,1.0,,Nagging groin injury (two IL stints); velocity down ~1.5 mph in last start,,MLB.com 2026-08-03 (FA after 2026); B-Ref salary,2.70 ERA in 16 starts
+T12,Gage Workman,669398.0,DET,SD,fixed,IF,0,0,,,,,,,,0,,,0.3,,,,Fringe infielder
+T12,Kash Mayfield,824026.0,SD,DET,prospect,SP,1,0,,2.0,6.0,,,,,0,,,,,MLB.com 2026-08-03 (SD No. 2),,2024 No. 25 overall pick
+T12,Jackson Wolf,680232.0,SD,DET,prospect,SP,1,0,,,,,,,,0,,,,,MLB.com 2026-08-04 (unranked),,
+T13,Robbie Ray,592662.0,SF,SD,mlb,SP,1,0,,,,25.0,2026.0,,,0,0.0,0.5,,,,MLB.com 2026-08-03 (teams split remainder of $25M; FA after 2026),3.08 ERA in 22 games
+T13,Miguel Mendez,700280.0,SD,SF,prospect,SP,1,0,,4.0,13.0,,,,,0,,,,,MLB.com 2026-08-03 (SD No. 4),,
+T13,Joniel Hernandez,836592.0,SD,SF,prospect,IF,0,0,,9.0,21.0,,,,,0,,,,,MLB.com 2026-08-03 (SD No. 9),,
+T14,Liam Hicks,689414.0,MIA,TB,mlb,C,0,1,,,,0.79,2030.0,,2027:pre;2028:arb1;2029:arb2;2030:arb3,0,0.0,1.0,,,,MLB.com 2026-08-03 (control through 2030; arbitration from 2028),Former Rule 5 pick
+T14,Brayden Taylor,694966.0,TB,MIA,prospect,IF,0,0,,16.0,10.0,,,,,0,,,,,MLB.com 2026-08-03 (TB No. 16),,2023 first-round pick
+T14,Jacob Kisting,827526.0,TB,MIA,prospect,SP,1,0,,26.0,22.0,,,,,0,,,,,MLB.com 2026-08-03 (TB No. 26),,
+T14,Adrian Santana,803745.0,TB,MIA,prospect,IF,0,0,,27.0,23.0,,,,,0,,,,,MLB.com 2026-08-03 (TB No. 27),,
+T15,Luis Arraez,650333.0,SF,PHI,mlb,IF,0,0,,,,12.0,2026.0,,,0,0.0,1.0,,,,MLB.com 2026-08-03 (FA after 2026); B-Ref salary,Three-time batting champion
+T15,Caleb Kilian,668873.0,SF,PHI,mlb,RP,1,0,,,,0.85,2031.0,,2027:pre;2028:pre;2029:arb1;2030:arb2;2031:arb3,0,0.0,1.0,,,,Cot's via Wayback (research_contracts_2026.csv); MLBTR: controllable through 2031,
+T15,Ramon Marquez,827408.0,PHI,SF,prospect,SP,1,0,,4.0,7.0,,,,,0,,,,,MLB.com 2026-08-03 (PHI No. 4),,1.68 ERA across two levels
+T15,Marty Gair,700248.0,PHI,SF,prospect,RP,1,0,,,,,,,,0,,,,,MLB.com 2026-08-04 (unranked),,High-A reliever
+T16,Daulton Varsho,662139.0,TOR,HOU,mlb,OF,0,0,,,,10.75,2026.0,,,0,0.0,1.0,,,,MLB.com 2026-08-03 (FA after 2026); B-Ref salary,Toronto also sent cash (amount not reported)
+T16,Spencer Arrighetti,681293.0,HOU,TOR,mlb,SP,1,0,,,,0.78,2029.0,,2027:pre;2028:arb1;2029:arb2,1,15.0,1.0,,IL since Jul 25 (right foot nerve irritation),,MLB.com 2026-08-03 (control through 2029),
+T17,Heliot Ramos,671218.0,SF,NYY,mlb,OF,0,0,,,,0.81,2029.0,,2027:arb1;2028:arb2;2029:arb3,0,0.0,1.0,,,,Cot's via Wayback (research_contracts_2026.csv); arbitration-eligible 2027-29,
+T17,Henry Lalane,700649.0,NYY,SF,prospect,SP,1,0,,5.0,9.0,,,,,0,,,,,MLB.com 2026-08-03 (NYY No. 5),,
+T17,Kaeden Kent,809763.0,NYY,SF,prospect,IF,0,0,,13.0,22.0,,,,,0,,,,,MLB.com 2026-08-03 (NYY No. 13),,
+T18,Taylor Ward,621493.0,BAL,SEA,mlb,OF,0,0,,,,12.175,2026.0,,,0,0.0,1.0,,,,MLB.com 2026-08-03 ($12.175M; FA after 2026),
+T18,Alex Hoppe,695380.0,SEA,BAL,fixed,RP,1,0,,,,,,,,0,,,0.5,,,,Reliever; unranked
+T18,Brock Moore,822160.0,SEA,BAL,prospect,SP,1,0,,,,,,,,0,,,,,MLB.com 2026-08-03 (outside SEA Top 30),,
+T18,Harrison Kreiling,801653.0,SEA,BAL,prospect,SP,1,0,,,,,,,,0,,,,,MLB.com 2026-08-03 (outside SEA Top 30),,
+T19,Lars Nootbaar,663457.0,STL,ARI,mlb,OF,0,0,,,,5.35,2027.0,,2027:arb3,0,0.0,1.0,,,,MLB.com 2026-08-04 (control through 2027; final arbitration after 2026); B-Ref salary,
+T19,Daniel Eagen,811666.0,ARI,STL,prospect,SP,1,0,,5.0,17.0,,,,,0,,,,,MLB.com 2026-08-04 (ARI No. 5; now STL No. 17),,
+T19,Sandro Santana,811139.0,ARI,STL,prospect,SP,1,0,,26.0,22.0,,,,,0,,,,,MLB.com 2026-08-04 (ARI No. 26; now STL No. 22),,
+T19,PTBNL (ARI to STL),,ARI,STL,fixed,,0,0,,,,,,,,0,,,0.5,,,,Player to be named later
+T20,Jo Adell,666176.0,LAA,CLE,mlb,OF,0,0,,,,5.2,2027.0,,2027:arb3,0,0.0,1.0,,,,MLB.com 2026-08-04 (club control through 2027); B-Ref salary,
+T20,Jacob Cozart,695524.0,CLE,LAA,prospect,C,0,1,,18.0,18.0,,,,,0,,,,,MLB.com 2026-08-04 (CLE No. 18; 2024 second-round pick),,
+T21,Luke Weaver,596133.0,NYM,PIT,mlb,RP,1,0,,,,9.5,2027.0,2027:5.0,,0,0.0,0.077,,,,MLB.com 2026-08-03 (two-year $22M deal; Pirates pay ~$238K of 2026 and $5M of the $11M 2027 salary),Mets sent cash covering most of his remaining salary
+T21,Sammy Stafura,806230.0,PIT,NYM,prospect,IF,0,0,,9.0,10.0,,,,,0,,,,,MLB.com 2026-08-03 (PIT No. 9; now NYM No. 10),,
+T22,Dustin May,669160.0,STL,MIL,mlb,SP,1,0,,,,12.5,2026.0,,,0,0.0,1.0,,,,MLB.com 2026-08-04 ($12.5M; $20M mutual option for 2027 with $0.5M buyout),
+T22,JoJo Romero,668941.0,STL,MIL,mlb,RP,1,0,,,,4.26,2026.0,,,0,0.0,1.0,,,,MLB.com 2026-08-04 ($4.26M; free agent after 2026),
+T22,Alexander Frias,825484.0,MIL,STL,prospect,OF,0,0,,11.0,4.0,,,,,0,,,,,MLB.com 2026-08-04 (MIL No. 11; now STL No. 4),,
+T22,Josiah Ragsdale,828824.0,MIL,STL,prospect,OF,0,0,,13.0,10.0,,,,,0,,,,,MLB.com 2026-08-04 (MIL No. 13; now STL No. 10),,
+T23,Ryan Zeferjahn,666171.0,LAA,CHC,mlb,RP,1,0,,,,0.78,2030.0,,2027:pre;2028:arb1;2029:arb2;2030:arb3,0,0.0,1.0,,,,MLB.com 2026-08-04 (pre-arbitration until 2028; control through 2030),
+T23,Moisés Ballesteros,694208.0,CHC,LAA,mlb,IF,0,0,,,,0.78,2031.0,,2027:pre;2028:pre;2029:arb1;2030:arb2;2031:arb3,0,0.0,1.0,,,,Control estimate (debuted May 2025),Cubs No. 1 prospect entering 2026; .231/.303/.385 in 59 games before a June demotion
+T23,Mason McGwire,702576.0,CHC,LAA,prospect,SP,1,0,,18.0,15.0,,,,,0,,,,,MLB.com 2026-08-04 (CHC No. 18; now LAA No. 15),,
+T24,Jeff Hoffman,656546.0,TOR,MIN,mlb,RP,1,0,,,,11.0,2027.0,2027:11.0,,0,0.0,1.0,,,,MLB.com 2026-08-04 (three-year $33M deal; free agent after 2027; Twins pay the ~$3.25M left in 2026),Toronto also sent cash (amount not reported)
+T24,Dasan Hill,815598.0,MIN,TOR,prospect,SP,1,0,,7.0,6.0,,,,,0,,,,,MLB.com 2026-08-04 (MIN No. 7; now TOR No. 6),,
+T24,John Klein,804619.0,MIN,TOR,prospect,SP,1,0,,17.0,25.0,,,,,0,,,,,MLB.com 2026-08-04 (MIN No. 17; now TOR No. 25),,
+T24,Dameury Pena,808365.0,MIN,TOR,prospect,IF,0,0,,,,,,,,0,,,,,MLB.com 2026-08-04 (unranked),,
+T24,International bonus pool space (MIN to TOR),,MIN,TOR,fixed,,0,0,,,,,,,,0,,,0.5,,,,Amount not reported
+T25,Kris Bubic,663460.0,KC,LAD,mlb,SP,1,0,,,,6.15,2026.0,,,1,20.0,1.0,,"60-day IL since May 15 (forearm, then shoulder); on a throwing progression",,MLB.com 2026-08-04 (free agent after 2026); B-Ref salary,
+T25,Carlos Duran,679922.0,LAD,KC,prospect,RP,1,0,,,,,,,,0,,,,,"MLB.com 2026-08-04 (unranked; 40-man reliever, 3.38 ERA at Triple-A)",,
+T26,Nathaniel Lowe,663993.0,CIN,CLE,mlb,IF,0,0,,,,1.75,2026.0,,,0,0.0,1.0,,,,"FanGraphs contract history (minor-league deal, $1.75M when selected 2026-03-23); MLB.com Feb 2026 (Reds minor-league deal)",Cincinnati also sent cash (amount not reported)
+T26,Alejandro Rivera,821122.0,CLE,CIN,prospect,SP,1,0,,,,,,,,0,,,,,MLB.com 2026-08-04 (unranked),,
+T26,Juan Brito,682877.0,CLE,CIN,prospect,IF,0,0,,29.0,,,,,,0,,,,,MLB.com 2026-08-04 (CLE No. 29; designated for assignment that day),,

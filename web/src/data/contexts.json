@@ -1,0 +1,1733 @@
+[
+ {
+  "trade": "T01",
+  "team": "DET",
+  "role": "seller",
+  "W": 53,
+  "L": 58,
+  "pPlayoffs": 0.2696,
+  "pDivision": 0.0964,
+  "leverage": 0.0932,
+  "leverageZips": 0.093,
+  "zips": {
+   "div_after": 5.9,
+   "div_before": 23.9,
+   "playoff_after": 9.9,
+   "playoff_before": 32.2,
+   "playoff_change": -22.3,
+   "ws_after": 0.3,
+   "ws_before": 3.2,
+   "ws_change": -2.9
+  },
+  "fangraphs": {
+   "record_aug1_run": "52-58",
+   "playoff_pct_aug1": 27.3,
+   "div_pct_aug1": 16.3,
+   "record_aug2_run": "53-58",
+   "playoff_pct_aug2": 20.1,
+   "div_pct_aug2": 12.3,
+   "ws_pct_aug2": 1.1
+  },
+  "fangraphsUsed": {
+   "date": "Aug 1",
+   "playoff": 27.3
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -8.0,
+   "finalW": 76,
+   "finalL": 86
+  }
+ },
+ {
+  "trade": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "W": 69,
+  "L": 42,
+  "pPlayoffs": 1.0,
+  "pDivision": 0.9964,
+  "leverage": 0.0001,
+  "leverageZips": 0.0,
+  "zips": {
+   "div_after": 99.6,
+   "div_before": 99.2,
+   "playoff_after": 100.0,
+   "playoff_before": 100.0,
+   "playoff_change": 0.0,
+   "ws_after": 23.1,
+   "ws_before": 19.8,
+   "ws_change": 3.3
+  },
+  "fangraphs": {
+   "record_aug1_run": "69-41",
+   "playoff_pct_aug1": 100.0,
+   "div_pct_aug1": 99.8,
+   "record_aug2_run": "69-42",
+   "playoff_pct_aug2": 100.0,
+   "div_pct_aug2": 99.9,
+   "ws_pct_aug2": 30.4
+  },
+  "fangraphsUsed": {
+   "date": "Aug 1",
+   "playoff": 100.0
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 14.0,
+   "finalW": 100,
+   "finalL": 62
+  }
+ },
+ {
+  "trade": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "W": 54,
+  "L": 58,
+  "pPlayoffs": 0.068,
+  "pDivision": 0.0003,
+  "leverage": 0.042,
+  "leverageZips": 0.1002,
+  "zips": {
+   "div_after": 0.2,
+   "div_before": 1.4,
+   "playoff_after": 16.2,
+   "playoff_before": 33.7,
+   "playoff_change": -17.5,
+   "ws_after": 0.4,
+   "ws_before": 2.3,
+   "ws_change": -1.9
+  },
+  "fangraphs": {
+   "record_aug1_run": "54-56",
+   "playoff_pct_aug1": 26.5,
+   "div_pct_aug1": 0.6,
+   "record_aug2_run": "54-57",
+   "playoff_pct_aug2": 23.2,
+   "div_pct_aug2": 0.3,
+   "ws_pct_aug2": 1.1
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 23.2
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -4.5,
+   "finalW": 79,
+   "finalL": 82
+  }
+ },
+ {
+  "trade": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "W": 60,
+  "L": 51,
+  "pPlayoffs": 0.9404,
+  "pDivision": 0.1234,
+  "leverage": 0.0256,
+  "leverageZips": 0.0318,
+  "zips": {
+   "div_after": 30.1,
+   "div_before": 26.7,
+   "playoff_after": 96.2,
+   "playoff_before": 91.7,
+   "playoff_change": 4.5,
+   "ws_after": 10.4,
+   "ws_before": 8.7,
+   "ws_change": 1.7
+  },
+  "fangraphs": {
+   "record_aug1_run": "58-51",
+   "playoff_pct_aug1": 76.9,
+   "div_pct_aug1": 6.9,
+   "record_aug2_run": "59-51",
+   "playoff_pct_aug2": 82.2,
+   "div_pct_aug2": 8.1,
+   "ws_pct_aug2": 4.5
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 82.2
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 7.0,
+   "finalW": 87,
+   "finalL": 75
+  }
+ },
+ {
+  "trade": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "W": 57,
+  "L": 56,
+  "pPlayoffs": 0.406,
+  "pDivision": 0.1398,
+  "leverage": 0.1023,
+  "leverageZips": 0.097,
+  "zips": {
+   "div_after": 38.2,
+   "div_before": 24.9,
+   "playoff_after": 50.1,
+   "playoff_before": 33.3,
+   "playoff_change": 16.8,
+   "ws_after": 4.0,
+   "ws_before": 2.2,
+   "ws_change": 1.8
+  },
+  "fangraphs": {
+   "record_aug1_run": "56-55",
+   "playoff_pct_aug1": 41.9,
+   "div_pct_aug1": 26.6,
+   "record_aug2_run": "56-56",
+   "playoff_pct_aug2": 40.6,
+   "div_pct_aug2": 26.8,
+   "ws_pct_aug2": 1.9
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 40.6
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 5.0,
+   "finalW": 85,
+   "finalL": 77
+  }
+ },
+ {
+  "trade": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "W": 55,
+  "L": 58,
+  "pPlayoffs": 0.133,
+  "pDivision": 0.0013,
+  "leverage": 0.066,
+  "leverageZips": 0.003,
+  "zips": {
+   "div_after": 0.0,
+   "div_before": 0.0,
+   "playoff_after": 0.1,
+   "playoff_before": 0.4,
+   "playoff_change": -0.3,
+   "ws_after": 0.0,
+   "ws_before": 0.0,
+   "ws_change": 0.0
+  },
+  "fangraphs": {
+   "record_aug1_run": "55-56",
+   "playoff_pct_aug1": 6.0,
+   "div_pct_aug1": 0.1,
+   "record_aug2_run": "55-57",
+   "playoff_pct_aug2": 4.0,
+   "div_pct_aug2": 0.1,
+   "ws_pct_aug2": 0.0
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 4.0
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -11.0,
+   "finalW": 77,
+   "finalL": 85
+  }
+ },
+ {
+  "trade": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "W": 62,
+  "L": 49,
+  "pPlayoffs": 0.9889,
+  "pDivision": 0.3214,
+  "leverage": 0.006,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "62-48",
+   "playoff_pct_aug1": 98.2,
+   "div_pct_aug1": 42.9,
+   "record_aug2_run": "62-49",
+   "playoff_pct_aug2": 97.6,
+   "div_pct_aug2": 32.4,
+   "ws_pct_aug2": 10.4
+  },
+  "fangraphsUsed": {
+   "date": "Aug 1",
+   "playoff": 98.2
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 13.5,
+   "finalW": 93,
+   "finalL": 68
+  }
+ },
+ {
+  "trade": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "W": 55,
+  "L": 57,
+  "pPlayoffs": 0.1731,
+  "pDivision": 0.0024,
+  "leverage": 0.0709,
+  "leverageZips": 0.003,
+  "zips": {
+   "div_after": 0.0,
+   "div_before": 0.0,
+   "playoff_after": 0.1,
+   "playoff_before": 0.4,
+   "playoff_change": -0.3,
+   "ws_after": 0.0,
+   "ws_before": 0.0,
+   "ws_change": 0.0
+  },
+  "fangraphs": {
+   "record_aug1_run": "55-56",
+   "playoff_pct_aug1": 6.0,
+   "div_pct_aug1": 0.1,
+   "record_aug2_run": "55-57",
+   "playoff_pct_aug2": 4.0,
+   "div_pct_aug2": 0.1,
+   "ws_pct_aug2": 0.0
+  },
+  "fangraphsUsed": {
+   "date": "Aug 1",
+   "playoff": 6.0
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -11.0,
+   "finalW": 77,
+   "finalL": 85
+  }
+ },
+ {
+  "trade": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "W": 53,
+  "L": 49,
+  "pPlayoffs": 0.7946,
+  "pDivision": 0.0544,
+  "leverage": 0.0605,
+  "leverageZips": 0.0318,
+  "zips": {
+   "div_after": 30.1,
+   "div_before": 26.7,
+   "playoff_after": 96.2,
+   "playoff_before": 91.7,
+   "playoff_change": 4.5,
+   "ws_after": 10.4,
+   "ws_before": 8.7,
+   "ws_change": 1.7
+  },
+  "fangraphs": {
+   "record_aug1_run": "58-51",
+   "playoff_pct_aug1": 76.9,
+   "div_pct_aug1": 6.9,
+   "record_aug2_run": "59-51",
+   "playoff_pct_aug2": 82.2,
+   "div_pct_aug2": 8.1,
+   "ws_pct_aug2": 4.5
+  },
+  "fangraphsUsed": {
+   "date": "Aug 1",
+   "playoff": 76.9
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 7.0,
+   "finalW": 87,
+   "finalL": 75
+  }
+ },
+ {
+  "trade": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "W": 52,
+  "L": 52,
+  "pPlayoffs": 0.2738,
+  "pDivision": 0.0104,
+  "leverage": 0.0854,
+  "leverageZips": 0.003,
+  "zips": {
+   "div_after": 0.0,
+   "div_before": 0.0,
+   "playoff_after": 0.1,
+   "playoff_before": 0.4,
+   "playoff_change": -0.3,
+   "ws_after": 0.0,
+   "ws_before": 0.0,
+   "ws_change": 0.0
+  },
+  "fangraphs": {
+   "record_aug1_run": "55-56",
+   "playoff_pct_aug1": 6.0,
+   "div_pct_aug1": 0.1,
+   "record_aug2_run": "55-57",
+   "playoff_pct_aug2": 4.0,
+   "div_pct_aug2": 0.1,
+   "ws_pct_aug2": 0.0
+  },
+  "fangraphsUsed": {
+   "date": "Aug 1",
+   "playoff": 6.0
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -11.0,
+   "finalW": 77,
+   "finalL": 85
+  }
+ },
+ {
+  "trade": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "W": 60,
+  "L": 51,
+  "pPlayoffs": 0.9404,
+  "pDivision": 0.1234,
+  "leverage": 0.0256,
+  "leverageZips": 0.0318,
+  "zips": {
+   "div_after": 30.1,
+   "div_before": 26.7,
+   "playoff_after": 96.2,
+   "playoff_before": 91.7,
+   "playoff_change": 4.5,
+   "ws_after": 10.4,
+   "ws_before": 8.7,
+   "ws_change": 1.7
+  },
+  "fangraphs": {
+   "record_aug1_run": "58-51",
+   "playoff_pct_aug1": 76.9,
+   "div_pct_aug1": 6.9,
+   "record_aug2_run": "59-51",
+   "playoff_pct_aug2": 82.2,
+   "div_pct_aug2": 8.1,
+   "ws_pct_aug2": 4.5
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 82.2
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 7.0,
+   "finalW": 87,
+   "finalL": 75
+  }
+ },
+ {
+  "trade": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "W": 47,
+  "L": 65,
+  "pPlayoffs": 0.0002,
+  "pDivision": 0.0,
+  "leverage": 0.0003,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "47-63",
+   "playoff_pct_aug1": 0.3,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "47-64",
+   "playoff_pct_aug2": 0.1,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.0
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 0.1
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -23.0,
+   "finalW": 65,
+   "finalL": 97
+  }
+ },
+ {
+  "trade": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "W": 63,
+  "L": 49,
+  "pPlayoffs": 0.9508,
+  "pDivision": 0.0558,
+  "leverage": 0.0218,
+  "leverageZips": 0.0297,
+  "zips": {
+   "div_after": 21.9,
+   "div_before": 17.3,
+   "playoff_after": 96.2,
+   "playoff_before": 92.8,
+   "playoff_change": 3.4,
+   "ws_after": 7.7,
+   "ws_before": 6.0,
+   "ws_change": 1.7
+  },
+  "fangraphs": {
+   "record_aug1_run": "62-48",
+   "playoff_pct_aug1": 92.0,
+   "div_pct_aug1": 10.9,
+   "record_aug2_run": "63-48",
+   "playoff_pct_aug2": 93.1,
+   "div_pct_aug2": 11.7,
+   "ws_pct_aug2": 4.5
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 93.1
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 3.0,
+   "finalW": 89,
+   "finalL": 73
+  }
+ },
+ {
+  "trade": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "W": 47,
+  "L": 66,
+  "pPlayoffs": 0.0001,
+  "pDivision": 0.0,
+  "leverage": 0.0001,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "47-64",
+   "playoff_pct_aug1": 0.5,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "47-65",
+   "playoff_pct_aug2": 0.2,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.0
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 0.2
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -14.0,
+   "finalW": 74,
+   "finalL": 88
+  }
+ },
+ {
+  "trade": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "W": 58,
+  "L": 51,
+  "pPlayoffs": 0.8432,
+  "pDivision": 0.677,
+  "leverage": 0.0536,
+  "leverageZips": 0.0982,
+  "zips": {
+   "div_after": 40.5,
+   "div_before": 36.0,
+   "playoff_after": 52.9,
+   "playoff_before": 45.4,
+   "playoff_change": 7.5,
+   "ws_after": 1.5,
+   "ws_before": 1.5,
+   "ws_change": 0.0
+  },
+  "fangraphs": {
+   "record_aug1_run": "58-51",
+   "playoff_pct_aug1": 50.4,
+   "div_pct_aug1": 35.7,
+   "record_aug2_run": "58-52",
+   "playoff_pct_aug2": 52.0,
+   "div_pct_aug2": 39.5,
+   "ws_pct_aug2": 1.6
+  },
+  "fangraphsUsed": {
+   "date": "Aug 1",
+   "playoff": 50.4
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 4.0,
+   "finalW": 84,
+   "finalL": 78
+  }
+ },
+ {
+  "trade": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "W": 53,
+  "L": 58,
+  "pPlayoffs": 0.252,
+  "pDivision": 0.2024,
+  "leverage": 0.0883,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "53-58",
+   "playoff_pct_aug1": 40.9,
+   "div_pct_aug1": 28.7,
+   "record_aug2_run": "54-58",
+   "playoff_pct_aug2": 47.2,
+   "div_pct_aug2": 33.0,
+   "ws_pct_aug2": 4.9
+  },
+  "fangraphsUsed": {
+   "date": "Aug 1",
+   "playoff": 40.9
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -8.0,
+   "finalW": 76,
+   "finalL": 86
+  }
+ },
+ {
+  "trade": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "W": 43,
+  "L": 69,
+  "pPlayoffs": 0.0,
+  "pDivision": 0.0,
+  "leverage": 0.0001,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "42-68",
+   "playoff_pct_aug1": 0.0,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "42-69",
+   "playoff_pct_aug2": 0.0,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.0
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 0.0
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -22.0,
+   "finalW": 62,
+   "finalL": 100
+  }
+ },
+ {
+  "trade": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "W": 52,
+  "L": 60,
+  "pPlayoffs": 0.018,
+  "pDivision": 0.0,
+  "leverage": 0.0164,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "51-59",
+   "playoff_pct_aug1": 7.9,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "52-59",
+   "playoff_pct_aug2": 9.1,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.4
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 9.1
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -5.0,
+   "finalW": 79,
+   "finalL": 83
+  }
+ },
+ {
+  "trade": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "W": 47,
+  "L": 65,
+  "pPlayoffs": 0.0001,
+  "pDivision": 0.0,
+  "leverage": 0.0002,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "47-64",
+   "playoff_pct_aug1": 0.5,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "47-65",
+   "playoff_pct_aug2": 0.2,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.0
+  },
+  "fangraphsUsed": {
+   "date": "Aug 1",
+   "playoff": 0.5
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -14.0,
+   "finalW": 74,
+   "finalL": 88
+  }
+ },
+ {
+  "trade": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "W": 65,
+  "L": 45,
+  "pPlayoffs": 0.9973,
+  "pDivision": 0.5938,
+  "leverage": 0.0016,
+  "leverageZips": 0.0262,
+  "zips": {
+   "div_after": 29.8,
+   "div_before": 32.4,
+   "playoff_after": 95.9,
+   "playoff_before": 93.5,
+   "playoff_change": 2.4,
+   "ws_after": 2.9,
+   "ws_before": 3.1,
+   "ws_change": -0.2
+  },
+  "fangraphs": {
+   "record_aug1_run": "64-45",
+   "playoff_pct_aug1": 98.3,
+   "div_pct_aug1": 49.6,
+   "record_aug2_run": "65-45",
+   "playoff_pct_aug2": 99.0,
+   "div_pct_aug2": 59.1,
+   "ws_pct_aug2": 6.8
+  },
+  "fangraphsUsed": {
+   "date": "Aug 1",
+   "playoff": 98.3
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 18.0,
+   "finalW": 98,
+   "finalL": 64
+  }
+ },
+ {
+  "trade": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "W": 63,
+  "L": 48,
+  "pPlayoffs": 0.9602,
+  "pDivision": 0.0533,
+  "leverage": 0.0181,
+  "leverageZips": 0.0297,
+  "zips": {
+   "div_after": 21.9,
+   "div_before": 17.3,
+   "playoff_after": 96.2,
+   "playoff_before": 92.8,
+   "playoff_change": 3.4,
+   "ws_after": 7.7,
+   "ws_before": 6.0,
+   "ws_change": 1.7
+  },
+  "fangraphs": {
+   "record_aug1_run": "62-48",
+   "playoff_pct_aug1": 92.0,
+   "div_pct_aug1": 10.9,
+   "record_aug2_run": "63-48",
+   "playoff_pct_aug2": 93.1,
+   "div_pct_aug2": 11.7,
+   "ws_pct_aug2": 4.5
+  },
+  "fangraphsUsed": {
+   "date": "Aug 1",
+   "playoff": 92.0
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 3.0,
+   "finalW": 89,
+   "finalL": 73
+  }
+ },
+ {
+  "trade": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "W": 52,
+  "L": 59,
+  "pPlayoffs": 0.0351,
+  "pDivision": 0.0001,
+  "leverage": 0.0231,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "51-59",
+   "playoff_pct_aug1": 7.9,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "52-59",
+   "playoff_pct_aug2": 9.1,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.4
+  },
+  "fangraphsUsed": {
+   "date": "Aug 1",
+   "playoff": 7.9
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -5.0,
+   "finalW": 79,
+   "finalL": 83
+  }
+ },
+ {
+  "trade": "T12",
+  "team": "DET",
+  "role": "seller",
+  "W": 54,
+  "L": 58,
+  "pPlayoffs": 0.3229,
+  "pDivision": 0.1101,
+  "leverage": 0.1013,
+  "leverageZips": 0.093,
+  "zips": {
+   "div_after": 5.9,
+   "div_before": 23.9,
+   "playoff_after": 9.9,
+   "playoff_before": 32.2,
+   "playoff_change": -22.3,
+   "ws_after": 0.3,
+   "ws_before": 3.2,
+   "ws_change": -2.9
+  },
+  "fangraphs": {
+   "record_aug1_run": "52-58",
+   "playoff_pct_aug1": 27.3,
+   "div_pct_aug1": 16.3,
+   "record_aug2_run": "53-58",
+   "playoff_pct_aug2": 20.1,
+   "div_pct_aug2": 12.3,
+   "ws_pct_aug2": 1.1
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 20.1
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -8.0,
+   "finalW": 76,
+   "finalL": 86
+  }
+ },
+ {
+  "trade": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "W": 58,
+  "L": 54,
+  "pPlayoffs": 0.3282,
+  "pDivision": 0.0008,
+  "leverage": 0.0971,
+  "leverageZips": 0.0948,
+  "zips": {
+   "div_after": 0.1,
+   "div_before": 0.2,
+   "playoff_after": 43.5,
+   "playoff_before": 34.9,
+   "playoff_change": 8.6,
+   "ws_after": 2.0,
+   "ws_before": 1.5,
+   "ws_change": 0.5
+  },
+  "fangraphs": {
+   "record_aug1_run": "56-54",
+   "playoff_pct_aug1": 24.1,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "57-54",
+   "playoff_pct_aug2": 24.5,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.6
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 24.5
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 5.0,
+   "finalW": 91,
+   "finalL": 71
+  }
+ },
+ {
+  "trade": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "W": 58,
+  "L": 54,
+  "pPlayoffs": 0.3282,
+  "pDivision": 0.0008,
+  "leverage": 0.0971,
+  "leverageZips": 0.0948,
+  "zips": {
+   "div_after": 0.1,
+   "div_before": 0.2,
+   "playoff_after": 43.5,
+   "playoff_before": 34.9,
+   "playoff_change": 8.6,
+   "ws_after": 2.0,
+   "ws_before": 1.5,
+   "ws_change": 0.5
+  },
+  "fangraphs": {
+   "record_aug1_run": "56-54",
+   "playoff_pct_aug1": 24.1,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "57-54",
+   "playoff_pct_aug2": 24.5,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.6
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 24.5
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 5.0,
+   "finalW": 91,
+   "finalL": 71
+  }
+ },
+ {
+  "trade": "T13",
+  "team": "SF",
+  "role": "seller",
+  "W": 47,
+  "L": 65,
+  "pPlayoffs": 0.0002,
+  "pDivision": 0.0,
+  "leverage": 0.0003,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "47-63",
+   "playoff_pct_aug1": 0.3,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "47-64",
+   "playoff_pct_aug2": 0.1,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.0
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 0.1
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -23.0,
+   "finalW": 65,
+   "finalL": 97
+  }
+ },
+ {
+  "trade": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "W": 58,
+  "L": 55,
+  "pPlayoffs": 0.3196,
+  "pDivision": 0.0072,
+  "leverage": 0.0936,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "56-55",
+   "playoff_pct_aug1": 19.7,
+   "div_pct_aug1": 1.0,
+   "record_aug2_run": "57-55",
+   "playoff_pct_aug2": 20.3,
+   "div_pct_aug2": 0.7,
+   "ws_pct_aug2": 0.4
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 20.3
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -8.0,
+   "finalW": 80,
+   "finalL": 82
+  }
+ },
+ {
+  "trade": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "W": 65,
+  "L": 46,
+  "pPlayoffs": 0.9944,
+  "pDivision": 0.4777,
+  "leverage": 0.0027,
+  "leverageZips": 0.0262,
+  "zips": {
+   "div_after": 29.8,
+   "div_before": 32.4,
+   "playoff_after": 95.9,
+   "playoff_before": 93.5,
+   "playoff_change": 2.4,
+   "ws_after": 2.9,
+   "ws_before": 3.1,
+   "ws_change": -0.2
+  },
+  "fangraphs": {
+   "record_aug1_run": "64-45",
+   "playoff_pct_aug1": 98.3,
+   "div_pct_aug1": 49.6,
+   "record_aug2_run": "65-45",
+   "playoff_pct_aug2": 99.0,
+   "div_pct_aug2": 59.1,
+   "ws_pct_aug2": 6.8
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 99.0
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 18.0,
+   "finalW": 98,
+   "finalL": 64
+  }
+ },
+ {
+  "trade": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "W": 59,
+  "L": 53,
+  "pPlayoffs": 0.4784,
+  "pDivision": 0.0167,
+  "leverage": 0.1038,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "57-53",
+   "playoff_pct_aug1": 68.4,
+   "div_pct_aug1": 8.8,
+   "record_aug2_run": "58-53",
+   "playoff_pct_aug2": 69.7,
+   "div_pct_aug2": 8.0,
+   "ws_pct_aug2": 4.5
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 69.7
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 2.0,
+   "finalW": 88,
+   "finalL": 74
+  }
+ },
+ {
+  "trade": "T15",
+  "team": "SF",
+  "role": "seller",
+  "W": 47,
+  "L": 65,
+  "pPlayoffs": 0.0002,
+  "pDivision": 0.0,
+  "leverage": 0.0003,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "47-63",
+   "playoff_pct_aug1": 0.3,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "47-64",
+   "playoff_pct_aug2": 0.1,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.0
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 0.1
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -23.0,
+   "finalW": 65,
+   "finalL": 97
+  }
+ },
+ {
+  "trade": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "W": 58,
+  "L": 55,
+  "pPlayoffs": 0.6192,
+  "pDivision": 0.5513,
+  "leverage": 0.0903,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "56-55",
+   "playoff_pct_aug1": 45.7,
+   "div_pct_aug1": 33.2,
+   "record_aug2_run": "57-55",
+   "playoff_pct_aug2": 50.9,
+   "div_pct_aug2": 36.8,
+   "ws_pct_aug2": 2.9
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 50.9
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 1.0,
+   "finalW": 81,
+   "finalL": 81
+  }
+ },
+ {
+  "trade": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "W": 52,
+  "L": 60,
+  "pPlayoffs": 0.018,
+  "pDivision": 0.0,
+  "leverage": 0.0164,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "51-59",
+   "playoff_pct_aug1": 7.9,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "52-59",
+   "playoff_pct_aug2": 9.1,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.4
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 9.1
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -5.0,
+   "finalW": 79,
+   "finalL": 83
+  }
+ },
+ {
+  "trade": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "W": 63,
+  "L": 49,
+  "pPlayoffs": 0.9914,
+  "pDivision": 0.3987,
+  "leverage": 0.0051,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "62-48",
+   "playoff_pct_aug1": 98.2,
+   "div_pct_aug1": 42.9,
+   "record_aug2_run": "62-49",
+   "playoff_pct_aug2": 97.6,
+   "div_pct_aug2": 32.4,
+   "ws_pct_aug2": 10.4
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 97.6
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 13.5,
+   "finalW": 93,
+   "finalL": 68
+  }
+ },
+ {
+  "trade": "T17",
+  "team": "SF",
+  "role": "seller",
+  "W": 47,
+  "L": 65,
+  "pPlayoffs": 0.0002,
+  "pDivision": 0.0,
+  "leverage": 0.0003,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "47-63",
+   "playoff_pct_aug1": 0.3,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "47-64",
+   "playoff_pct_aug2": 0.1,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.0
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 0.1
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -23.0,
+   "finalW": 65,
+   "finalL": 97
+  }
+ },
+ {
+  "trade": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "W": 54,
+  "L": 58,
+  "pPlayoffs": 0.068,
+  "pDivision": 0.0003,
+  "leverage": 0.042,
+  "leverageZips": 0.1002,
+  "zips": {
+   "div_after": 0.2,
+   "div_before": 1.4,
+   "playoff_after": 16.2,
+   "playoff_before": 33.7,
+   "playoff_change": -17.5,
+   "ws_after": 0.4,
+   "ws_before": 2.3,
+   "ws_change": -1.9
+  },
+  "fangraphs": {
+   "record_aug1_run": "54-56",
+   "playoff_pct_aug1": 26.5,
+   "div_pct_aug1": 0.6,
+   "record_aug2_run": "54-57",
+   "playoff_pct_aug2": 23.2,
+   "div_pct_aug2": 0.3,
+   "ws_pct_aug2": 1.1
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 23.2
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -4.5,
+   "finalW": 79,
+   "finalL": 82
+  }
+ },
+ {
+  "trade": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "W": 55,
+  "L": 58,
+  "pPlayoffs": 0.3147,
+  "pDivision": 0.245,
+  "leverage": 0.0953,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "53-58",
+   "playoff_pct_aug1": 40.9,
+   "div_pct_aug1": 28.7,
+   "record_aug2_run": "54-58",
+   "playoff_pct_aug2": 47.2,
+   "div_pct_aug2": 33.0,
+   "ws_pct_aug2": 4.9
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 47.2
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -8.0,
+   "finalW": 76,
+   "finalL": 86
+  }
+ },
+ {
+  "trade": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "W": 59,
+  "L": 53,
+  "pPlayoffs": 0.5493,
+  "pDivision": 0.0024,
+  "leverage": 0.099,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": null,
+  "fangraphsUsed": null,
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -2.0,
+   "finalW": 86,
+   "finalL": 76
+  }
+ },
+ {
+  "trade": "T19",
+  "team": "STL",
+  "role": "seller",
+  "W": 55,
+  "L": 57,
+  "pPlayoffs": 0.0802,
+  "pDivision": 0.0,
+  "leverage": 0.0471,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": null,
+  "fangraphsUsed": null,
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -11.0,
+   "finalW": 77,
+   "finalL": 85
+  }
+ },
+ {
+  "trade": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "W": 57,
+  "L": 56,
+  "pPlayoffs": 0.406,
+  "pDivision": 0.1398,
+  "leverage": 0.1023,
+  "leverageZips": 0.097,
+  "zips": {
+   "div_after": 38.2,
+   "div_before": 24.9,
+   "playoff_after": 50.1,
+   "playoff_before": 33.3,
+   "playoff_change": 16.8,
+   "ws_after": 4.0,
+   "ws_before": 2.2,
+   "ws_change": 1.8
+  },
+  "fangraphs": {
+   "record_aug1_run": "56-55",
+   "playoff_pct_aug1": 41.9,
+   "div_pct_aug1": 26.6,
+   "record_aug2_run": "56-56",
+   "playoff_pct_aug2": 40.6,
+   "div_pct_aug2": 26.8,
+   "ws_pct_aug2": 1.9
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 40.6
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 5.0,
+   "finalW": 85,
+   "finalL": 77
+  }
+ },
+ {
+  "trade": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "W": 43,
+  "L": 69,
+  "pPlayoffs": 0.0,
+  "pDivision": 0.0,
+  "leverage": 0.0001,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "42-68",
+   "playoff_pct_aug1": 0.0,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "42-69",
+   "playoff_pct_aug2": 0.0,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.0
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 0.0
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -22.0,
+   "finalW": 62,
+   "finalL": 100
+  }
+ },
+ {
+  "trade": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "W": 47,
+  "L": 66,
+  "pPlayoffs": 0.0001,
+  "pDivision": 0.0,
+  "leverage": 0.0001,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "47-64",
+   "playoff_pct_aug1": 0.5,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "47-65",
+   "playoff_pct_aug2": 0.2,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.0
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 0.2
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -14.0,
+   "finalW": 74,
+   "finalL": 88
+  }
+ },
+ {
+  "trade": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "W": 56,
+  "L": 57,
+  "pPlayoffs": 0.1526,
+  "pDivision": 0.0,
+  "leverage": 0.0681,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": null,
+  "fangraphsUsed": null,
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -6.0,
+   "finalW": 82,
+   "finalL": 80
+  }
+ },
+ {
+  "trade": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "W": 69,
+  "L": 42,
+  "pPlayoffs": 1.0,
+  "pDivision": 0.9442,
+  "leverage": 0.0,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": null,
+  "fangraphsUsed": null,
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 17.0,
+   "finalW": 103,
+   "finalL": 59
+  }
+ },
+ {
+  "trade": "T22",
+  "team": "STL",
+  "role": "seller",
+  "W": 55,
+  "L": 57,
+  "pPlayoffs": 0.0802,
+  "pDivision": 0.0,
+  "leverage": 0.0471,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": null,
+  "fangraphsUsed": null,
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -11.0,
+   "finalW": 77,
+   "finalL": 85
+  }
+ },
+ {
+  "trade": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "W": 63,
+  "L": 49,
+  "pPlayoffs": 0.9508,
+  "pDivision": 0.0558,
+  "leverage": 0.0218,
+  "leverageZips": 0.0297,
+  "zips": {
+   "div_after": 21.9,
+   "div_before": 17.3,
+   "playoff_after": 96.2,
+   "playoff_before": 92.8,
+   "playoff_change": 3.4,
+   "ws_after": 7.7,
+   "ws_before": 6.0,
+   "ws_change": 1.7
+  },
+  "fangraphs": {
+   "record_aug1_run": "62-48",
+   "playoff_pct_aug1": 92.0,
+   "div_pct_aug1": 10.9,
+   "record_aug2_run": "63-48",
+   "playoff_pct_aug2": 93.1,
+   "div_pct_aug2": 11.7,
+   "ws_pct_aug2": 4.5
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 93.1
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 3.0,
+   "finalW": 89,
+   "finalL": 73
+  }
+ },
+ {
+  "trade": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "W": 43,
+  "L": 69,
+  "pPlayoffs": 0.0,
+  "pDivision": 0.0,
+  "leverage": 0.0001,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "42-68",
+   "playoff_pct_aug1": 0.0,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "42-69",
+   "playoff_pct_aug2": 0.0,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.0
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 0.0
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -22.0,
+   "finalW": 62,
+   "finalL": 100
+  }
+ },
+ {
+  "trade": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "W": 56,
+  "L": 57,
+  "pPlayoffs": 0.187,
+  "pDivision": 0.0539,
+  "leverage": 0.0786,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": null,
+  "fangraphsUsed": null,
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -7.0,
+   "finalW": 77,
+   "finalL": 85
+  }
+ },
+ {
+  "trade": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "W": 52,
+  "L": 60,
+  "pPlayoffs": 0.018,
+  "pDivision": 0.0,
+  "leverage": 0.0164,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "51-59",
+   "playoff_pct_aug1": 7.9,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "52-59",
+   "playoff_pct_aug2": 9.1,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.4
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 9.1
+  },
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -5.0,
+   "finalW": 79,
+   "finalL": 83
+  }
+ },
+ {
+  "trade": "T25",
+  "team": "KC",
+  "role": "seller",
+  "W": 46,
+  "L": 67,
+  "pPlayoffs": 0.0001,
+  "pDivision": 0.0,
+  "leverage": 0.0001,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": null,
+  "fangraphsUsed": null,
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -15.0,
+   "finalW": 69,
+   "finalL": 93
+  }
+ },
+ {
+  "trade": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "W": 69,
+  "L": 43,
+  "pPlayoffs": 1.0,
+  "pDivision": 0.9968,
+  "leverage": 0.0,
+  "leverageZips": 0.0,
+  "zips": {
+   "div_after": 99.6,
+   "div_before": 99.2,
+   "playoff_after": 100.0,
+   "playoff_before": 100.0,
+   "playoff_change": 0.0,
+   "ws_after": 23.1,
+   "ws_before": 19.8,
+   "ws_change": 3.3
+  },
+  "fangraphs": {
+   "record_aug1_run": "69-41",
+   "playoff_pct_aug1": 100.0,
+   "div_pct_aug1": 99.8,
+   "record_aug2_run": "69-42",
+   "playoff_pct_aug2": 100.0,
+   "div_pct_aug2": 99.9,
+   "ws_pct_aug2": 30.4
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 100.0
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 14.0,
+   "finalW": 100,
+   "finalL": 62
+  }
+ },
+ {
+  "trade": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "W": 53,
+  "L": 58,
+  "pPlayoffs": 0.0101,
+  "pDivision": 0.0,
+  "leverage": 0.0097,
+  "leverageZips": null,
+  "zips": null,
+  "fangraphs": null,
+  "fangraphsUsed": null,
+  "outcome": {
+   "madePlayoffs": false,
+   "margin": -13.0,
+   "finalW": 75,
+   "finalL": 87
+  }
+ },
+ {
+  "trade": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "W": 57,
+  "L": 56,
+  "pPlayoffs": 0.406,
+  "pDivision": 0.1398,
+  "leverage": 0.1023,
+  "leverageZips": 0.097,
+  "zips": {
+   "div_after": 38.2,
+   "div_before": 24.9,
+   "playoff_after": 50.1,
+   "playoff_before": 33.3,
+   "playoff_change": 16.8,
+   "ws_after": 4.0,
+   "ws_before": 2.2,
+   "ws_change": 1.8
+  },
+  "fangraphs": {
+   "record_aug1_run": "56-55",
+   "playoff_pct_aug1": 41.9,
+   "div_pct_aug1": 26.6,
+   "record_aug2_run": "56-56",
+   "playoff_pct_aug2": 40.6,
+   "div_pct_aug2": 26.8,
+   "ws_pct_aug2": 1.9
+  },
+  "fangraphsUsed": {
+   "date": "Aug 2",
+   "playoff": 40.6
+  },
+  "outcome": {
+   "madePlayoffs": true,
+   "margin": 5.0,
+   "finalW": 85,
+   "finalL": 77
+  }
+ }
+]

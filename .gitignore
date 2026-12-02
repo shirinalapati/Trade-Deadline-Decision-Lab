@@ -1,0 +1,18 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Cached third-party downloads (recreated by src/run_pipeline.py).
+# MLB.com article text and Baseball-Reference/Savant data are not redistributed.
+data/raw/
+
+# Web app
+web/node_modules/
+web/dist/
+.vercel/
+*.log
+*.tsbuildinfo

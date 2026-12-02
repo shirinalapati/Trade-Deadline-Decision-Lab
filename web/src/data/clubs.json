@@ -1,0 +1,686 @@
+[
+ {
+  "team": "ARI",
+  "name": "Diamondbacks",
+  "trades": [
+   "T19"
+  ],
+  "roles": [
+   "buyer"
+  ],
+  "contextNet": -8.3602,
+  "marketNet": -6.3204,
+  "rosWarChange": 0.3878,
+  "zips": null,
+  "fangraphs": null
+ },
+ {
+  "team": "BAL",
+  "name": "Orioles",
+  "trades": [
+   "T02",
+   "T18"
+  ],
+  "roles": [
+   "seller",
+   "seller"
+  ],
+  "contextNet": 81.1744,
+  "marketNet": 70.8271,
+  "rosWarChange": -1.1925,
+  "zips": {
+   "div_after": 0.2,
+   "div_before": 1.4,
+   "playoff_after": 16.2,
+   "playoff_before": 33.7,
+   "playoff_change": -17.5,
+   "ws_after": 0.4,
+   "ws_before": 2.3,
+   "ws_change": -1.9
+  },
+  "fangraphs": {
+   "record_aug1_run": "54-56",
+   "playoff_pct_aug1": 26.5,
+   "div_pct_aug1": 0.6,
+   "record_aug2_run": "54-57",
+   "playoff_pct_aug2": 23.2,
+   "div_pct_aug2": 0.3,
+   "ws_pct_aug2": 1.1
+  }
+ },
+ {
+  "team": "BOS",
+  "name": "Red Sox",
+  "trades": [
+   "T02",
+   "T05",
+   "T06"
+  ],
+  "roles": [
+   "buyer",
+   "swap",
+   "seller"
+  ],
+  "contextNet": -113.6844,
+  "marketNet": -108.4946,
+  "rosWarChange": 0.5284,
+  "zips": {
+   "div_after": 30.1,
+   "div_before": 26.7,
+   "playoff_after": 96.2,
+   "playoff_before": 91.7,
+   "playoff_change": 4.5,
+   "ws_after": 10.4,
+   "ws_before": 8.7,
+   "ws_change": 1.7
+  },
+  "fangraphs": {
+   "record_aug1_run": "58-51",
+   "playoff_pct_aug1": 76.9,
+   "div_pct_aug1": 6.9,
+   "record_aug2_run": "59-51",
+   "playoff_pct_aug2": 82.2,
+   "div_pct_aug2": 8.1,
+   "ws_pct_aug2": 4.5
+  }
+ },
+ {
+  "team": "CHC",
+  "name": "Cubs",
+  "trades": [
+   "T07",
+   "T11",
+   "T23"
+  ],
+  "roles": [
+   "buyer",
+   "buyer",
+   "buyer"
+  ],
+  "contextNet": -81.4757,
+  "marketNet": -66.6495,
+  "rosWarChange": 1.4819,
+  "zips": {
+   "div_after": 21.9,
+   "div_before": 17.3,
+   "playoff_after": 96.2,
+   "playoff_before": 92.8,
+   "playoff_change": 3.4,
+   "ws_after": 7.7,
+   "ws_before": 6.0,
+   "ws_change": 1.7
+  },
+  "fangraphs": {
+   "record_aug1_run": "62-48",
+   "playoff_pct_aug1": 92.0,
+   "div_pct_aug1": 10.9,
+   "record_aug2_run": "63-48",
+   "playoff_pct_aug2": 93.1,
+   "div_pct_aug2": 11.7,
+   "ws_pct_aug2": 4.5
+  }
+ },
+ {
+  "team": "CIN",
+  "name": "Reds",
+  "trades": [
+   "T26"
+  ],
+  "roles": [
+   "seller"
+  ],
+  "contextNet": 5.8346,
+  "marketNet": 2.263,
+  "rosWarChange": -0.3363,
+  "zips": null,
+  "fangraphs": null
+ },
+ {
+  "team": "CLE",
+  "name": "Guardians",
+  "trades": [
+   "T03",
+   "T20",
+   "T26"
+  ],
+  "roles": [
+   "buyer",
+   "buyer",
+   "buyer"
+  ],
+  "contextNet": -5.9877,
+  "marketNet": 1.8081,
+  "rosWarChange": 1.541,
+  "zips": {
+   "div_after": 38.2,
+   "div_before": 24.9,
+   "playoff_after": 50.1,
+   "playoff_before": 33.3,
+   "playoff_change": 16.8,
+   "ws_after": 4.0,
+   "ws_before": 2.2,
+   "ws_change": 1.8
+  },
+  "fangraphs": {
+   "record_aug1_run": "56-55",
+   "playoff_pct_aug1": 41.9,
+   "div_pct_aug1": 26.6,
+   "record_aug2_run": "56-56",
+   "playoff_pct_aug2": 40.6,
+   "div_pct_aug2": 26.8,
+   "ws_pct_aug2": 1.9
+  }
+ },
+ {
+  "team": "CWS",
+  "name": "White Sox",
+  "trades": [
+   "T08"
+  ],
+  "roles": [
+   "buyer"
+  ],
+  "contextNet": -31.065,
+  "marketNet": -29.3514,
+  "rosWarChange": 0.2146,
+  "zips": {
+   "div_after": 40.5,
+   "div_before": 36.0,
+   "playoff_after": 52.9,
+   "playoff_before": 45.4,
+   "playoff_change": 7.5,
+   "ws_after": 1.5,
+   "ws_before": 1.5,
+   "ws_change": 0.0
+  },
+  "fangraphs": {
+   "record_aug1_run": "58-51",
+   "playoff_pct_aug1": 50.4,
+   "div_pct_aug1": 35.7,
+   "record_aug2_run": "58-52",
+   "playoff_pct_aug2": 52.0,
+   "div_pct_aug2": 39.5,
+   "ws_pct_aug2": 1.6
+  }
+ },
+ {
+  "team": "DET",
+  "name": "Tigers",
+  "trades": [
+   "T01",
+   "T12"
+  ],
+  "roles": [
+   "seller",
+   "seller"
+  ],
+  "contextNet": 112.3581,
+  "marketNet": 101.6056,
+  "rosWarChange": -1.9702,
+  "zips": {
+   "div_after": 5.9,
+   "div_before": 23.9,
+   "playoff_after": 9.9,
+   "playoff_before": 32.2,
+   "playoff_change": -22.3,
+   "ws_after": 0.3,
+   "ws_before": 3.2,
+   "ws_change": -2.9
+  },
+  "fangraphs": {
+   "record_aug1_run": "52-58",
+   "playoff_pct_aug1": 27.3,
+   "div_pct_aug1": 16.3,
+   "record_aug2_run": "53-58",
+   "playoff_pct_aug2": 20.1,
+   "div_pct_aug2": 12.3,
+   "ws_pct_aug2": 1.1
+  }
+ },
+ {
+  "team": "HOU",
+  "name": "Astros",
+  "trades": [
+   "T16"
+  ],
+  "roles": [
+   "buyer"
+  ],
+  "contextNet": -20.0188,
+  "marketNet": -17.2502,
+  "rosWarChange": 0.4788,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "56-55",
+   "playoff_pct_aug1": 45.7,
+   "div_pct_aug1": 33.2,
+   "record_aug2_run": "57-55",
+   "playoff_pct_aug2": 50.9,
+   "div_pct_aug2": 36.8,
+   "ws_pct_aug2": 2.9
+  }
+ },
+ {
+  "team": "KC",
+  "name": "Royals",
+  "trades": [
+   "T25"
+  ],
+  "roles": [
+   "seller"
+  ],
+  "contextNet": 2.8955,
+  "marketNet": -0.3454,
+  "rosWarChange": -0.2896,
+  "zips": null,
+  "fangraphs": null
+ },
+ {
+  "team": "LAA",
+  "name": "Angels",
+  "trades": [
+   "T09",
+   "T20",
+   "T23"
+  ],
+  "roles": [
+   "seller",
+   "seller",
+   "seller"
+  ],
+  "contextNet": 39.7902,
+  "marketNet": 26.5818,
+  "rosWarChange": -1.1796,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "42-68",
+   "playoff_pct_aug1": 0.0,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "42-69",
+   "playoff_pct_aug2": 0.0,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.0
+  }
+ },
+ {
+  "team": "LAD",
+  "name": "Dodgers",
+  "trades": [
+   "T01",
+   "T25"
+  ],
+  "roles": [
+   "buyer",
+   "buyer"
+  ],
+  "contextNet": -120.4681,
+  "marketNet": -101.9548,
+  "rosWarChange": 1.6533,
+  "zips": {
+   "div_after": 99.6,
+   "div_before": 99.2,
+   "playoff_after": 100.0,
+   "playoff_before": 100.0,
+   "playoff_change": 0.0,
+   "ws_after": 23.1,
+   "ws_before": 19.8,
+   "ws_change": 3.3
+  },
+  "fangraphs": {
+   "record_aug1_run": "69-41",
+   "playoff_pct_aug1": 100.0,
+   "div_pct_aug1": 99.8,
+   "record_aug2_run": "69-42",
+   "playoff_pct_aug2": 100.0,
+   "div_pct_aug2": 99.9,
+   "ws_pct_aug2": 30.4
+  }
+ },
+ {
+  "team": "MIA",
+  "name": "Marlins",
+  "trades": [
+   "T14"
+  ],
+  "roles": [
+   "seller"
+  ],
+  "contextNet": -36.4514,
+  "marketNet": -39.3813,
+  "rosWarChange": -0.525,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "56-55",
+   "playoff_pct_aug1": 19.7,
+   "div_pct_aug1": 1.0,
+   "record_aug2_run": "57-55",
+   "playoff_pct_aug2": 20.3,
+   "div_pct_aug2": 0.7,
+   "ws_pct_aug2": 0.4
+  }
+ },
+ {
+  "team": "MIL",
+  "name": "Brewers",
+  "trades": [
+   "T22"
+  ],
+  "roles": [
+   "buyer"
+  ],
+  "contextNet": -19.2763,
+  "marketNet": -13.0708,
+  "rosWarChange": 0.5541,
+  "zips": null,
+  "fangraphs": null
+ },
+ {
+  "team": "MIN",
+  "name": "Twins",
+  "trades": [
+   "T24"
+  ],
+  "roles": [
+   "buyer"
+  ],
+  "contextNet": -25.2465,
+  "marketNet": -24.0634,
+  "rosWarChange": 0.1825,
+  "zips": null,
+  "fangraphs": null
+ },
+ {
+  "team": "NYM",
+  "name": "Mets",
+  "trades": [
+   "T07",
+   "T10",
+   "T21"
+  ],
+  "roles": [
+   "seller",
+   "seller",
+   "seller"
+  ],
+  "contextNet": 68.7148,
+  "marketNet": 49.6009,
+  "rosWarChange": -1.7078,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "47-64",
+   "playoff_pct_aug1": 0.5,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "47-65",
+   "playoff_pct_aug2": 0.2,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.0
+  }
+ },
+ {
+  "team": "NYY",
+  "name": "Yankees",
+  "trades": [
+   "T04",
+   "T17"
+  ],
+  "roles": [
+   "buyer",
+   "buyer"
+  ],
+  "contextNet": 6.5016,
+  "marketNet": 16.3257,
+  "rosWarChange": 0.904,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "62-48",
+   "playoff_pct_aug1": 98.2,
+   "div_pct_aug1": 42.9,
+   "record_aug2_run": "62-49",
+   "playoff_pct_aug2": 97.6,
+   "div_pct_aug2": 32.4,
+   "ws_pct_aug2": 10.4
+  }
+ },
+ {
+  "team": "PHI",
+  "name": "Phillies",
+  "trades": [
+   "T15"
+  ],
+  "roles": [
+   "buyer"
+  ],
+  "contextNet": -6.8816,
+  "marketNet": -3.9041,
+  "rosWarChange": 0.5992,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "57-53",
+   "playoff_pct_aug1": 68.4,
+   "div_pct_aug1": 8.8,
+   "record_aug2_run": "58-53",
+   "playoff_pct_aug2": 69.7,
+   "div_pct_aug2": 8.0,
+   "ws_pct_aug2": 4.5
+  }
+ },
+ {
+  "team": "PIT",
+  "name": "Pirates",
+  "trades": [
+   "T21"
+  ],
+  "roles": [
+   "buyer"
+  ],
+  "contextNet": -9.2044,
+  "marketNet": -6.9909,
+  "rosWarChange": 0.3111,
+  "zips": null,
+  "fangraphs": null
+ },
+ {
+  "team": "SD",
+  "name": "Padres",
+  "trades": [
+   "T12",
+   "T13"
+  ],
+  "roles": [
+   "buyer",
+   "buyer"
+  ],
+  "contextNet": -37.6712,
+  "marketNet": -31.4127,
+  "rosWarChange": 1.1646,
+  "zips": {
+   "div_after": 0.1,
+   "div_before": 0.2,
+   "playoff_after": 43.5,
+   "playoff_before": 34.9,
+   "playoff_change": 8.6,
+   "ws_after": 2.0,
+   "ws_before": 1.5,
+   "ws_change": 0.5
+  },
+  "fangraphs": {
+   "record_aug1_run": "56-54",
+   "playoff_pct_aug1": 24.1,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "57-54",
+   "playoff_pct_aug2": 24.5,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.6
+  }
+ },
+ {
+  "team": "SEA",
+  "name": "Mariners",
+  "trades": [
+   "T08",
+   "T18"
+  ],
+  "roles": [
+   "seller",
+   "buyer"
+  ],
+  "contextNet": 28.9151,
+  "marketNet": 31.9498,
+  "rosWarChange": 0.5695,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "53-58",
+   "playoff_pct_aug1": 40.9,
+   "div_pct_aug1": 28.7,
+   "record_aug2_run": "54-58",
+   "playoff_pct_aug2": 47.2,
+   "div_pct_aug2": 33.0,
+   "ws_pct_aug2": 4.9
+  }
+ },
+ {
+  "team": "SF",
+  "name": "Giants",
+  "trades": [
+   "T06",
+   "T13",
+   "T15",
+   "T17"
+  ],
+  "roles": [
+   "buyer",
+   "seller",
+   "seller",
+   "seller"
+  ],
+  "contextNet": 33.1016,
+  "marketNet": 13.4992,
+  "rosWarChange": -1.753,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "47-63",
+   "playoff_pct_aug1": 0.3,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "47-64",
+   "playoff_pct_aug2": 0.1,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.0
+  }
+ },
+ {
+  "team": "STL",
+  "name": "Cardinals",
+  "trades": [
+   "T19",
+   "T22"
+  ],
+  "roles": [
+   "seller",
+   "seller"
+  ],
+  "contextNet": 27.2783,
+  "marketNet": 19.3912,
+  "rosWarChange": -0.9419,
+  "zips": null,
+  "fangraphs": null
+ },
+ {
+  "team": "TB",
+  "name": "Rays",
+  "trades": [
+   "T10",
+   "T14"
+  ],
+  "roles": [
+   "buyer",
+   "buyer"
+  ],
+  "contextNet": 16.0781,
+  "marketNet": 28.9332,
+  "rosWarChange": 1.1607,
+  "zips": {
+   "div_after": 29.8,
+   "div_before": 32.4,
+   "playoff_after": 95.9,
+   "playoff_before": 93.5,
+   "playoff_change": 2.4,
+   "ws_after": 2.9,
+   "ws_before": 3.1,
+   "ws_change": -0.2
+  },
+  "fangraphs": {
+   "record_aug1_run": "64-45",
+   "playoff_pct_aug1": 98.3,
+   "div_pct_aug1": 49.6,
+   "record_aug2_run": "65-45",
+   "playoff_pct_aug2": 99.0,
+   "div_pct_aug2": 59.1,
+   "ws_pct_aug2": 6.8
+  }
+ },
+ {
+  "team": "TOR",
+  "name": "Blue Jays",
+  "trades": [
+   "T09",
+   "T11",
+   "T16",
+   "T24"
+  ],
+  "roles": [
+   "buyer",
+   "seller",
+   "seller",
+   "seller"
+  ],
+  "contextNet": 50.6582,
+  "marketNet": 44.8271,
+  "rosWarChange": -0.5998,
+  "zips": null,
+  "fangraphs": {
+   "record_aug1_run": "51-59",
+   "playoff_pct_aug1": 7.9,
+   "div_pct_aug1": 0.0,
+   "record_aug2_run": "52-59",
+   "playoff_pct_aug2": 9.1,
+   "div_pct_aug2": 0.0,
+   "ws_pct_aug2": 0.4
+  }
+ },
+ {
+  "team": "WSH",
+  "name": "Nationals",
+  "trades": [
+   "T03",
+   "T04",
+   "T05"
+  ],
+  "roles": [
+   "seller",
+   "seller",
+   "swap"
+  ],
+  "contextNet": 40.9284,
+  "marketNet": 32.0767,
+  "rosWarChange": -1.2355,
+  "zips": {
+   "div_after": 0.0,
+   "div_before": 0.0,
+   "playoff_after": 0.1,
+   "playoff_before": 0.4,
+   "playoff_change": -0.3,
+   "ws_after": 0.0,
+   "ws_before": 0.0,
+   "ws_change": 0.0
+  },
+  "fangraphs": {
+   "record_aug1_run": "55-56",
+   "playoff_pct_aug1": 6.0,
+   "div_pct_aug1": 0.1,
+   "record_aug2_run": "55-57",
+   "playoff_pct_aug2": 4.0,
+   "div_pct_aug2": 0.1,
+   "ws_pct_aug2": 0.0
+  }
+ }
+]

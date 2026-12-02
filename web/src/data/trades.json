@@ -1,0 +1,762 @@
+[
+ {
+  "id": "T01",
+  "date": "2026-08-02",
+  "dateOfficial": "2026-08-02",
+  "acquirer": "LAD",
+  "provider": "DET",
+  "headline": "Tarik Skubal",
+  "type": "elite rental SP for top-100 prospects",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Back-to-back AL Cy Young winner; free agent after 2026; $32M arbitration record salary",
+  "qo": {
+   "low": 3,
+   "central": 6.0,
+   "high": 9,
+   "note": "Rental; QO comp pick after Round 1 only if Detroit finished under the CBT (it was ~$1M over after the Jul 30 Rogers deal per MLBTR); otherwise after Round 4. Valued $3-9M (central $6M); $15M stress test."
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/tarik-skubal-traded-from-tigers-to-dodgers-for-three-prospects",
+    "title": "Tarik Skubal traded from Tigers to Dodgers for three prospects",
+    "published": "2026-08-02T16:03:00Z",
+    "author": "Jason Beck, Theo DeRosa"
+   },
+   {
+    "url": "https://www.mlb.com/news/tarik-skubal-dodgers-tigers-trade",
+    "title": "Dodgers acquire Tarik Skubal",
+    "published": "2026-08-02T22:57:00Z",
+    "author": "Sonja Chen"
+   }
+  ]
+ },
+ {
+  "id": "T02",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "BOS",
+  "provider": "BAL",
+  "headline": "Adley Rutschman",
+  "type": "controllable C (1.4 seasons) for three top-5 org prospects + MLB C",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Rutschman on IL since Jul 20 (left wrist inflammation; third IL stint of 2026); FA after 2027; Jake Rogers and cash also to BOS",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/adley-rutschman-red-sox-orioles-trade",
+    "title": "Adley Rutschman traded from Orioles to Red Sox",
+    "published": "2026-08-04T01:05:00Z",
+    "author": "Ian Browne"
+   },
+   {
+    "url": "https://www.mlb.com/news/orioles-trade-adley-rutschman-to-red-sox",
+    "title": "Orioles trade Adley Rutschman to Red Sox",
+    "published": "2026-08-04T00:39:00Z",
+    "author": "Jake Rill"
+   }
+  ]
+ },
+ {
+  "id": "T03",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "CLE",
+  "provider": "WSH",
+  "headline": "Foster Griffin",
+  "type": "rental SP (one-year signing) for four lower-ranked players",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "2026 All-Star on a one-year $5.5M deal; FA after 2026",
+  "qo": {
+   "low": -1,
+   "central": 1.0,
+   "high": 3,
+   "note": "Rental; QO possible but acceptance risk at ~$22M given a 4.09 FIP"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/foster-griffin-guardians-trade",
+    "title": "Foster Griffin traded to Guardians",
+    "published": "2026-08-04T02:42:00Z",
+    "author": "Tim Stebbins"
+   }
+  ]
+ },
+ {
+  "id": "T04",
+  "date": "2026-08-02",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "NYY",
+  "provider": "WSH",
+  "headline": "Luis García Jr.",
+  "type": "controllable 1B (1.4 seasons) during career year for four pitchers",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Under club control through 2027",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/nationals-trade-luis-garcia-jr-to-yankees-for-jake-bird-three-prospects",
+    "title": "Nationals trade Luis García Jr. to Yankees for Jake Bird, three prospects",
+    "published": "2026-08-02T23:36:01.055Z",
+    "author": "Jessica Camerato"
+   },
+   {
+    "url": "https://www.mlb.com/news/luis-garcia-jr-yankees-nationals-trade",
+    "title": "Yankees acquire Luis García Jr. from Nationals",
+    "published": "2026-08-02T23:22:00Z",
+    "author": "Zach Sweet"
+   }
+  ]
+ },
+ {
+  "id": "T05",
+  "date": "2026-07-25",
+  "dateOfficial": "2026-07-26",
+  "acquirer": "WSH",
+  "provider": "BOS",
+  "headline": "Connelly Early",
+  "type": "young controllable SP for young controllable infielder",
+  "acquirerRole": "swap",
+  "providerRole": "swap",
+  "notes": "Early on IL (left arm inflammation) at trade; Early FA after 2031; Mead FA after 2030",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/connelly-early-nationals-trade",
+    "title": "Connelly Early traded to Nationals for Curtis Mead",
+    "published": "2026-07-26T04:58:00Z",
+    "author": "Jessica Camerato"
+   },
+   {
+    "url": "https://www.mlb.com/news/curtis-mead-red-sox-trade",
+    "title": "Curtis Mead traded to Red Sox for Connelly Early",
+    "published": "2026-07-26T04:48:00Z",
+    "author": "Ian Browne"
+   }
+  ]
+ },
+ {
+  "id": "T06",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "SF",
+  "provider": "BOS",
+  "headline": "Marcelo Mayer",
+  "type": "former top prospect (injured) for MLB reliever + prospect",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Mayer on IL (left ulna bone stress reaction) since late June",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/red-sox-2026-trade-deadline-additions",
+    "title": "Red Sox 2026 Trade Deadline additions",
+    "published": "2026-08-04T01:21:00Z",
+    "author": "Ian Browne"
+   }
+  ]
+ },
+ {
+  "id": "T07",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "CHC",
+  "provider": "NYM",
+  "headline": "Clay Holmes",
+  "type": "injured SP (player option) + rental OF for top-100 prospect",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Holmes on IL (fractured right fibula) since mid-May; near-certain to decline $12M 2027 option",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/clay-holmes-tyrone-taylor-traded-to-cubs-from-mets",
+    "title": "Clay Holmes, Tyrone Taylor traded to Cubs from Mets",
+    "published": "2026-08-03T22:27:00Z",
+    "author": "Anthony DiComo"
+   },
+   {
+    "url": "https://www.mlb.com/news/mets-trade-clay-holmes-tyrone-taylor-to-cubs",
+    "title": "Mets trade Clay Holmes, Tyrone Taylor to Cubs",
+    "published": "2026-08-03T23:52:00Z",
+    "author": "Anthony DiComo"
+   }
+  ]
+ },
+ {
+  "id": "T08",
+  "date": "2026-08-01",
+  "dateOfficial": "2026-08-02",
+  "acquirer": "CWS",
+  "provider": "SEA",
+  "headline": "Luis Castillo",
+  "type": "declining veteran SP with ~$30M remaining (salary absorbed)",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "White Sox assume remaining salary; Seattle also received money to cover Domínguez",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/luis-castillo-traded-from-mariners-to-white-sox",
+    "title": "Luis Castillo traded from Mariners to White Sox",
+    "published": "2026-08-02T04:47:53.164Z",
+    "author": "Daniel Kramer"
+   },
+   {
+    "url": "https://www.mlb.com/news/luis-castillo-mariners-white-sox-trade",
+    "title": "White Sox acquire Luis Castillo from Mariners",
+    "published": "2026-08-03T00:02:00Z",
+    "author": "Scott Merkin"
+   }
+  ]
+ },
+ {
+  "id": "T09",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "TOR",
+  "provider": "LAA",
+  "headline": "José Soriano",
+  "type": "controllable SP for top-50 prospect by a sub-.500 club",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Soriano under club control through 2028 per Toronto coverage",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/jose-soriano-arjun-nimmala-angels-blue-jays-trade",
+    "title": "Angels trade José Soriano to Blue Jays, Brent Suter to Braves",
+    "published": "2026-08-04T00:13:00Z",
+    "author": "Rhett Bollinger"
+   },
+   {
+    "url": "https://www.mlb.com/news/jose-soriano-blue-jays-angels-trade",
+    "title": "José Soriano traded to Blue Jays from Angels for three prospects",
+    "published": "2026-08-04T00:56:00Z",
+    "author": "Keegan Matheson"
+   }
+  ]
+ },
+ {
+  "id": "T10",
+  "date": "2026-08-02",
+  "dateOfficial": "2026-08-02",
+  "acquirer": "TB",
+  "provider": "NYM",
+  "headline": "Freddy Peralta",
+  "type": "rental SP (buy-low on ERA) for three org top-30 prospects",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "$8M salary; FA after 2026",
+  "qo": {
+   "low": 0,
+   "central": 0.5,
+   "high": 1,
+   "note": "Rental; Mets over the CBT so any comp pick falls after round 4"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/freddy-peralta-rays-mets-trade",
+    "title": "Mets trade Freddy Peralta to Rays for three prospects",
+    "published": "2026-08-02T21:12:00Z",
+    "author": "Anthony DiComo"
+   },
+   {
+    "url": "https://www.mlb.com/news/freddy-peralta-mets-rays-trade",
+    "title": "Rays acquire Freddy Peralta in four-player trade with Mets",
+    "published": "2026-08-02T21:22:00Z",
+    "author": "Adam Berry"
+   }
+  ]
+ },
+ {
+  "id": "T11",
+  "date": "2026-08-02",
+  "dateOfficial": "2026-08-02",
+  "acquirer": "CHC",
+  "provider": "TOR",
+  "headline": "Kevin Gausman",
+  "type": "rental SP for two org top-30 prospects",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Final year of 5-year $110M deal",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": "Gausman previously received a QO (2020) and is ineligible for another"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/blue-jays-trade-kevin-gausman-to-cubs",
+    "title": "Kevin Gausman traded to Cubs by Blue Jays",
+    "published": "2026-08-03T03:34:00Z",
+    "author": "Keegan Matheson"
+   },
+   {
+    "url": "https://www.mlb.com/news/kevin-gausman-traded-blue-jays-to-cubs",
+    "title": "Kevin Gausman traded from Blue Jays to Cubs",
+    "published": "2026-08-03T03:34:00Z",
+    "author": "Keegan Matheson"
+   }
+  ]
+ },
+ {
+  "id": "T12",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "SD",
+  "provider": "DET",
+  "headline": "Casey Mize",
+  "type": "rental SP (groin injury) for org No. 2 prospect",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Mize FA after 2026; velocity down ~1.5 mph in last start",
+  "qo": {
+   "low": 0,
+   "central": 1.5,
+   "high": 4,
+   "note": "Rental; MLB.com noted a comp pick only if he declined a QO and signed for $50M+"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/casey-mize-padres-trade",
+    "title": "Casey Mize traded to Padres from Tigers",
+    "published": "2026-08-03T23:24:00Z",
+    "author": "AJ Cassavell"
+   },
+   {
+    "url": "https://www.mlb.com/news/casey-mize-trade-tigers-padres",
+    "title": "Tigers trade Casey Mize for Padres' No. 2 prospect Kash Mayfield",
+    "published": "2026-08-04T03:35:00Z",
+    "author": "Jason Beck"
+   }
+  ]
+ },
+ {
+  "id": "T13",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "SD",
+  "provider": "SF",
+  "headline": "Robbie Ray",
+  "type": "rental SP for org No. 4 and No. 9 prospects",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Teams split remainder of $25M salary",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": "Ray previously received a QO and is ineligible for another (to verify)"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/robbie-ray-padres-giants-trade",
+    "title": "Robbie Ray traded to Padres from Giants",
+    "published": "2026-08-03T19:33:00Z",
+    "author": "AJ Cassavell"
+   },
+   {
+    "url": "https://www.mlb.com/news/giants-trade-robbie-ray-to-padres",
+    "title": "Giants trade Robbie Ray to Padres",
+    "published": "2026-08-04T00:02:00Z",
+    "author": "Maria Guardado"
+   }
+  ]
+ },
+ {
+  "id": "T14",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "TB",
+  "provider": "MIA",
+  "headline": "Liam Hicks",
+  "type": "controllable C/1B (through 2030) during breakout for three org top-30 prospects",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Former Rule 5 pick; arbitration-eligible from 2028",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/rays-trade-deadline-2026",
+    "title": "Rays acquire Liam Hicks at Trade Deadline 2026",
+    "published": "2026-08-04T03:20:00Z",
+    "author": "Adam Berry"
+   },
+   {
+    "url": "https://www.mlb.com/news/marlins-trade-deadline-2026",
+    "title": "Marlins trade Liam Hicks, Braxton Garrett and acquire Victor Vodnik",
+    "published": "2026-08-04T00:27:00Z",
+    "author": "Christina De Nicola"
+   }
+  ]
+ },
+ {
+  "id": "T15",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "PHI",
+  "provider": "SF",
+  "headline": "Luis Arraez",
+  "type": "rental 2B + controllable RP for org No. 4 prospect",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Arraez FA after 2026",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 1,
+   "note": "Rental; QO unlikely to be offered"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/phillies-acquire-luis-arraez-brooks-raley-trade",
+    "title": "Phillies acquire Luis Arraez, Caleb Kilian, Brooks Raley",
+    "published": "2026-08-04T01:40:00Z",
+    "author": "Todd Zolecki"
+   }
+  ]
+ },
+ {
+  "id": "T16",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "HOU",
+  "provider": "TOR",
+  "headline": "Daulton Varsho",
+  "type": "rental OF for controllable SP",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Arrighetti on IL (right foot) at trade; control through 2029",
+  "qo": {
+   "low": 0,
+   "central": 0.5,
+   "high": 2,
+   "note": "Rental; QO unlikely given 86 OPS+"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/daulton-varsho-astros-blue-jays-trade",
+    "title": "Daulton Varsho traded to Astros from Blue Jays",
+    "published": "2026-08-04T16:00:00Z",
+    "author": "Brian McTaggart"
+   },
+   {
+    "url": "https://www.mlb.com/news/blue-jays-acquire-spencer-arrighetti-trade-daulton-varsho",
+    "title": "Blue Jays acquire Spencer Arrighetti, trade Daulton Varsho",
+    "published": "2026-08-04T01:15:00Z",
+    "author": "Keegan Matheson"
+   }
+  ]
+ },
+ {
+  "id": "T17",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "NYY",
+  "provider": "SF",
+  "headline": "Heliot Ramos",
+  "type": "controllable OF (through 2029) for org No. 5 and No. 13 prospects",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Ramos earning $740K; first arbitration after 2026",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": null
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/heliot-ramos-yankees-giants-trade",
+    "title": "Yankees acquire Heliot Ramos from Giants",
+    "published": "2026-08-04T00:13:00Z",
+    "author": "Bryan Hoch"
+   }
+  ]
+ },
+ {
+  "id": "T18",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "SEA",
+  "provider": "BAL",
+  "headline": "Taylor Ward",
+  "type": "rental OF for three unranked pitchers",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Ward earning $12.175M; FA after 2026",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 1,
+   "note": "Rental; QO unlikely to be offered"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/taylor-ward-trade-mariners-orioles",
+    "title": "Taylor Ward traded to Mariners",
+    "published": "2026-08-04T01:01:00Z",
+    "author": "Daniel Kramer"
+   }
+  ]
+ },
+ {
+  "id": "T19",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "ARI",
+  "provider": "STL",
+  "headline": "Lars Nootbaar",
+  "type": "controllable OF (1.4 seasons) for two org top-30 pitchers + PTBNL",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Nootbaar under control through 2027 (final arbitration year)",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": "Controllable through 2027; no QO decision at stake"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/lars-nootbaar-d-backs-cardinals-trade",
+    "title": "Lars Nootbaar traded to D-backs from Cardinals",
+    "published": "2026-08-04T18:00:00Z",
+    "author": "Steve Gilbert"
+   }
+  ]
+ },
+ {
+  "id": "T20",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "CLE",
+  "provider": "LAA",
+  "headline": "Jo Adell",
+  "type": "controllable OF (1.4 seasons) for org No. 18 catcher",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Adell under club control through 2027; 37 HR in 2025, .682 OPS in 2026",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": "Controllable through 2027"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/jo-adell-traded-to-guardians-from-angels",
+    "title": "Jo Adell traded to Guardians from Angels",
+    "published": "2026-08-04T03:00:00Z",
+    "author": "Tim Stebbins"
+   }
+  ]
+ },
+ {
+  "id": "T21",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "PIT",
+  "provider": "NYM",
+  "headline": "Luke Weaver",
+  "type": "elite RP with 2027 contract (seller pays most of the salary) for org No. 9 prospect",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Mets pay nearly all of 2026 and $6M of 2027; Pirates pay ~$0.24M in 2026 and $5M in 2027",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": "Under contract through 2027"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/luke-weaver-trade-to-pirates-from-mets",
+    "title": "Luke Weaver trade to Pirates from Mets",
+    "published": "2026-08-03T22:10:00Z",
+    "author": "Anthony DiComo, Aiden Stepansky"
+   },
+   {
+    "url": "https://www.mlb.com/news/pirates-deadline-push-heats-up-with-addition-of-luke-weaver-from-mets",
+    "title": "Pirates address bullpen in a big way by adding Luke Weaver, Kirby Yates and Lake Bachar",
+    "published": "2026-08-03T19:29:00.188Z",
+    "author": "Jason Mackey"
+   }
+  ]
+ },
+ {
+  "id": "T22",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "MIL",
+  "provider": "STL",
+  "headline": "Dustin May",
+  "type": "rental SP + rental RP for two org top-15 outfield prospects",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "May: $12.5M with a $20M mutual option for 2027 ($0.5M buyout); Romero a free agent after 2026",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 1,
+   "note": "Rentals; QO unlikely to be offered"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/brewers-trade-deadline-2026",
+    "title": "Brewers acquire Dustin May, JoJo Romero from Cardinals, Antonio Senzatela from Rockies",
+    "published": "2026-08-04T01:14:00Z",
+    "author": "Adam McCalvy"
+   }
+  ]
+ },
+ {
+  "id": "T23",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "CHC",
+  "provider": "LAA",
+  "headline": "Ryan Zeferjahn",
+  "type": "controllable RP (through 2030) for former top prospect C/DH + org No. 18 prospect",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Zeferjahn pre-arbitration until 2028; under control through 2030",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": "Controllable through 2030"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/ryan-zeferjahn-cubs-trade",
+    "title": "Ryan Zeferjahn traded to Cubs",
+    "published": "2026-08-04T00:58:00Z",
+    "author": "Jordan Bastian"
+   }
+  ]
+ },
+ {
+  "id": "T24",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "MIN",
+  "provider": "TOR",
+  "headline": "Jeff Hoffman",
+  "type": "RP with 2027 contract for org No. 7 and No. 17 prospects",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Second year of 3-year $33M deal; free agent after 2027; Twins pay the rest of 2026 (~$3.25M); Toronto also sent cash and received international bonus pool space",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": "Under contract through 2027"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/jeff-hoffman-traded-to-twins-from-blue-jays",
+    "title": "Jeff Hoffman traded to Twins from Blue Jays",
+    "published": "2026-08-04T01:13:00Z",
+    "author": "Matthew Leach"
+   }
+  ]
+ },
+ {
+  "id": "T25",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "LAD",
+  "provider": "KC",
+  "headline": "Kris Bubic",
+  "type": "injured rental SP for unranked reliever",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Bubic on the 60-day IL since May 15 (forearm, then shoulder); free agent after 2026",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": "Injured rental; QO not plausible"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/kris-bubic-trade-royals-dodgers",
+    "title": "Royals trade Kris Bubic to Dodgers at Trade Deadline",
+    "published": "2026-08-04T01:00:00Z",
+    "author": "Anne Rogers"
+   }
+  ]
+ },
+ {
+  "id": "T26",
+  "date": "2026-08-03",
+  "dateOfficial": "2026-08-03",
+  "acquirer": "CLE",
+  "provider": "CIN",
+  "headline": "Nathaniel Lowe",
+  "type": "rental 1B/DH (minor-league signing) for two fringe players",
+  "acquirerRole": "buyer",
+  "providerRole": "seller",
+  "notes": "Lowe signed a minor-league deal with Cincinnati (Feb 2026; $1.75M when selected); Cincinnati also sent cash",
+  "qo": {
+   "low": 0,
+   "central": 0.0,
+   "high": 0,
+   "note": "Rental; QO not plausible"
+  },
+  "sources": [
+   {
+    "url": "https://www.mlb.com/news/foster-griffin-guardians-trade",
+    "title": "Foster Griffin traded to Guardians",
+    "published": "2026-08-04T02:42:00Z",
+    "author": "Tim Stebbins"
+   }
+  ]
+ }
+]

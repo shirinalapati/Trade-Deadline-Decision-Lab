@@ -1,0 +1,230 @@
+{
+ "summary": {
+  "buyers_market": {
+   "n": 25,
+   "spearman": 0.1254,
+   "p_value": 0.5504,
+   "rho_90ci_low": -0.2263,
+   "rho_90ci_high": 0.4736,
+   "sign_agreement": 0.72
+  },
+  "buyers_context": {
+   "n": 25,
+   "spearman": 0.1477,
+   "p_value": 0.4811,
+   "rho_90ci_low": -0.2024,
+   "rho_90ci_high": 0.4945,
+   "sign_agreement": 0.68
+  },
+  "sellers_market": {
+   "n": 25,
+   "spearman": 0.1954,
+   "p_value": 0.3493,
+   "rho_90ci_low": -0.1576,
+   "rho_90ci_high": 0.5453,
+   "sign_agreement": 0.72
+  },
+  "naive_sign_agreement_buyers_always_lose": 0.68,
+  "mean_exante_buyers": -31.1909,
+  "mean_expost_buyers": -55.0156,
+  "mean_exante_sellers": 29.8104,
+  "mean_expost_sellers": 54.5456,
+  "loo_spearman_min": 0.0113,
+  "loo_spearman_max": 0.22
+ },
+ "loo": [
+  {
+   "left_out": "H01",
+   "spearman": 0.1617
+  },
+  {
+   "left_out": "H02",
+   "spearman": 0.1157
+  },
+  {
+   "left_out": "H03",
+   "spearman": 0.1304
+  },
+  {
+   "left_out": "H04",
+   "spearman": 0.1157
+  },
+  {
+   "left_out": "H05",
+   "spearman": 0.1765
+  },
+  {
+   "left_out": "H06",
+   "spearman": 0.0722
+  },
+  {
+   "left_out": "H07",
+   "spearman": 0.22
+  },
+  {
+   "left_out": "H08",
+   "spearman": 0.1174
+  },
+  {
+   "left_out": "H09",
+   "spearman": 0.1574
+  },
+  {
+   "left_out": "H10",
+   "spearman": 0.1174
+  },
+  {
+   "left_out": "H11",
+   "spearman": 0.1157
+  },
+  {
+   "left_out": "H12",
+   "spearman": 0.1217
+  },
+  {
+   "left_out": "H13",
+   "spearman": 0.1696
+  },
+  {
+   "left_out": "H14",
+   "spearman": 0.1148
+  },
+  {
+   "left_out": "H15",
+   "spearman": 0.1243
+  },
+  {
+   "left_out": "H16",
+   "spearman": 0.0843
+  },
+  {
+   "left_out": "H17",
+   "spearman": 0.0635
+  },
+  {
+   "left_out": "H18",
+   "spearman": 0.1574
+  },
+  {
+   "left_out": "H19",
+   "spearman": 0.1957
+  },
+  {
+   "left_out": "H20",
+   "spearman": 0.0635
+  },
+  {
+   "left_out": "H21",
+   "spearman": 0.0113
+  },
+  {
+   "left_out": "H22",
+   "spearman": 0.1904
+  },
+  {
+   "left_out": "H23",
+   "spearman": 0.133
+  },
+  {
+   "left_out": "H24",
+   "spearman": 0.0765
+  },
+  {
+   "left_out": "H25",
+   "spearman": 0.1243
+  }
+ ],
+ "calibration": [
+  {
+   "tier": "P1",
+   "n_prospects": 7,
+   "n_trades": 6,
+   "mean_assumed": 57.1556,
+   "mean_realized": 47.868,
+   "median_realized": 25.1133,
+   "share_positive": 0.5714,
+   "realized_to_assumed": 0.8375,
+   "loo_ratio_min": 0.6345,
+   "loo_ratio_max": 0.9831,
+   "mean_horizon_yrs": 8.2857
+  },
+  {
+   "tier": "P2",
+   "n_prospects": 5,
+   "n_trades": 4,
+   "mean_assumed": 34.4161,
+   "mean_realized": 29.1992,
+   "median_realized": 28.2617,
+   "share_positive": 0.8,
+   "realized_to_assumed": 0.8484,
+   "loo_ratio_min": 0.6539,
+   "loo_ratio_max": 1.0139,
+   "mean_horizon_yrs": 7.6
+  },
+  {
+   "tier": "P3",
+   "n_prospects": 13,
+   "n_trades": 12,
+   "mean_assumed": 23.8352,
+   "mean_realized": 22.4456,
+   "median_realized": 0.0,
+   "share_positive": 0.4615,
+   "realized_to_assumed": 0.9417,
+   "loo_ratio_min": 0.5734,
+   "loo_ratio_max": 1.0999,
+   "mean_horizon_yrs": 8.6923
+  },
+  {
+   "tier": "P4",
+   "n_prospects": 12,
+   "n_trades": 11,
+   "mean_assumed": 11.3698,
+   "mean_realized": 34.6416,
+   "median_realized": 0.45,
+   "share_positive": 0.4167,
+   "realized_to_assumed": 3.0468,
+   "loo_ratio_min": 1.7995,
+   "loo_ratio_max": 3.5094,
+   "mean_horizon_yrs": 7.75
+  },
+  {
+   "tier": "P5",
+   "n_prospects": 11,
+   "n_trades": 9,
+   "mean_assumed": 4.5714,
+   "mean_realized": 14.3776,
+   "median_realized": 0.06,
+   "share_positive": 0.3636,
+   "realized_to_assumed": 3.1451,
+   "loo_ratio_min": 1.9003,
+   "loo_ratio_max": 4.1901,
+   "mean_horizon_yrs": 7.7273
+  },
+  {
+   "tier": "P6",
+   "n_prospects": 9,
+   "n_trades": 7,
+   "mean_assumed": 3.0719,
+   "mean_realized": 23.1074,
+   "median_realized": 0.0,
+   "share_positive": 0.4444,
+   "realized_to_assumed": 7.5221,
+   "loo_ratio_min": 3.611,
+   "loo_ratio_max": 8.7141,
+   "mean_horizon_yrs": 8.3333
+  },
+  {
+   "tier": "P7",
+   "n_prospects": 10,
+   "n_trades": 7,
+   "mean_assumed": 0.8761,
+   "mean_realized": -0.3584,
+   "median_realized": 0.0,
+   "share_positive": 0.1,
+   "realized_to_assumed": -0.4091,
+   "loo_ratio_min": -1.8676,
+   "loo_ratio_max": 1.1324,
+   "mean_horizon_yrs": 8.0
+  }
+ ]
+}

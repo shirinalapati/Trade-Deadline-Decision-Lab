@@ -1,0 +1,26 @@
+trade_id,date_announced,date_official,acquirer,provider,headline_asset,trade_type,acquirer_role,provider_role,qo_alt_low,qo_alt_central,qo_alt_high,categories,notes
+H01,2014-07-31,2014-07-31,BAL,BOS,Andrew Miller,rental elite RP for a pitching prospect,buyer,seller,0,0.5,2,seller prospect win; less-publicized,Miller was a pending free agent
+H02,2014-07-31,2014-07-31,DET,TB,David Price,controllable ace (1.4 seasons) in a three-team deal,buyer,seller,0,0,0,criticized initially then successful (TB),Three-team trade with SEA (Austin Jackson to SEA; Nick Franklin to TB)
+H03,2015-07-26,2015-07-26,KC,CIN,Johnny Cueto,rental ace for three pitching prospects,buyer,seller,2,5,8,successful contender rental; prospects underdelivered,Royals won 2015 World Series
+H04,2015-07-30,2015-07-30,TOR,DET,David Price,rental ace for three LHP prospects,buyer,seller,2,5,8,rental ace sold by fringe contender,Detroit was near .500 when it sold
+H05,2015-07-30,2015-07-30,HOU,MIL,Carlos Gómez,controllable OF (1.4 seasons) + SP for four prospects,buyer,seller,0,0,0,buyer sacrificed excessive future value,Hader was not a top prospect at the time
+H06,2016-07-25,2016-07-25,CHC,NYY,Aroldis Chapman,rental closer for top-30 overall prospect,buyer,seller,2,4,6,both benefited; fringe contender sold,Cubs won 2016 World Series; Chapman re-signed with NYY as FA
+H07,2016-07-31,2016-07-31,CLE,NYY,Andrew Miller,controllable elite RP (2.4 seasons) for top prospects,buyer,seller,0,0,0,successful contender acquisition; prospects underdelivered,Cleveland reached the 2016 World Series
+H08,2016-08-01,2016-08-01,LAD,OAK,Rich Hill,rental SP (one-year signing) + rental OF for three pitching prospects,buyer,seller,0,1,3,sign-and-flip; both benefited,Hill was on a one-year $6M deal
+H09,2016-08-01,2016-08-01,TEX,MIL,Jonathan Lucroy,controllable C (1.4 seasons) + RP for top prospects,buyer,seller,0,0,0,praised initially then disappointing (TEX); top prospect did not fulfill expectations,Brinson later centerpiece of the Jan 2018 Yelich trade
+H10,2016-07-30,2016-07-30,WSH,PIT,Mark Melancon,rental closer for controllable MLB reliever,buyer,seller,0,1,3,seller win; buyer sacrificed future value,Rivero (Vázquez) became an All-Star closer
+H11,2017-07-13,2017-07-13,CHC,CWS,José Quintana,controllable SP (3.4 seasons) for top-10 prospect package,buyer,seller,0,0,0,seller prospect win; buyer sacrificed excessive future value,Crosstown trade before the deadline
+H12,2017-07-31,2017-07-31,NYY,OAK,Sonny Gray,controllable SP (2.4 seasons) for three top-100 prospects,buyer,seller,0,0,0,expensive acquisition underperformed; praised initially,
+H13,2017-07-31,2017-07-31,LAD,TEX,Yu Darvish,rental ace for three prospects,buyer,seller,2,5,8,expensive rental underperformed in October,Darvish struggled in the World Series
+H14,2017-08-31,2017-08-31,HOU,DET,Justin Verlander,expensive ace (2.1 seasons) for three prospects,buyer,seller,0,0,0,successful contender acquisition; prospects underdelivered,August waiver-period trade; Detroit paid $16M of 2018-19 salary
+H15,2018-07-18,2018-07-18,LAD,BAL,Manny Machado,rental star SS for five prospects,buyer,seller,2,5,8,rental star; top prospect did not fulfill expectations,Dodgers lost 2018 World Series
+H16,2018-07-31,2018-07-31,PIT,TB,Chris Archer,controllable SP (3.2 seasons incl. options) for MLB-ready young players,buyer,seller,0,0,0,expensive acquisition underperformed; buyer sacrificed excessive future value,Baz was the player to be named later (Aug 14 2018)
+H17,2019-07-28,2019-07-28,NYM,TOR,Marcus Stroman,controllable SP (1.4 seasons) for two pitching prospects,buyer,seller,0,0,0,fringe buyer of controllable SP,Mets were below .500 when they bought
+H18,2021-07-30,2021-07-30,LAD,WSH,Max Scherzer,rental ace + controllable SS (1.4 seasons) for four prospects,buyer,seller,2,5,8,seller rebuild trade; mixed,
+H19,2021-07-30,2021-07-30,NYM,CHC,Javier Báez,rental SS + SP for one injured top prospect,buyer,seller,1,3,5,seller prospect win (long horizon),Crow-Armstrong was recovering from shoulder surgery
+H20,2021-07-26,2021-07-26,SD,PIT,Adam Frazier,controllable 2B (1.4 seasons) during career year for three prospects,buyer,seller,0,0,0,sell-high on a career year,
+H21,2022-08-02,2022-08-02,SD,WSH,Juan Soto,superstar OF (2.4 seasons) + rental 1B for elite prospect package,buyer,seller,0,0,0,seller rebuild trade; seller prospect win,
+H22,2022-08-01,2022-08-01,HOU,BOS,Christian Vázquez,rental C for two prospects,buyer,seller,0,0,0,both benefited; catcher analog,Astros won 2022 World Series
+H23,2022-08-01,2022-08-01,STL,PIT,José Quintana,rental SP (one-year signing) + RP for MLB SP + prospect,buyer,seller,0,0,0,sign-and-flip,Quintana signed a one-year $2M deal with Pittsburgh
+H24,2023-07-30,2023-07-30,TEX,STL,Jordan Montgomery,rental SP + rental RP for three prospects,buyer,seller,2,4,6,successful contender rental,Rangers won 2023 World Series
+H25,2023-08-01,2023-08-01,PHI,DET,Michael Lorenzen,rental SP (one-year signing; All-Star) for one prospect,buyer,seller,0,0,1,sign-and-flip,Lorenzen signed a one-year $8.5M deal with Detroit

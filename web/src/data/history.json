@@ -1,0 +1,2408 @@
+[
+ {
+  "id": "H01",
+  "date": "2014-07-31",
+  "acquirer": "BAL",
+  "provider": "BOS",
+  "headline": "Andrew Miller",
+  "type": "rental elite RP for a pitching prospect",
+  "categories": "seller prospect win; less-publicized",
+  "notes": "Miller was a pending free agent",
+  "sides": [
+   {
+    "team": "BAL",
+    "role": "buyer",
+    "p_playoffs": 0.828,
+    "market_net": -6.3139,
+    "context_net": -7.4309,
+    "real_net": -98.5616,
+    "real_war_in": 0.96,
+    "real_war_out": 14.0,
+    "made_playoffs": true
+   },
+   {
+    "team": "BOS",
+    "role": "seller",
+    "p_playoffs": 0.0001,
+    "market_net": 5.8139,
+    "context_net": 7.7148,
+    "real_net": 98.5616,
+    "real_war_in": 14.0,
+    "real_war_out": 0.96,
+    "made_playoffs": false
+   }
+  ],
+  "assets": [
+   {
+    "player": "Andrew Miller",
+    "from": "BOS",
+    "to": "BAL",
+    "kind": "mlb",
+    "tier": "mlb-RP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 1.2486,
+    "realWar": 0.96,
+    "realSurplus": 7.2229,
+    "talentWar": 10.66
+   },
+   {
+    "player": "Eduardo Rodriguez",
+    "from": "BAL",
+    "to": "BOS",
+    "kind": "prospect",
+    "tier": "P4",
+    "top100": null,
+    "orgRank": 3.0,
+    "assumed": 7.5625,
+    "realWar": 14.0,
+    "realSurplus": 105.7845,
+    "talentWar": 22.67
+   }
+  ]
+ },
+ {
+  "id": "H02",
+  "date": "2014-07-31",
+  "acquirer": "DET",
+  "provider": "TB",
+  "headline": "David Price",
+  "type": "controllable ace (1.4 seasons) in a three-team deal",
+  "categories": "criticized initially then successful (TB)",
+  "notes": "Three-team trade with SEA (Austin Jackson to SEA; Nick Franklin to TB)",
+  "sides": [
+   {
+    "team": "DET",
+    "role": "buyer",
+    "p_playoffs": 0.8395,
+    "market_net": -52.5234,
+    "context_net": -48.6235,
+    "real_net": -70.0175,
+    "real_war_in": 5.35,
+    "real_war_out": 12.69,
+    "made_playoffs": true
+   },
+   {
+    "team": "SEA",
+    "role": "other",
+    "p_playoffs": 0.2557,
+    "market_net": -3.9876,
+    "context_net": -6.0728,
+    "real_net": 11.7488,
+    "real_war_in": 1.42,
+    "real_war_out": -0.86,
+    "made_playoffs": null
+   },
+   {
+    "team": "TB",
+    "role": "seller",
+    "p_playoffs": 0.0406,
+    "market_net": 56.511,
+    "context_net": 56.4612,
+    "real_net": 58.2687,
+    "real_war_in": 10.41,
+    "real_war_out": 5.35,
+    "made_playoffs": false
+   }
+  ],
+  "assets": [
+   {
+    "player": "David Price",
+    "from": "TB",
+    "to": "DET",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 8.956,
+    "realWar": 5.35,
+    "realSurplus": 22.0119,
+    "talentWar": 21.69
+   },
+   {
+    "player": "Drew Smyly",
+    "from": "DET",
+    "to": "TB",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 31.6727,
+    "realWar": 3.78,
+    "realSurplus": 22.8949,
+    "talentWar": 7.43
+   },
+   {
+    "player": "Willy Adames",
+    "from": "DET",
+    "to": "TB",
+    "kind": "prospect",
+    "tier": "P4",
+    "top100": null,
+    "orgRank": 3.0,
+    "assumed": 11.0,
+    "realWar": 7.49,
+    "realSurplus": 65.7936,
+    "talentWar": 26.88
+   },
+   {
+    "player": "Nick Franklin",
+    "from": "SEA",
+    "to": "TB",
+    "kind": "mlb",
+    "tier": "mlb-H",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 22.7943,
+    "realWar": -0.86,
+    "realSurplus": -8.4079,
+    "talentWar": -1.01
+   },
+   {
+    "player": "Austin Jackson",
+    "from": "DET",
+    "to": "SEA",
+    "kind": "mlb",
+    "tier": "mlb-H",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 18.8068,
+    "realWar": 1.42,
+    "realSurplus": 3.3409,
+    "talentWar": 3.28
+   }
+  ]
+ },
+ {
+  "id": "H03",
+  "date": "2015-07-26",
+  "acquirer": "KC",
+  "provider": "CIN",
+  "headline": "Johnny Cueto",
+  "type": "rental ace for three pitching prospects",
+  "categories": "successful contender rental; prospects underdelivered",
+  "notes": "Royals won 2015 World Series",
+  "sides": [
+   {
+    "team": "CIN",
+    "role": "seller",
+    "p_playoffs": 0.0017,
+    "market_net": 10.6542,
+    "context_net": 21.1716,
+    "real_net": -16.0869,
+    "real_war_in": -1.08,
+    "real_war_out": 0.28,
+    "made_playoffs": false
+   },
+   {
+    "team": "KC",
+    "role": "buyer",
+    "p_playoffs": 0.9905,
+    "market_net": -15.6542,
+    "context_net": -25.9535,
+    "real_net": 16.0869,
+    "real_war_in": 0.28,
+    "real_war_out": -1.08,
+    "made_playoffs": true
+   }
+  ],
+  "assets": [
+   {
+    "player": "Johnny Cueto",
+    "from": "CIN",
+    "to": "KC",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 6.5645,
+    "realWar": 0.28,
+    "realSurplus": 2.0091,
+    "talentWar": 16.46
+   },
+   {
+    "player": "Brandon Finnegan",
+    "from": "KC",
+    "to": "CIN",
+    "kind": "prospect",
+    "tier": "P3",
+    "top100": 76.0,
+    "orgRank": 4.0,
+    "assumed": 19.0446,
+    "realWar": 1.5,
+    "realSurplus": 10.0681,
+    "talentWar": 1.94
+   },
+   {
+    "player": "John Lamb",
+    "from": "KC",
+    "to": "CIN",
+    "kind": "prospect",
+    "tier": "P7",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 0.7054,
+    "realWar": -1.48,
+    "realSurplus": -12.7054,
+    "talentWar": -1.8
+   },
+   {
+    "player": "Cody Reed",
+    "from": "KC",
+    "to": "CIN",
+    "kind": "prospect",
+    "tier": "P6",
+    "top100": null,
+    "orgRank": 26.0,
+    "assumed": 2.4688,
+    "realWar": -1.1,
+    "realSurplus": -11.4405,
+    "talentWar": -0.99
+   }
+  ]
+ },
+ {
+  "id": "H04",
+  "date": "2015-07-30",
+  "acquirer": "TOR",
+  "provider": "DET",
+  "headline": "David Price",
+  "type": "rental ace for three LHP prospects",
+  "categories": "rental ace sold by fringe contender",
+  "notes": "Detroit was near .500 when it sold",
+  "sides": [
+   {
+    "team": "DET",
+    "role": "seller",
+    "p_playoffs": 0.0301,
+    "market_net": 45.7145,
+    "context_net": 54.3482,
+    "real_net": 83.8388,
+    "real_war_in": 15.95,
+    "real_war_out": 2.5,
+    "made_playoffs": false
+   },
+   {
+    "team": "TOR",
+    "role": "buyer",
+    "p_playoffs": 0.494,
+    "market_net": -50.7145,
+    "context_net": -53.6578,
+    "real_net": -83.8388,
+    "real_war_in": 2.5,
+    "real_war_out": 15.95,
+    "made_playoffs": true
+   }
+  ],
+  "assets": [
+   {
+    "player": "David Price",
+    "from": "DET",
+    "to": "TOR",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 2.8927,
+    "realWar": 2.5,
+    "realSurplus": 19.5584,
+    "talentWar": 17.36
+   },
+   {
+    "player": "Daniel Norris",
+    "from": "TOR",
+    "to": "DET",
+    "kind": "prospect",
+    "tier": "P1",
+    "top100": 25.0,
+    "orgRank": 1.0,
+    "assumed": 45.8482,
+    "realWar": 6.64,
+    "realSurplus": 47.736,
+    "talentWar": 5.27
+   },
+   {
+    "player": "Matthew Boyd",
+    "from": "TOR",
+    "to": "DET",
+    "kind": "prospect",
+    "tier": "P5",
+    "top100": null,
+    "orgRank": 11.0,
+    "assumed": 3.8795,
+    "realWar": 9.24,
+    "realSurplus": 55.6012,
+    "talentWar": 13.47
+   },
+   {
+    "player": "Jairo Labourt",
+    "from": "TOR",
+    "to": "DET",
+    "kind": "prospect",
+    "tier": "P5",
+    "top100": null,
+    "orgRank": 19.0,
+    "assumed": 3.8795,
+    "realWar": 0.07,
+    "realSurplus": 0.06,
+    "talentWar": 0.07
+   }
+  ]
+ },
+ {
+  "id": "H05",
+  "date": "2015-07-30",
+  "acquirer": "HOU",
+  "provider": "MIL",
+  "headline": "Carlos Gómez",
+  "type": "controllable OF (1.4 seasons) + SP for four prospects",
+  "categories": "buyer sacrificed excessive future value",
+  "notes": "Hader was not a top prospect at the time",
+  "sides": [
+   {
+    "team": "HOU",
+    "role": "buyer",
+    "p_playoffs": 0.9161,
+    "market_net": -14.6147,
+    "context_net": -27.3508,
+    "real_net": -148.9015,
+    "real_war_in": 0.2,
+    "real_war_out": 18.84,
+    "made_playoffs": true
+   },
+   {
+    "team": "MIL",
+    "role": "seller",
+    "p_playoffs": 0.0006,
+    "market_net": 14.6147,
+    "context_net": 31.3361,
+    "real_net": 148.9015,
+    "real_war_in": 18.84,
+    "real_war_out": 0.2,
+    "made_playoffs": false
+   }
+  ],
+  "assets": [
+   {
+    "player": "Carlos Gómez",
+    "from": "MIL",
+    "to": "HOU",
+    "kind": "mlb",
+    "tier": "mlb-H",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 32.1106,
+    "realWar": -0.25,
+    "realSurplus": -14.2475,
+    "talentWar": 3.89
+   },
+   {
+    "player": "Mike Fiers",
+    "from": "MIL",
+    "to": "HOU",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 18.5829,
+    "realWar": 0.45,
+    "realSurplus": -0.8687,
+    "talentWar": 9.68
+   },
+   {
+    "player": "Brett Phillips",
+    "from": "HOU",
+    "to": "MIL",
+    "kind": "prospect",
+    "tier": "P2",
+    "top100": 39.0,
+    "orgRank": 2.0,
+    "assumed": 33.8571,
+    "realWar": 1.28,
+    "realSurplus": 9.804,
+    "talentWar": 4.38
+   },
+   {
+    "player": "Domingo Santana",
+    "from": "HOU",
+    "to": "MIL",
+    "kind": "prospect",
+    "tier": "P3",
+    "top100": 87.0,
+    "orgRank": 7.0,
+    "assumed": 25.3929,
+    "realWar": 3.66,
+    "realSurplus": 29.463,
+    "talentWar": 3.87
+   },
+   {
+    "player": "Josh Hader",
+    "from": "HOU",
+    "to": "MIL",
+    "kind": "prospect",
+    "tier": "P5",
+    "top100": null,
+    "orgRank": 14.0,
+    "assumed": 3.8795,
+    "realWar": 10.34,
+    "realSurplus": 69.9659,
+    "talentWar": 17.57
+   },
+   {
+    "player": "Adrian Houser",
+    "from": "HOU",
+    "to": "MIL",
+    "kind": "prospect",
+    "tier": "P6",
+    "top100": null,
+    "orgRank": 21.0,
+    "assumed": 2.4688,
+    "realWar": 3.56,
+    "realSurplus": 24.8424,
+    "talentWar": 6.52
+   },
+   {
+    "player": "International bonus slot No. 76 ($287,500)",
+    "from": "MIL",
+    "to": "HOU",
+    "kind": "cash",
+    "tier": "cash",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 0.29,
+    "realWar": 0.0,
+    "realSurplus": 0.29,
+    "talentWar": 0.0
+   }
+  ]
+ },
+ {
+  "id": "H06",
+  "date": "2016-07-25",
+  "acquirer": "CHC",
+  "provider": "NYY",
+  "headline": "Aroldis Chapman",
+  "type": "rental closer for top-30 overall prospect",
+  "categories": "both benefited; fringe contender sold",
+  "notes": "Cubs won 2016 World Series; Chapman re-signed with NYY as FA",
+  "sides": [
+   {
+    "team": "CHC",
+    "role": "buyer",
+    "p_playoffs": 0.9947,
+    "market_net": -84.3281,
+    "context_net": -88.22,
+    "real_net": -124.1605,
+    "real_war_in": 1.2,
+    "real_war_out": 18.31,
+    "made_playoffs": true
+   },
+   {
+    "team": "NYY",
+    "role": "seller",
+    "p_playoffs": 0.0316,
+    "market_net": 80.3281,
+    "context_net": 83.708,
+    "real_net": 124.1605,
+    "real_war_in": 18.31,
+    "real_war_out": 1.2,
+    "made_playoffs": false
+   }
+  ],
+  "assets": [
+   {
+    "player": "Aroldis Chapman",
+    "from": "NYY",
+    "to": "CHC",
+    "kind": "mlb",
+    "tier": "mlb-RP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 0.9384,
+    "realWar": 1.2,
+    "realSurplus": 5.3762,
+    "talentWar": 15.49
+   },
+   {
+    "player": "Gleyber Torres",
+    "from": "CHC",
+    "to": "NYY",
+    "kind": "prospect",
+    "tier": "P1",
+    "top100": 24.0,
+    "orgRank": 1.0,
+    "assumed": 54.9107,
+    "realWar": 15.87,
+    "realSurplus": 116.0648,
+    "talentWar": 20.91
+   },
+   {
+    "player": "Billy McKinney",
+    "from": "CHC",
+    "to": "NYY",
+    "kind": "prospect",
+    "tier": "P3",
+    "top100": 75.0,
+    "orgRank": 5.0,
+    "assumed": 26.3571,
+    "realWar": 0.05,
+    "realSurplus": -0.56,
+    "talentWar": -0.21
+   },
+   {
+    "player": "Adam Warren",
+    "from": "CHC",
+    "to": "NYY",
+    "kind": "mlb",
+    "tier": "mlb-RP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 3.1201,
+    "realWar": 2.39,
+    "realSurplus": 14.0319,
+    "talentWar": 1.63
+   },
+   {
+    "player": "Rashad Crawford",
+    "from": "CHC",
+    "to": "NYY",
+    "kind": "prospect",
+    "tier": "P7",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 0.8786,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": 0.0
+   }
+  ]
+ },
+ {
+  "id": "H07",
+  "date": "2016-07-31",
+  "acquirer": "CLE",
+  "provider": "NYY",
+  "headline": "Andrew Miller",
+  "type": "controllable elite RP (2.4 seasons) for top prospects",
+  "categories": "successful contender acquisition; prospects underdelivered",
+  "notes": "Cleveland reached the 2016 World Series",
+  "sides": [
+   {
+    "team": "CLE",
+    "role": "buyer",
+    "p_playoffs": 0.9628,
+    "market_net": -64.0183,
+    "context_net": -69.0442,
+    "real_net": 18.4508,
+    "real_war_in": 4.62,
+    "real_war_out": 0.7,
+    "made_playoffs": true
+   },
+   {
+    "team": "NYY",
+    "role": "seller",
+    "p_playoffs": 0.031,
+    "market_net": 64.0183,
+    "context_net": 68.866,
+    "real_net": -18.4508,
+    "real_war_in": 0.7,
+    "real_war_out": 4.62,
+    "made_playoffs": false
+   }
+  ],
+  "assets": [
+   {
+    "player": "Andrew Miller",
+    "from": "NYY",
+    "to": "CLE",
+    "kind": "mlb",
+    "tier": "mlb-RP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 13.9549,
+    "realWar": 4.62,
+    "realSurplus": 17.6392,
+    "talentWar": 6.5
+   },
+   {
+    "player": "Clint Frazier",
+    "from": "CLE",
+    "to": "NYY",
+    "kind": "prospect",
+    "tier": "P1",
+    "top100": 24.0,
+    "orgRank": 1.0,
+    "assumed": 54.9107,
+    "realWar": 0.04,
+    "realSurplus": -4.2615,
+    "talentWar": -0.26
+   },
+   {
+    "player": "Justus Sheffield",
+    "from": "CLE",
+    "to": "NYY",
+    "kind": "prospect",
+    "tier": "P3",
+    "top100": 95.0,
+    "orgRank": 5.0,
+    "assumed": 19.7679,
+    "realWar": -0.07,
+    "realSurplus": -1.154,
+    "talentWar": -0.91
+   },
+   {
+    "player": "Ben Heller",
+    "from": "CLE",
+    "to": "NYY",
+    "kind": "prospect",
+    "tier": "P6",
+    "top100": null,
+    "orgRank": 30.0,
+    "assumed": 2.5625,
+    "realWar": 0.73,
+    "realSurplus": 4.6039,
+    "talentWar": 0.05
+   },
+   {
+    "player": "J.P. Feyereisen",
+    "from": "CLE",
+    "to": "NYY",
+    "kind": "prospect",
+    "tier": "P7",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 0.7321,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": 1.46
+   }
+  ]
+ },
+ {
+  "id": "H08",
+  "date": "2016-08-01",
+  "acquirer": "LAD",
+  "provider": "OAK",
+  "headline": "Rich Hill",
+  "type": "rental SP (one-year signing) + rental OF for three pitching prospects",
+  "categories": "sign-and-flip; both benefited",
+  "notes": "Hill was on a one-year $6M deal",
+  "sides": [
+   {
+    "team": "LAD",
+    "role": "buyer",
+    "p_playoffs": 0.8541,
+    "market_net": -24.3655,
+    "context_net": -32.2519,
+    "real_net": -57.0909,
+    "real_war_in": 1.28,
+    "real_war_out": 7.73,
+    "made_playoffs": true
+   },
+   {
+    "team": "OAK",
+    "role": "seller",
+    "p_playoffs": 0.0003,
+    "market_net": 23.3655,
+    "context_net": 35.251,
+    "real_net": 57.0909,
+    "real_war_in": 7.73,
+    "real_war_out": 1.28,
+    "made_playoffs": false
+   }
+  ],
+  "assets": [
+   {
+    "player": "Rich Hill",
+    "from": "OAK",
+    "to": "LAD",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 1.9769,
+    "realWar": 1.25,
+    "realSurplus": 8.1199,
+    "talentWar": 11.15
+   },
+   {
+    "player": "Josh Reddick",
+    "from": "OAK",
+    "to": "LAD",
+    "kind": "mlb",
+    "tier": "mlb-H",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 5.5058,
+    "realWar": 0.03,
+    "realSurplus": -2.0883,
+    "talentWar": 9.29
+   },
+   {
+    "player": "Frankie Montas",
+    "from": "LAD",
+    "to": "OAK",
+    "kind": "prospect",
+    "tier": "P4",
+    "top100": null,
+    "orgRank": 8.0,
+    "assumed": 8.0536,
+    "realWar": 7.52,
+    "realSurplus": 62.3465,
+    "talentWar": 6.95
+   },
+   {
+    "player": "Jharel Cotton",
+    "from": "LAD",
+    "to": "OAK",
+    "kind": "prospect",
+    "tier": "P5",
+    "top100": null,
+    "orgRank": 13.0,
+    "assumed": 4.0268,
+    "realWar": 0.21,
+    "realSurplus": 0.776,
+    "talentWar": 0.83
+   },
+   {
+    "player": "Grant Holmes",
+    "from": "LAD",
+    "to": "OAK",
+    "kind": "prospect",
+    "tier": "P3",
+    "top100": 82.0,
+    "orgRank": 5.0,
+    "assumed": 19.7679,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": 5.26
+   }
+  ]
+ },
+ {
+  "id": "H09",
+  "date": "2016-08-01",
+  "acquirer": "TEX",
+  "provider": "MIL",
+  "headline": "Jonathan Lucroy",
+  "type": "controllable C (1.4 seasons) + RP for top prospects",
+  "categories": "praised initially then disappointing (TEX); top prospect did not fulfill expectations",
+  "notes": "Brinson later centerpiece of the Jan 2018 Yelich trade",
+  "sides": [
+   {
+    "team": "MIL",
+    "role": "seller",
+    "p_playoffs": 0.0007,
+    "market_net": 54.28,
+    "context_net": 64.6605,
+    "real_net": -8.4296,
+    "real_war_in": -0.35,
+    "real_war_out": 1.7,
+    "made_playoffs": false
+   },
+   {
+    "team": "TEX",
+    "role": "buyer",
+    "p_playoffs": 0.8757,
+    "market_net": -54.28,
+    "context_net": -61.4595,
+    "real_net": 8.4296,
+    "real_war_in": 1.7,
+    "real_war_out": -0.35,
+    "made_playoffs": true
+   }
+  ],
+  "assets": [
+   {
+    "player": "Jonathan Lucroy",
+    "from": "MIL",
+    "to": "TEX",
+    "kind": "mlb",
+    "tier": "mlb-H",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 21.0828,
+    "realWar": 1.25,
+    "realSurplus": 3.5019,
+    "talentWar": 2.45
+   },
+   {
+    "player": "Jeremy Jeffress",
+    "from": "MIL",
+    "to": "TEX",
+    "kind": "mlb",
+    "tier": "mlb-RP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 11.03,
+    "realWar": 0.45,
+    "realSurplus": 1.4177,
+    "talentWar": 6.35
+   },
+   {
+    "player": "Lewis Brinson",
+    "from": "TEX",
+    "to": "MIL",
+    "kind": "prospect",
+    "tier": "P1",
+    "top100": 21.0,
+    "orgRank": 2.0,
+    "assumed": 54.9107,
+    "realWar": -0.35,
+    "realSurplus": -3.51,
+    "talentWar": -3.78
+   },
+   {
+    "player": "Luis Ortiz",
+    "from": "TEX",
+    "to": "MIL",
+    "kind": "prospect",
+    "tier": "P3",
+    "top100": 63.0,
+    "orgRank": 3.0,
+    "assumed": 19.7679,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": 0.0
+   },
+   {
+    "player": "Ryan Cordell",
+    "from": "TEX",
+    "to": "MIL",
+    "kind": "prospect",
+    "tier": "P4",
+    "top100": null,
+    "orgRank": 9.0,
+    "assumed": 11.7143,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": -1.43
+   }
+  ]
+ },
+ {
+  "id": "H10",
+  "date": "2016-07-30",
+  "acquirer": "WSH",
+  "provider": "PIT",
+  "headline": "Mark Melancon",
+  "type": "rental closer for controllable MLB reliever",
+  "categories": "seller win; buyer sacrificed future value",
+  "notes": "Rivero (Vázquez) became an All-Star closer",
+  "sides": [
+   {
+    "team": "PIT",
+    "role": "seller",
+    "p_playoffs": 0.1174,
+    "market_net": 22.3661,
+    "context_net": 23.582,
+    "real_net": 47.0801,
+    "real_war_in": 7.11,
+    "real_war_out": 1.2,
+    "made_playoffs": false
+   },
+   {
+    "team": "WSH",
+    "role": "buyer",
+    "p_playoffs": 0.9931,
+    "market_net": -23.3661,
+    "context_net": -25.2311,
+    "real_net": -47.0801,
+    "real_war_in": 1.2,
+    "real_war_out": 7.11,
+    "made_playoffs": true
+   }
+  ],
+  "assets": [
+   {
+    "player": "Mark Melancon",
+    "from": "PIT",
+    "to": "WSH",
+    "kind": "mlb",
+    "tier": "mlb-RP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 0.3866,
+    "realWar": 1.2,
+    "realSurplus": 6.2948,
+    "talentWar": 6.5
+   },
+   {
+    "player": "Felipe Vázquez",
+    "from": "WSH",
+    "to": "PIT",
+    "kind": "mlb",
+    "tier": "mlb-RP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 21.6902,
+    "realWar": 7.11,
+    "realSurplus": 53.8749,
+    "talentWar": 7.13
+   },
+   {
+    "player": "Taylor Hearn",
+    "from": "WSH",
+    "to": "PIT",
+    "kind": "prospect",
+    "tier": "P6",
+    "top100": null,
+    "orgRank": 27.0,
+    "assumed": 2.5625,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": -1.13
+   },
+   {
+    "player": "Cash (~$500K, reported)",
+    "from": "PIT",
+    "to": "WSH",
+    "kind": "cash",
+    "tier": "cash",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 0.5,
+    "realWar": 0.0,
+    "realSurplus": 0.5,
+    "talentWar": 0.0
+   }
+  ]
+ },
+ {
+  "id": "H11",
+  "date": "2017-07-13",
+  "acquirer": "CHC",
+  "provider": "CWS",
+  "headline": "José Quintana",
+  "type": "controllable SP (3.4 seasons) for top-10 prospect package",
+  "categories": "seller prospect win; buyer sacrificed excessive future value",
+  "notes": "Crosstown trade before the deadline",
+  "sides": [
+   {
+    "team": "CHC",
+    "role": "buyer",
+    "p_playoffs": 0.1177,
+    "market_net": -25.8143,
+    "context_net": -33.3809,
+    "real_net": -141.7846,
+    "real_war_in": 2.63,
+    "real_war_out": 17.1,
+    "made_playoffs": true
+   },
+   {
+    "team": "CWS",
+    "role": "seller",
+    "p_playoffs": 0.0137,
+    "market_net": 25.8143,
+    "context_net": 36.3265,
+    "real_net": 141.7846,
+    "real_war_in": 17.1,
+    "real_war_out": 2.63,
+    "made_playoffs": false
+   }
+  ],
+  "assets": [
+   {
+    "player": "José Quintana",
+    "from": "CWS",
+    "to": "CHC",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 53.4178,
+    "realWar": 2.63,
+    "realSurplus": -10.2552,
+    "talentWar": 12.37
+   },
+   {
+    "player": "Eloy Jiménez",
+    "from": "CHC",
+    "to": "CWS",
+    "kind": "prospect",
+    "tier": "P1",
+    "top100": 8.0,
+    "orgRank": 1.0,
+    "assumed": 56.9196,
+    "realWar": 5.52,
+    "realSurplus": 25.1133,
+    "talentWar": 5.17
+   },
+   {
+    "player": "Dylan Cease",
+    "from": "CHC",
+    "to": "CWS",
+    "kind": "prospect",
+    "tier": "P3",
+    "top100": 63.0,
+    "orgRank": 2.0,
+    "assumed": 20.4911,
+    "realWar": 11.58,
+    "realSurplus": 106.416,
+    "talentWar": 22.18
+   },
+   {
+    "player": "Matt Rose",
+    "from": "CHC",
+    "to": "CWS",
+    "kind": "prospect",
+    "tier": "P7",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 0.9107,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": 0.0
+   },
+   {
+    "player": "Bryant Flete",
+    "from": "CHC",
+    "to": "CWS",
+    "kind": "prospect",
+    "tier": "P7",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 0.9107,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": 0.0
+   }
+  ]
+ },
+ {
+  "id": "H12",
+  "date": "2017-07-31",
+  "acquirer": "NYY",
+  "provider": "OAK",
+  "headline": "Sonny Gray",
+  "type": "controllable SP (2.4 seasons) for three top-100 prospects",
+  "categories": "expensive acquisition underperformed; praised initially",
+  "notes": null,
+  "sides": [
+   {
+    "team": "NYY",
+    "role": "buyer",
+    "p_playoffs": 0.9425,
+    "market_net": -21.4734,
+    "context_net": -26.9698,
+    "real_net": -6.6849,
+    "real_war_in": 1.16,
+    "real_war_out": 1.39,
+    "made_playoffs": true
+   },
+   {
+    "team": "OAK",
+    "role": "seller",
+    "p_playoffs": 0.001,
+    "market_net": 21.4734,
+    "context_net": 27.9381,
+    "real_net": 6.6849,
+    "real_war_in": 1.39,
+    "real_war_out": 1.16,
+    "made_playoffs": false
+   }
+  ],
+  "assets": [
+   {
+    "player": "Sonny Gray",
+    "from": "OAK",
+    "to": "NYY",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 20.665,
+    "realWar": 1.16,
+    "realSurplus": 3.1976,
+    "talentWar": 27.86
+   },
+   {
+    "player": "Jorge Mateo",
+    "from": "NYY",
+    "to": "OAK",
+    "kind": "prospect",
+    "tier": "P4",
+    "top100": null,
+    "orgRank": 8.0,
+    "assumed": 12.1429,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": 4.52
+   },
+   {
+    "player": "Dustin Fowler",
+    "from": "NYY",
+    "to": "OAK",
+    "kind": "prospect",
+    "tier": "P3",
+    "top100": 78.0,
+    "orgRank": 4.0,
+    "assumed": 27.3214,
+    "realWar": -0.98,
+    "realSurplus": -9.0735,
+    "talentWar": -1.44
+   },
+   {
+    "player": "James Kaprielian",
+    "from": "NYY",
+    "to": "OAK",
+    "kind": "prospect",
+    "tier": "P5",
+    "top100": null,
+    "orgRank": 12.0,
+    "assumed": 4.1741,
+    "realWar": 2.37,
+    "realSurplus": 20.456,
+    "talentWar": 2.37
+   },
+   {
+    "player": "International bonus pool money ($1.5M)",
+    "from": "OAK",
+    "to": "NYY",
+    "kind": "cash",
+    "tier": "cash",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 1.5,
+    "realWar": 0.0,
+    "realSurplus": 1.5,
+    "talentWar": 0.0
+   }
+  ]
+ },
+ {
+  "id": "H13",
+  "date": "2017-07-31",
+  "acquirer": "LAD",
+  "provider": "TEX",
+  "headline": "Yu Darvish",
+  "type": "rental ace for three prospects",
+  "categories": "expensive rental underperformed in October",
+  "notes": "Darvish struggled in the World Series",
+  "sides": [
+   {
+    "team": "LAD",
+    "role": "buyer",
+    "p_playoffs": 1.0,
+    "market_net": -28.6475,
+    "context_net": -38.7811,
+    "real_net": 27.483,
+    "real_war_in": 0.52,
+    "real_war_out": -1.94,
+    "made_playoffs": true
+   },
+   {
+    "team": "TEX",
+    "role": "seller",
+    "p_playoffs": 0.1045,
+    "market_net": 23.6475,
+    "context_net": 30.4263,
+    "real_net": -27.483,
+    "real_war_in": -1.94,
+    "real_war_out": 0.52,
+    "made_playoffs": false
+   }
+  ],
+  "assets": [
+   {
+    "player": "Yu Darvish",
+    "from": "TEX",
+    "to": "LAD",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 6.2632,
+    "realWar": 0.52,
+    "realSurplus": 4.2296,
+    "talentWar": 17.98
+   },
+   {
+    "player": "Willie Calhoun",
+    "from": "LAD",
+    "to": "TEX",
+    "kind": "prospect",
+    "tier": "P3",
+    "top100": 69.0,
+    "orgRank": 4.0,
+    "assumed": 27.3214,
+    "realWar": -1.64,
+    "realSurplus": -18.9804,
+    "talentWar": -2.17
+   },
+   {
+    "player": "A.J. Alexy",
+    "from": "LAD",
+    "to": "TEX",
+    "kind": "prospect",
+    "tier": "P5",
+    "top100": null,
+    "orgRank": 17.0,
+    "assumed": 4.1741,
+    "realWar": -0.3,
+    "realSurplus": -4.273,
+    "talentWar": -0.3
+   },
+   {
+    "player": "Brendon Davis",
+    "from": "LAD",
+    "to": "TEX",
+    "kind": "prospect",
+    "tier": "P6",
+    "top100": null,
+    "orgRank": 27.0,
+    "assumed": 3.4152,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": -0.14
+   }
+  ]
+ },
+ {
+  "id": "H14",
+  "date": "2017-08-31",
+  "acquirer": "HOU",
+  "provider": "DET",
+  "headline": "Justin Verlander",
+  "type": "expensive ace (2.1 seasons) for three prospects",
+  "categories": "successful contender acquisition; prospects underdelivered",
+  "notes": "August waiver-period trade; Detroit paid $16M of 2018-19 salary",
+  "sides": [
+   {
+    "team": "DET",
+    "role": "seller",
+    "p_playoffs": 0.0001,
+    "market_net": 19.4039,
+    "context_net": 25.6523,
+    "real_net": -63.9045,
+    "real_war_in": 1.87,
+    "real_war_out": 15.48,
+    "made_playoffs": false
+   },
+   {
+    "team": "HOU",
+    "role": "buyer",
+    "p_playoffs": 1.0,
+    "market_net": -19.4039,
+    "context_net": -25.6523,
+    "real_net": 63.9045,
+    "real_war_in": 15.48,
+    "real_war_out": 1.87,
+    "made_playoffs": true
+   }
+  ],
+  "assets": [
+   {
+    "player": "Justin Verlander",
+    "from": "DET",
+    "to": "HOU",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 25.9319,
+    "realWar": 15.48,
+    "realSurplus": 75.4305,
+    "talentWar": 30.82
+   },
+   {
+    "player": "Franklin Pérez",
+    "from": "HOU",
+    "to": "DET",
+    "kind": "prospect",
+    "tier": "P2",
+    "top100": 46.0,
+    "orgRank": 3.0,
+    "assumed": 28.0804,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": 0.0
+   },
+   {
+    "player": "Daz Cameron",
+    "from": "HOU",
+    "to": "DET",
+    "kind": "prospect",
+    "tier": "P4",
+    "top100": null,
+    "orgRank": 9.0,
+    "assumed": 12.1429,
+    "realWar": -0.75,
+    "realSurplus": -8.892,
+    "talentWar": -1.88
+   },
+   {
+    "player": "Jake Rogers",
+    "from": "HOU",
+    "to": "DET",
+    "kind": "prospect",
+    "tier": "P5",
+    "top100": null,
+    "orgRank": 11.0,
+    "assumed": 5.3125,
+    "realWar": 2.62,
+    "realSurplus": 20.418,
+    "talentWar": 2.66
+   },
+   {
+    "player": "Juan Ramírez (PTBNL)",
+    "from": "DET",
+    "to": "HOU",
+    "kind": "fixed",
+    "tier": "fixed",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 0.2,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": 0.0
+   }
+  ]
+ },
+ {
+  "id": "H15",
+  "date": "2018-07-18",
+  "acquirer": "LAD",
+  "provider": "BAL",
+  "headline": "Manny Machado",
+  "type": "rental star SS for five prospects",
+  "categories": "rental star; top prospect did not fulfill expectations",
+  "notes": "Dodgers lost 2018 World Series",
+  "sides": [
+   {
+    "team": "BAL",
+    "role": "seller",
+    "p_playoffs": 0.0,
+    "market_net": 21.6414,
+    "context_net": 37.5048,
+    "real_net": 29.7452,
+    "real_war_in": 5.89,
+    "real_war_out": 2.58,
+    "made_playoffs": false
+   },
+   {
+    "team": "LAD",
+    "role": "buyer",
+    "p_playoffs": 0.7783,
+    "market_net": -26.6414,
+    "context_net": -35.7984,
+    "real_net": -29.7452,
+    "real_war_in": 2.58,
+    "real_war_out": 5.89,
+    "made_playoffs": true
+   }
+  ],
+  "assets": [
+   {
+    "player": "Manny Machado",
+    "from": "BAL",
+    "to": "LAD",
+    "kind": "mlb",
+    "tier": "mlb-H",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 9.2461,
+    "realWar": 2.58,
+    "realSurplus": 22.2245,
+    "talentWar": 34.86
+   },
+   {
+    "player": "Yusniel Díaz",
+    "from": "LAD",
+    "to": "BAL",
+    "kind": "prospect",
+    "tier": "P3",
+    "top100": 84.0,
+    "orgRank": 4.0,
+    "assumed": 27.9643,
+    "realWar": -0.03,
+    "realSurplus": -0.997,
+    "talentWar": -0.03
+   },
+   {
+    "player": "Dean Kremer",
+    "from": "LAD",
+    "to": "BAL",
+    "kind": "prospect",
+    "tier": "P6",
+    "top100": null,
+    "orgRank": 28.0,
+    "assumed": 2.7188,
+    "realWar": 6.08,
+    "realSurplus": 55.4842,
+    "talentWar": 7.46
+   },
+   {
+    "player": "Rylan Bannon",
+    "from": "LAD",
+    "to": "BAL",
+    "kind": "prospect",
+    "tier": "P6",
+    "top100": null,
+    "orgRank": 27.0,
+    "assumed": 3.4955,
+    "realWar": -0.17,
+    "realSurplus": -2.383,
+    "talentWar": -0.33
+   },
+   {
+    "player": "Breyvic Valera",
+    "from": "LAD",
+    "to": "BAL",
+    "kind": "prospect",
+    "tier": "P7",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 0.9321,
+    "realWar": 0.01,
+    "realSurplus": -0.1345,
+    "talentWar": -0.08
+   },
+   {
+    "player": "Zach Pop",
+    "from": "LAD",
+    "to": "BAL",
+    "kind": "prospect",
+    "tier": "P7",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 0.7768,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": -1.35
+   }
+  ]
+ },
+ {
+  "id": "H16",
+  "date": "2018-07-31",
+  "acquirer": "PIT",
+  "provider": "TB",
+  "headline": "Chris Archer",
+  "type": "controllable SP (3.2 seasons incl. options) for MLB-ready young players",
+  "categories": "expensive acquisition underperformed; buyer sacrificed excessive future value",
+  "notes": "Baz was the player to be named later (Aug 14 2018)",
+  "sides": [
+   {
+    "team": "PIT",
+    "role": "buyer",
+    "p_playoffs": 0.0544,
+    "market_net": -48.448,
+    "context_net": -52.0417,
+    "real_net": -149.001,
+    "real_war_in": 1.25,
+    "real_war_out": 18.06,
+    "made_playoffs": false
+   },
+   {
+    "team": "TB",
+    "role": "seller",
+    "p_playoffs": 0.0073,
+    "market_net": 48.448,
+    "context_net": 52.9518,
+    "real_net": 149.001,
+    "real_war_in": 18.06,
+    "real_war_out": 1.25,
+    "made_playoffs": false
+   }
+  ],
+  "assets": [
+   {
+    "player": "Chris Archer",
+    "from": "TB",
+    "to": "PIT",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 15.6156,
+    "realWar": 1.25,
+    "realSurplus": 1.2481,
+    "talentWar": 1.59
+   },
+   {
+    "player": "Tyler Glasnow",
+    "from": "PIT",
+    "to": "TB",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 5.8047,
+    "realWar": 8.62,
+    "realSurplus": 64.6217,
+    "talentWar": 14.54
+   },
+   {
+    "player": "Austin Meadows",
+    "from": "PIT",
+    "to": "TB",
+    "kind": "prospect",
+    "tier": "P2",
+    "top100": 45.0,
+    "orgRank": null,
+    "assumed": 37.2857,
+    "realWar": 6.18,
+    "realSurplus": 55.074,
+    "talentWar": 6.41
+   },
+   {
+    "player": "Shane Baz",
+    "from": "PIT",
+    "to": "TB",
+    "kind": "prospect",
+    "tier": "P3",
+    "top100": 98.0,
+    "orgRank": 4.0,
+    "assumed": 20.9732,
+    "realWar": 3.26,
+    "realSurplus": 30.5534,
+    "talentWar": 4.63
+   }
+  ]
+ },
+ {
+  "id": "H17",
+  "date": "2019-07-28",
+  "acquirer": "NYM",
+  "provider": "TOR",
+  "headline": "Marcus Stroman",
+  "type": "controllable SP (1.4 seasons) for two pitching prospects",
+  "categories": "fringe buyer of controllable SP",
+  "notes": "Mets were below .500 when they bought",
+  "sides": [
+   {
+    "team": "NYM",
+    "role": "buyer",
+    "p_playoffs": 0.0347,
+    "market_net": -0.0749,
+    "context_net": -7.015,
+    "real_net": 11.463,
+    "real_war_in": 1.01,
+    "real_war_out": 0.16,
+    "made_playoffs": false
+   },
+   {
+    "team": "TOR",
+    "role": "seller",
+    "p_playoffs": 0.0,
+    "market_net": 0.0749,
+    "context_net": 8.403,
+    "real_net": -11.463,
+    "real_war_in": 0.16,
+    "real_war_out": 1.01,
+    "made_playoffs": false
+   }
+  ],
+  "assets": [
+   {
+    "player": "Marcus Stroman",
+    "from": "TOR",
+    "to": "NYM",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 16.1036,
+    "realWar": 1.01,
+    "realSurplus": 8.8937,
+    "talentWar": 11.77
+   },
+   {
+    "player": "Anthony Kay",
+    "from": "NYM",
+    "to": "TOR",
+    "kind": "prospect",
+    "tier": "P4",
+    "top100": null,
+    "orgRank": 4.0,
+    "assumed": 8.8393,
+    "realWar": 0.01,
+    "realSurplus": -1.9693,
+    "talentWar": 1.08
+   },
+   {
+    "player": "Simeon Woods Richardson",
+    "from": "NYM",
+    "to": "TOR",
+    "kind": "prospect",
+    "tier": "P4",
+    "top100": null,
+    "orgRank": 6.0,
+    "assumed": 8.8393,
+    "realWar": 0.15,
+    "realSurplus": 0.9,
+    "talentWar": 2.78
+   },
+   {
+    "player": "Cash (TOR to NYM)",
+    "from": "TOR",
+    "to": "NYM",
+    "kind": "cash",
+    "tier": "cash",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 1.5,
+    "realWar": 0.0,
+    "realSurplus": 1.5,
+    "talentWar": 0.0
+   }
+  ]
+ },
+ {
+  "id": "H18",
+  "date": "2021-07-30",
+  "acquirer": "LAD",
+  "provider": "WSH",
+  "headline": "Max Scherzer",
+  "type": "rental ace + controllable SS (1.4 seasons) for four prospects",
+  "categories": "seller rebuild trade; mixed",
+  "notes": null,
+  "sides": [
+   {
+    "team": "LAD",
+    "role": "buyer",
+    "p_playoffs": 0.9919,
+    "market_net": -60.8376,
+    "context_net": -82.626,
+    "real_net": -4.1056,
+    "real_war_in": 10.09,
+    "real_war_out": 10.02,
+    "made_playoffs": true
+   },
+   {
+    "team": "WSH",
+    "role": "seller",
+    "p_playoffs": 0.0298,
+    "market_net": 55.8376,
+    "context_net": 75.5064,
+    "real_net": 4.1056,
+    "real_war_in": 10.02,
+    "real_war_out": 10.09,
+    "made_playoffs": false
+   }
+  ],
+  "assets": [
+   {
+    "player": "Max Scherzer",
+    "from": "WSH",
+    "to": "LAD",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": -1.6582,
+    "realWar": 2.47,
+    "realSurplus": 23.5031,
+    "talentWar": 14.01
+   },
+   {
+    "player": "Trea Turner",
+    "from": "WSH",
+    "to": "LAD",
+    "kind": "mlb",
+    "tier": "mlb-H",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 19.4206,
+    "realWar": 7.62,
+    "realSurplus": 53.5091,
+    "talentWar": 23.36
+   },
+   {
+    "player": "Keibert Ruiz",
+    "from": "LAD",
+    "to": "WSH",
+    "kind": "prospect",
+    "tier": "P2",
+    "top100": 41.0,
+    "orgRank": 1.0,
+    "assumed": 41.1429,
+    "realWar": 6.88,
+    "realSurplus": 52.8561,
+    "talentWar": 6.88
+   },
+   {
+    "player": "Josiah Gray",
+    "from": "LAD",
+    "to": "WSH",
+    "kind": "prospect",
+    "tier": "P2",
+    "top100": 42.0,
+    "orgRank": 2.0,
+    "assumed": 31.7143,
+    "realWar": 3.14,
+    "realSurplus": 28.2617,
+    "talentWar": 3.0
+   },
+   {
+    "player": "Gerardo Carrillo",
+    "from": "LAD",
+    "to": "WSH",
+    "kind": "prospect",
+    "tier": "P5",
+    "top100": null,
+    "orgRank": 17.0,
+    "assumed": 4.7143,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": 0.13
+   },
+   {
+    "player": "Donovan Casey",
+    "from": "LAD",
+    "to": "WSH",
+    "kind": "prospect",
+    "tier": "P7",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 1.0286,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": 0.0
+   }
+  ]
+ },
+ {
+  "id": "H19",
+  "date": "2021-07-30",
+  "acquirer": "NYM",
+  "provider": "CHC",
+  "headline": "Javier Báez",
+  "type": "rental SS + SP for one injured top prospect",
+  "categories": "seller prospect win (long horizon)",
+  "notes": "Crow-Armstrong was recovering from shoulder surgery",
+  "sides": [
+   {
+    "team": "CHC",
+    "role": "seller",
+    "p_playoffs": 0.0043,
+    "market_net": 5.7546,
+    "context_net": 15.6724,
+    "real_net": 164.3007,
+    "real_war_in": 17.97,
+    "real_war_out": 3.59,
+    "made_playoffs": false
+   },
+   {
+    "team": "NYM",
+    "role": "buyer",
+    "p_playoffs": 0.5432,
+    "market_net": -8.7546,
+    "context_net": -13.5401,
+    "real_net": -164.3007,
+    "real_war_in": 3.59,
+    "real_war_out": 17.97,
+    "made_playoffs": false
+   }
+  ],
+  "assets": [
+   {
+    "player": "Javier Báez",
+    "from": "CHC",
+    "to": "NYM",
+    "kind": "mlb",
+    "tier": "mlb-H",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 5.035,
+    "realWar": 1.74,
+    "realSurplus": 16.4951,
+    "talentWar": 7.73
+   },
+   {
+    "player": "Trevor Williams",
+    "from": "CHC",
+    "to": "NYM",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": -0.0754,
+    "realWar": 1.85,
+    "realSurplus": 14.0681,
+    "talentWar": 3.92
+   },
+   {
+    "player": "Pete Crow-Armstrong",
+    "from": "NYM",
+    "to": "CHC",
+    "kind": "prospect",
+    "tier": "P4",
+    "top100": null,
+    "orgRank": 5.0,
+    "assumed": 13.7143,
+    "realWar": 17.97,
+    "realSurplus": 194.864,
+    "talentWar": 17.97
+   }
+  ]
+ },
+ {
+  "id": "H20",
+  "date": "2021-07-26",
+  "acquirer": "SD",
+  "provider": "PIT",
+  "headline": "Adam Frazier",
+  "type": "controllable 2B (1.4 seasons) during career year for three prospects",
+  "categories": "sell-high on a career year",
+  "notes": null,
+  "sides": [
+   {
+    "team": "PIT",
+    "role": "seller",
+    "p_playoffs": 0.0,
+    "market_net": -1.9067,
+    "context_net": 5.1598,
+    "real_net": -12.6394,
+    "real_war_in": 0.32,
+    "real_war_out": 0.98,
+    "made_playoffs": false
+   },
+   {
+    "team": "SD",
+    "role": "buyer",
+    "p_playoffs": 0.9156,
+    "market_net": 1.9067,
+    "context_net": -3.8282,
+    "real_net": 12.6394,
+    "real_war_in": 0.98,
+    "real_war_out": 0.32,
+    "made_playoffs": false
+   }
+  ],
+  "assets": [
+   {
+    "player": "Adam Frazier",
+    "from": "PIT",
+    "to": "SD",
+    "kind": "mlb",
+    "tier": "mlb-H",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 16.1067,
+    "realWar": 0.98,
+    "realSurplus": 9.1874,
+    "talentWar": 8.58
+   },
+   {
+    "player": "Tucupita Marcano",
+    "from": "SD",
+    "to": "PIT",
+    "kind": "prospect",
+    "tier": "P4",
+    "top100": null,
+    "orgRank": 5.0,
+    "assumed": 13.7143,
+    "realWar": -0.99,
+    "realSurplus": -11.308,
+    "talentWar": -1.08
+   },
+   {
+    "player": "Michell Miliano",
+    "from": "SD",
+    "to": "PIT",
+    "kind": "prospect",
+    "tier": "P7",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 0.8571,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": 0.0
+   },
+   {
+    "player": "Jack Suwinski",
+    "from": "SD",
+    "to": "PIT",
+    "kind": "prospect",
+    "tier": "P7",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 1.0286,
+    "realWar": 1.31,
+    "realSurplus": 9.256,
+    "talentWar": 1.31
+   },
+   {
+    "player": "Cash (PIT to SD)",
+    "from": "PIT",
+    "to": "SD",
+    "kind": "cash",
+    "tier": "cash",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 1.4,
+    "realWar": 0.0,
+    "realSurplus": 1.4,
+    "talentWar": 0.0
+   }
+  ]
+ },
+ {
+  "id": "H21",
+  "date": "2022-08-02",
+  "acquirer": "SD",
+  "provider": "WSH",
+  "headline": "Juan Soto",
+  "type": "superstar OF (2.4 seasons) + rental 1B for elite prospect package",
+  "categories": "seller rebuild trade; seller prospect win",
+  "notes": null,
+  "sides": [
+   {
+    "team": "SD",
+    "role": "buyer",
+    "p_playoffs": 0.7195,
+    "market_net": -111.4417,
+    "context_net": -125.2013,
+    "real_net": -257.4085,
+    "real_war_in": 6.58,
+    "real_war_out": 29.2,
+    "made_playoffs": true
+   },
+   {
+    "team": "WSH",
+    "role": "seller",
+    "p_playoffs": 0.0,
+    "market_net": 111.4417,
+    "context_net": 135.1651,
+    "real_net": 257.4085,
+    "real_war_in": 29.2,
+    "real_war_out": 6.58,
+    "made_playoffs": false
+   }
+  ],
+  "assets": [
+   {
+    "player": "Juan Soto",
+    "from": "WSH",
+    "to": "SD",
+    "kind": "mlb",
+    "tier": "mlb-H",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 79.9659,
+    "realWar": 7.03,
+    "realSurplus": 47.9279,
+    "talentWar": 27.91
+   },
+   {
+    "player": "Josh Bell",
+    "from": "WSH",
+    "to": "SD",
+    "kind": "mlb",
+    "tier": "mlb-H",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 4.9098,
+    "realWar": -0.45,
+    "realSurplus": -4.7111,
+    "talentWar": 3.6
+   },
+   {
+    "player": "Luke Voit",
+    "from": "SD",
+    "to": "WSH",
+    "kind": "mlb",
+    "tier": "mlb-H",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 3.179,
+    "realWar": 0.09,
+    "realSurplus": 0.6349,
+    "talentWar": 0.45
+   },
+   {
+    "player": "MacKenzie Gore",
+    "from": "SD",
+    "to": "WSH",
+    "kind": "prospect",
+    "tier": "P3",
+    "top100": 86.0,
+    "orgRank": 4.0,
+    "assumed": 23.8661,
+    "realWar": 5.8,
+    "realSurplus": 57.1941,
+    "talentWar": 7.15
+   },
+   {
+    "player": "CJ Abrams",
+    "from": "SD",
+    "to": "WSH",
+    "kind": "prospect",
+    "tier": "P1",
+    "top100": 9.0,
+    "orgRank": 1.0,
+    "assumed": 66.2946,
+    "realWar": 15.18,
+    "realSurplus": 156.5463,
+    "talentWar": 15.24
+   },
+   {
+    "player": "Robert Hassell III",
+    "from": "SD",
+    "to": "WSH",
+    "kind": "prospect",
+    "tier": "P1",
+    "top100": 21.0,
+    "orgRank": 1.0,
+    "assumed": 66.2946,
+    "realWar": -0.17,
+    "realSurplus": -2.613,
+    "talentWar": -0.17
+   },
+   {
+    "player": "James Wood",
+    "from": "SD",
+    "to": "WSH",
+    "kind": "prospect",
+    "tier": "P3",
+    "top100": 88.0,
+    "orgRank": 3.0,
+    "assumed": 31.8214,
+    "realWar": 8.3,
+    "realSurplus": 88.863,
+    "talentWar": 8.3
+   },
+   {
+    "player": "Jarlin Susana",
+    "from": "SD",
+    "to": "WSH",
+    "kind": "prospect",
+    "tier": "P5",
+    "top100": null,
+    "orgRank": 14.0,
+    "assumed": 4.8616,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": 0.0
+   }
+  ]
+ },
+ {
+  "id": "H22",
+  "date": "2022-08-01",
+  "acquirer": "HOU",
+  "provider": "BOS",
+  "headline": "Christian Vázquez",
+  "type": "rental C for two prospects",
+  "categories": "both benefited; catcher analog",
+  "notes": "Astros won 2022 World Series",
+  "sides": [
+   {
+    "team": "BOS",
+    "role": "seller",
+    "p_playoffs": 0.1008,
+    "market_net": 5.9286,
+    "context_net": 9.2123,
+    "real_net": 137.812,
+    "real_war_in": 12.96,
+    "real_war_out": -0.07,
+    "made_playoffs": false
+   },
+   {
+    "team": "HOU",
+    "role": "buyer",
+    "p_playoffs": 1.0,
+    "market_net": -5.9286,
+    "context_net": -10.5047,
+    "real_net": -137.812,
+    "real_war_in": -0.07,
+    "real_war_out": 12.96,
+    "made_playoffs": true
+   }
+  ],
+  "assets": [
+   {
+    "player": "Christian Vázquez",
+    "from": "BOS",
+    "to": "HOU",
+    "kind": "mlb",
+    "tier": "mlb-H",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 2.0268,
+    "realWar": -0.07,
+    "realSurplus": -0.952,
+    "talentWar": 2.55
+   },
+   {
+    "player": "Wilyer Abreu",
+    "from": "HOU",
+    "to": "BOS",
+    "kind": "prospect",
+    "tier": "P6",
+    "top100": null,
+    "orgRank": 30.0,
+    "assumed": 3.9777,
+    "realWar": 13.5,
+    "realSurplus": 143.9935,
+    "talentWar": 13.5
+   },
+   {
+    "player": "Enmanuel Valdez",
+    "from": "HOU",
+    "to": "BOS",
+    "kind": "prospect",
+    "tier": "P6",
+    "top100": null,
+    "orgRank": 29.0,
+    "assumed": 3.9777,
+    "realWar": -0.54,
+    "realSurplus": -7.1335,
+    "talentWar": -0.44
+   }
+  ]
+ },
+ {
+  "id": "H23",
+  "date": "2022-08-01",
+  "acquirer": "STL",
+  "provider": "PIT",
+  "headline": "José Quintana",
+  "type": "rental SP (one-year signing) + RP for MLB SP + prospect",
+  "categories": "sign-and-flip",
+  "notes": "Quintana signed a one-year $2M deal with Pittsburgh",
+  "sides": [
+   {
+    "team": "PIT",
+    "role": "seller",
+    "p_playoffs": 0.0,
+    "market_net": 15.1286,
+    "context_net": 21.2832,
+    "real_net": 19.571,
+    "real_war_in": 3.78,
+    "real_war_out": 2.1,
+    "made_playoffs": false
+   },
+   {
+    "team": "STL",
+    "role": "buyer",
+    "p_playoffs": 0.7266,
+    "market_net": -15.1286,
+    "context_net": -18.7673,
+    "real_net": -19.571,
+    "real_war_in": 2.1,
+    "real_war_out": 3.78,
+    "made_playoffs": true
+   }
+  ],
+  "assets": [
+   {
+    "player": "José Quintana",
+    "from": "PIT",
+    "to": "STL",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 4.6984,
+    "realWar": 1.65,
+    "realSurplus": 16.076,
+    "talentWar": 9.33
+   },
+   {
+    "player": "Chris Stratton",
+    "from": "PIT",
+    "to": "STL",
+    "kind": "mlb",
+    "tier": "mlb-RP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 0.3669,
+    "realWar": 0.45,
+    "realSurplus": 1.444,
+    "talentWar": -0.88
+   },
+   {
+    "player": "Johan Oviedo",
+    "from": "STL",
+    "to": "PIT",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 6.051,
+    "realWar": 3.78,
+    "realSurplus": 37.091,
+    "talentWar": 3.96
+   },
+   {
+    "player": "Malcom Nuñez",
+    "from": "STL",
+    "to": "PIT",
+    "kind": "prospect",
+    "tier": "P4",
+    "top100": null,
+    "orgRank": 10.0,
+    "assumed": 14.1429,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": 0.0
+   }
+  ]
+ },
+ {
+  "id": "H24",
+  "date": "2023-07-30",
+  "acquirer": "TEX",
+  "provider": "STL",
+  "headline": "Jordan Montgomery",
+  "type": "rental SP + rental RP for three prospects",
+  "categories": "successful contender rental",
+  "notes": "Rangers won 2023 World Series",
+  "sides": [
+   {
+    "team": "STL",
+    "role": "seller",
+    "p_playoffs": 0.0026,
+    "market_net": 2.1538,
+    "context_net": 11.5467,
+    "real_net": -16.0728,
+    "real_war_in": 1.09,
+    "real_war_out": 2.19,
+    "made_playoffs": false
+   },
+   {
+    "team": "TEX",
+    "role": "buyer",
+    "p_playoffs": 0.9348,
+    "market_net": -6.1538,
+    "context_net": -14.2787,
+    "real_net": 16.0728,
+    "real_war_in": 2.19,
+    "real_war_out": 1.09,
+    "made_playoffs": true
+   }
+  ],
+  "assets": [
+   {
+    "player": "Jordan Montgomery",
+    "from": "STL",
+    "to": "TEX",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 4.5068,
+    "realWar": 1.84,
+    "realSurplus": 18.5138,
+    "talentWar": 2.66
+   },
+   {
+    "player": "Chris Stratton",
+    "from": "STL",
+    "to": "TEX",
+    "kind": "mlb",
+    "tier": "mlb-RP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 1.2057,
+    "realWar": 0.35,
+    "realSurplus": 3.3158,
+    "talentWar": -0.73
+   },
+   {
+    "player": "Tekoah Roby",
+    "from": "TEX",
+    "to": "STL",
+    "kind": "prospect",
+    "tier": "P5",
+    "top100": null,
+    "orgRank": 11.0,
+    "assumed": 5.0089,
+    "realWar": 0.0,
+    "realSurplus": 0.0,
+    "talentWar": 0.0
+   },
+   {
+    "player": "Thomas Saggese",
+    "from": "TEX",
+    "to": "STL",
+    "kind": "prospect",
+    "tier": "P5",
+    "top100": null,
+    "orgRank": 14.0,
+    "assumed": 6.375,
+    "realWar": -0.23,
+    "realSurplus": -4.851,
+    "talentWar": -0.23
+   },
+   {
+    "player": "John King",
+    "from": "TEX",
+    "to": "STL",
+    "kind": "mlb",
+    "tier": "mlb-RP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 0.4824,
+    "realWar": 1.32,
+    "realSurplus": 10.6078,
+    "talentWar": 1.36
+   }
+  ]
+ },
+ {
+  "id": "H25",
+  "date": "2023-08-01",
+  "acquirer": "PHI",
+  "provider": "DET",
+  "headline": "Michael Lorenzen",
+  "type": "rental SP (one-year signing; All-Star) for one prospect",
+  "categories": "sign-and-flip",
+  "notes": "Lorenzen signed a one-year $8.5M deal with Detroit",
+  "sides": [
+   {
+    "team": "DET",
+    "role": "seller",
+    "p_playoffs": 0.0086,
+    "market_net": 12.752,
+    "context_net": 17.3236,
+    "real_net": 9.8548,
+    "real_war_in": 0.8,
+    "real_war_out": -0.14,
+    "made_playoffs": false
+   },
+   {
+    "team": "PHI",
+    "role": "buyer",
+    "p_playoffs": 0.664,
+    "market_net": -12.752,
+    "context_net": -15.1127,
+    "real_net": -9.8548,
+    "real_war_in": -0.14,
+    "real_war_out": 0.8,
+    "made_playoffs": true
+   }
+  ],
+  "assets": [
+   {
+    "player": "Michael Lorenzen",
+    "from": "DET",
+    "to": "PHI",
+    "kind": "mlb",
+    "tier": "mlb-SP",
+    "top100": null,
+    "orgRank": null,
+    "assumed": 1.8194,
+    "realWar": -0.14,
+    "realSurplus": -1.6748,
+    "talentWar": 2.7
+   },
+   {
+    "player": "Hao-Yu Lee",
+    "from": "PHI",
+    "to": "DET",
+    "kind": "prospect",
+    "tier": "P4",
+    "top100": null,
+    "orgRank": 5.0,
+    "assumed": 14.5714,
+    "realWar": 0.8,
+    "realSurplus": 8.18,
+    "talentWar": 0.8
+   }
+  ]
+ }
+]

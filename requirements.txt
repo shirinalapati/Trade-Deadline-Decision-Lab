@@ -1,0 +1,11 @@
+# Core analysis
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+requests>=2.31
+# Notebooks and tests
+nbformat>=5.9
+nbconvert>=7.16
+ipykernel>=6.29
+pytest>=8.0

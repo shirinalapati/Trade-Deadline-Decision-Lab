@@ -1,0 +1,210 @@
+set,trade_id,player,status,txn_date,description
+2026,T01,Tarik Skubal,verified,2026-08-02,"Los Angeles Dodgers traded CF Zyhir Hope, RHP River Ryan and RHP Brady Smith to Detroit Tigers for LHP Tarik Skubal."
+2026,T01,Zyhir Hope,verified,2026-08-02,"Los Angeles Dodgers traded CF Zyhir Hope, RHP River Ryan and RHP Brady Smith to Detroit Tigers for LHP Tarik Skubal."
+2026,T01,River Ryan,verified,2026-08-02,"Los Angeles Dodgers traded CF Zyhir Hope, RHP River Ryan and RHP Brady Smith to Detroit Tigers for LHP Tarik Skubal."
+2026,T01,Brady Smith,verified,2026-08-02,"Los Angeles Dodgers traded CF Zyhir Hope, RHP River Ryan and RHP Brady Smith to Detroit Tigers for LHP Tarik Skubal."
+2026,T02,Adley Rutschman,verified,2026-08-03,"Baltimore Orioles traded C Adley Rutschman, C Jake Rogers and cash to Boston Red Sox for RHP Kyson Witherspoon, CF Enddy Azocar, C Carlos Narváez, RHP Anthony Eyanson and Player To Be Named Later."
+2026,T02,Jake Rogers,verified,2026-08-03,"Baltimore Orioles traded C Adley Rutschman, C Jake Rogers and cash to Boston Red Sox for RHP Kyson Witherspoon, CF Enddy Azocar, C Carlos Narváez, RHP Anthony Eyanson and Player To Be Named Later."
+2026,T02,Carlos Narváez,verified,2026-08-03,"Baltimore Orioles traded C Adley Rutschman, C Jake Rogers and cash to Boston Red Sox for RHP Kyson Witherspoon, CF Enddy Azocar, C Carlos Narváez, RHP Anthony Eyanson and Player To Be Named Later."
+2026,T02,Anthony Eyanson,verified,2026-08-03,"Baltimore Orioles traded C Adley Rutschman, C Jake Rogers and cash to Boston Red Sox for RHP Kyson Witherspoon, CF Enddy Azocar, C Carlos Narváez, RHP Anthony Eyanson and Player To Be Named Later."
+2026,T02,Kyson Witherspoon,verified,2026-08-03,"Baltimore Orioles traded C Adley Rutschman, C Jake Rogers and cash to Boston Red Sox for RHP Kyson Witherspoon, CF Enddy Azocar, C Carlos Narváez, RHP Anthony Eyanson and Player To Be Named Later."
+2026,T02,Enddy Azocar,verified,2026-08-03,"Baltimore Orioles traded C Adley Rutschman, C Jake Rogers and cash to Boston Red Sox for RHP Kyson Witherspoon, CF Enddy Azocar, C Carlos Narváez, RHP Anthony Eyanson and Player To Be Named Later."
+2026,T02,PTBNL (BOS to BAL),not applicable (cash/PTBNL),,
+2026,T03,Foster Griffin,verified,2026-08-03,"Washington Nationals traded LHP Foster Griffin to Cleveland Guardians for LHP Will Dion, LHP Josh Hartle, OF Nick Mitchell and RHP Kendeglys Virguez."
+2026,T03,Will Dion,verified,2026-08-03,"Washington Nationals traded LHP Foster Griffin to Cleveland Guardians for LHP Will Dion, LHP Josh Hartle, OF Nick Mitchell and RHP Kendeglys Virguez."
+2026,T03,Josh Hartle,verified,2026-08-03,"Washington Nationals traded LHP Foster Griffin to Cleveland Guardians for LHP Will Dion, LHP Josh Hartle, OF Nick Mitchell and RHP Kendeglys Virguez."
+2026,T03,Nick Mitchell,verified,2026-08-03,"Washington Nationals traded LHP Foster Griffin to Cleveland Guardians for LHP Will Dion, LHP Josh Hartle, OF Nick Mitchell and RHP Kendeglys Virguez."
+2026,T03,Kendeglys Virguez,verified,2026-08-03,"Washington Nationals traded LHP Foster Griffin to Cleveland Guardians for LHP Will Dion, LHP Josh Hartle, OF Nick Mitchell and RHP Kendeglys Virguez."
+2026,T04,Luis García Jr.,verified,2026-08-03,"Washington Nationals traded 1B Luis García Jr. to New York Yankees for RHP Ben Grable, RHP Yovanny Cruz, RHP Jack Cebert and RHP Jake Bird."
+2026,T04,Jake Bird,verified,2026-08-03,"Washington Nationals traded 1B Luis García Jr. to New York Yankees for RHP Ben Grable, RHP Yovanny Cruz, RHP Jack Cebert and RHP Jake Bird."
+2026,T04,Jack Cebert,verified,2026-08-03,"Washington Nationals traded 1B Luis García Jr. to New York Yankees for RHP Ben Grable, RHP Yovanny Cruz, RHP Jack Cebert and RHP Jake Bird."
+2026,T04,Ben Grable,verified,2026-08-03,"Washington Nationals traded 1B Luis García Jr. to New York Yankees for RHP Ben Grable, RHP Yovanny Cruz, RHP Jack Cebert and RHP Jake Bird."
+2026,T04,Yovanny Cruz,verified,2026-08-03,"Washington Nationals traded 1B Luis García Jr. to New York Yankees for RHP Ben Grable, RHP Yovanny Cruz, RHP Jack Cebert and RHP Jake Bird."
+2026,T05,Connelly Early,verified,2026-07-26,Boston Red Sox traded LHP Connelly Early to Washington Nationals for 3B Curtis Mead.
+2026,T05,Curtis Mead,verified,2026-07-26,Boston Red Sox traded LHP Connelly Early to Washington Nationals for 3B Curtis Mead.
+2026,T06,Marcelo Mayer,verified,2026-08-03,Boston Red Sox traded 2B Marcelo Mayer to San Francisco Giants for LHP Erik Miller and CF Carlos Gutierrez.
+2026,T06,Erik Miller,verified,2026-08-03,Boston Red Sox traded 2B Marcelo Mayer to San Francisco Giants for LHP Erik Miller and CF Carlos Gutierrez.
+2026,T06,Carlos Gutierrez,verified,2026-08-03,Boston Red Sox traded 2B Marcelo Mayer to San Francisco Giants for LHP Erik Miller and CF Carlos Gutierrez.
+2026,T07,Clay Holmes,verified,2026-08-03,Chicago Cubs traded SS Jefferson Rojas to New York Mets for RHP Clay Holmes and LF Tyrone Taylor.
+2026,T07,Tyrone Taylor,verified,2026-08-03,Chicago Cubs traded SS Jefferson Rojas to New York Mets for RHP Clay Holmes and LF Tyrone Taylor.
+2026,T07,Jefferson Rojas,verified,2026-08-03,Chicago Cubs traded SS Jefferson Rojas to New York Mets for RHP Clay Holmes and LF Tyrone Taylor.
+2026,T08,Luis Castillo,verified,2026-08-02,"Seattle Mariners traded RHP Luis Castillo to Chicago White Sox for RHP Seranthony Domínguez, C Boston Smith, RF Nolan Jones and cash."
+2026,T08,Seranthony Domínguez,verified,2026-08-02,"Seattle Mariners traded RHP Luis Castillo to Chicago White Sox for RHP Seranthony Domínguez, C Boston Smith, RF Nolan Jones and cash."
+2026,T08,Boston Smith,verified,2026-08-02,"Seattle Mariners traded RHP Luis Castillo to Chicago White Sox for RHP Seranthony Domínguez, C Boston Smith, RF Nolan Jones and cash."
+2026,T08,Nolan Jones,verified,2026-08-02,"Seattle Mariners traded RHP Luis Castillo to Chicago White Sox for RHP Seranthony Domínguez, C Boston Smith, RF Nolan Jones and cash."
+2026,T08,Cash (covers Domínguez salary),not applicable (cash/PTBNL),,
+2026,T09,José Soriano,verified,2026-08-03,"Los Angeles Angels traded RHP José Soriano to Toronto Blue Jays for SS Arjun Nimmala, RF Eddie Micheletti Jr. and RHP Angel Rivero."
+2026,T09,Arjun Nimmala,verified,2026-08-03,"Los Angeles Angels traded RHP José Soriano to Toronto Blue Jays for SS Arjun Nimmala, RF Eddie Micheletti Jr. and RHP Angel Rivero."
+2026,T09,Eddie Micheletti Jr.,verified,2026-08-03,"Los Angeles Angels traded RHP José Soriano to Toronto Blue Jays for SS Arjun Nimmala, RF Eddie Micheletti Jr. and RHP Angel Rivero."
+2026,T09,Angel Rivero,verified,2026-08-03,"Los Angeles Angels traded RHP José Soriano to Toronto Blue Jays for SS Arjun Nimmala, RF Eddie Micheletti Jr. and RHP Angel Rivero."
+2026,T10,Freddy Peralta,verified,2026-08-02,"New York Mets traded RHP Freddy Peralta to Tampa Bay Rays for RHP Gary Gill Hill, OF Aidan Smith and SS Émilien Pitre."
+2026,T10,Aidan Smith,verified,2026-08-02,"New York Mets traded RHP Freddy Peralta to Tampa Bay Rays for RHP Gary Gill Hill, OF Aidan Smith and SS Émilien Pitre."
+2026,T10,Gary Gill Hill,verified,2026-08-02,"New York Mets traded RHP Freddy Peralta to Tampa Bay Rays for RHP Gary Gill Hill, OF Aidan Smith and SS Émilien Pitre."
+2026,T10,Émilien Pitre,verified,2026-08-02,"New York Mets traded RHP Freddy Peralta to Tampa Bay Rays for RHP Gary Gill Hill, OF Aidan Smith and SS Émilien Pitre."
+2026,T11,Kevin Gausman,verified,2026-08-02,Toronto Blue Jays traded RHP Kevin Gausman to Chicago Cubs for CF Brett Bateman and SS Ty Southisene.
+2026,T11,Ty Southisene,verified,2026-08-02,Toronto Blue Jays traded RHP Kevin Gausman to Chicago Cubs for CF Brett Bateman and SS Ty Southisene.
+2026,T11,Brett Bateman,verified,2026-08-02,Toronto Blue Jays traded RHP Kevin Gausman to Chicago Cubs for CF Brett Bateman and SS Ty Southisene.
+2026,T12,Casey Mize,verified,2026-08-03,Detroit Tigers traded RHP Casey Mize and 3B Gage Workman to San Diego Padres for LHP Kash Mayfield and LHP Jackson Wolf.
+2026,T12,Gage Workman,verified,2026-08-03,Detroit Tigers traded RHP Casey Mize and 3B Gage Workman to San Diego Padres for LHP Kash Mayfield and LHP Jackson Wolf.
+2026,T12,Kash Mayfield,verified,2026-08-03,Detroit Tigers traded RHP Casey Mize and 3B Gage Workman to San Diego Padres for LHP Kash Mayfield and LHP Jackson Wolf.
+2026,T12,Jackson Wolf,verified,2026-08-03,Detroit Tigers traded RHP Casey Mize and 3B Gage Workman to San Diego Padres for LHP Kash Mayfield and LHP Jackson Wolf.
+2026,T13,Robbie Ray,verified,2026-08-03,San Francisco Giants traded LHP Robbie Ray to San Diego Padres for RHP Miguel Mendez and SS Joniel Hernandez.
+2026,T13,Miguel Mendez,verified,2026-08-03,San Francisco Giants traded LHP Robbie Ray to San Diego Padres for RHP Miguel Mendez and SS Joniel Hernandez.
+2026,T13,Joniel Hernandez,verified,2026-08-03,San Francisco Giants traded LHP Robbie Ray to San Diego Padres for RHP Miguel Mendez and SS Joniel Hernandez.
+2026,T14,Liam Hicks,verified,2026-08-03,"Miami Marlins traded C Liam Hicks to Tampa Bay Rays for 3B Brayden Taylor, SS Adrian Santana and RHP Jacob Kisting."
+2026,T14,Brayden Taylor,verified,2026-08-03,"Miami Marlins traded C Liam Hicks to Tampa Bay Rays for 3B Brayden Taylor, SS Adrian Santana and RHP Jacob Kisting."
+2026,T14,Jacob Kisting,verified,2026-08-03,"Miami Marlins traded C Liam Hicks to Tampa Bay Rays for 3B Brayden Taylor, SS Adrian Santana and RHP Jacob Kisting."
+2026,T14,Adrian Santana,verified,2026-08-03,"Miami Marlins traded C Liam Hicks to Tampa Bay Rays for 3B Brayden Taylor, SS Adrian Santana and RHP Jacob Kisting."
+2026,T15,Luis Arraez,verified,2026-08-03,San Francisco Giants traded 2B Luis Arraez and RHP Caleb Kilian to Philadelphia Phillies for RHP Marty Gair and RHP Ramon Marquez.
+2026,T15,Caleb Kilian,verified,2026-08-03,San Francisco Giants traded 2B Luis Arraez and RHP Caleb Kilian to Philadelphia Phillies for RHP Marty Gair and RHP Ramon Marquez.
+2026,T15,Ramon Marquez,verified,2026-08-03,San Francisco Giants traded 2B Luis Arraez and RHP Caleb Kilian to Philadelphia Phillies for RHP Marty Gair and RHP Ramon Marquez.
+2026,T15,Marty Gair,verified,2026-08-03,San Francisco Giants traded 2B Luis Arraez and RHP Caleb Kilian to Philadelphia Phillies for RHP Marty Gair and RHP Ramon Marquez.
+2026,T16,Daulton Varsho,verified,2026-08-03,Toronto Blue Jays traded CF Daulton Varsho and cash to Houston Astros for RHP Spencer Arrighetti.
+2026,T16,Spencer Arrighetti,verified,2026-08-03,Toronto Blue Jays traded CF Daulton Varsho and cash to Houston Astros for RHP Spencer Arrighetti.
+2026,T17,Heliot Ramos,verified,2026-08-03,San Francisco Giants traded LF Heliot Ramos to New York Yankees for LHP Henry Lalane and SS Kaeden Kent.
+2026,T17,Henry Lalane,verified,2026-08-03,San Francisco Giants traded LF Heliot Ramos to New York Yankees for LHP Henry Lalane and SS Kaeden Kent.
+2026,T17,Kaeden Kent,verified,2026-08-03,San Francisco Giants traded LF Heliot Ramos to New York Yankees for LHP Henry Lalane and SS Kaeden Kent.
+2026,T18,Taylor Ward,verified,2026-08-03,"Baltimore Orioles traded LF Taylor Ward to Seattle Mariners for RHP Alex Hoppe, RHP Brock Moore and RHP Harrison Kreiling."
+2026,T18,Alex Hoppe,verified,2026-08-03,"Baltimore Orioles traded LF Taylor Ward to Seattle Mariners for RHP Alex Hoppe, RHP Brock Moore and RHP Harrison Kreiling."
+2026,T18,Brock Moore,verified,2026-08-03,"Baltimore Orioles traded LF Taylor Ward to Seattle Mariners for RHP Alex Hoppe, RHP Brock Moore and RHP Harrison Kreiling."
+2026,T18,Harrison Kreiling,verified,2026-08-03,"Baltimore Orioles traded LF Taylor Ward to Seattle Mariners for RHP Alex Hoppe, RHP Brock Moore and RHP Harrison Kreiling."
+2026,T19,Lars Nootbaar,verified,2026-08-03,"St. Louis Cardinals traded LF Lars Nootbaar to Arizona Diamondbacks for RHP Daniel Eagen, LHP Sandro Santana and Player To Be Named Later."
+2026,T19,Daniel Eagen,verified,2026-08-03,"St. Louis Cardinals traded LF Lars Nootbaar to Arizona Diamondbacks for RHP Daniel Eagen, LHP Sandro Santana and Player To Be Named Later."
+2026,T19,Sandro Santana,verified,2026-08-03,"St. Louis Cardinals traded LF Lars Nootbaar to Arizona Diamondbacks for RHP Daniel Eagen, LHP Sandro Santana and Player To Be Named Later."
+2026,T19,PTBNL (ARI to STL),not applicable (cash/PTBNL),,
+2026,T20,Jo Adell,verified,2026-08-03,Los Angeles Angels traded RF Jo Adell to Cleveland Guardians for C Jacob Cozart.
+2026,T20,Jacob Cozart,verified,2026-08-03,Los Angeles Angels traded RF Jo Adell to Cleveland Guardians for C Jacob Cozart.
+2026,T21,Luke Weaver,verified,2026-08-03,New York Mets traded RHP Luke Weaver and cash to Pittsburgh Pirates for SS Sammy Stafura.
+2026,T21,Sammy Stafura,verified,2026-08-03,New York Mets traded RHP Luke Weaver and cash to Pittsburgh Pirates for SS Sammy Stafura.
+2026,T22,Dustin May,verified,2026-08-03,St. Louis Cardinals traded RHP Dustin May and LHP JoJo Romero to Milwaukee Brewers for OF Alexander Frias and OF Josiah Ragsdale.
+2026,T22,JoJo Romero,verified,2026-08-03,St. Louis Cardinals traded RHP Dustin May and LHP JoJo Romero to Milwaukee Brewers for OF Alexander Frias and OF Josiah Ragsdale.
+2026,T22,Alexander Frias,verified,2026-08-03,St. Louis Cardinals traded RHP Dustin May and LHP JoJo Romero to Milwaukee Brewers for OF Alexander Frias and OF Josiah Ragsdale.
+2026,T22,Josiah Ragsdale,verified,2026-08-03,St. Louis Cardinals traded RHP Dustin May and LHP JoJo Romero to Milwaukee Brewers for OF Alexander Frias and OF Josiah Ragsdale.
+2026,T23,Ryan Zeferjahn,verified,2026-08-03,Los Angeles Angels traded RHP Ryan Zeferjahn to Chicago Cubs for C Moisés Ballesteros and RHP Mason McGwire.
+2026,T23,Moisés Ballesteros,verified,2026-08-03,Los Angeles Angels traded RHP Ryan Zeferjahn to Chicago Cubs for C Moisés Ballesteros and RHP Mason McGwire.
+2026,T23,Mason McGwire,verified,2026-08-03,Los Angeles Angels traded RHP Ryan Zeferjahn to Chicago Cubs for C Moisés Ballesteros and RHP Mason McGwire.
+2026,T24,Jeff Hoffman,verified,2026-08-03,"Toronto Blue Jays traded RHP Jeff Hoffman and Other Considerations to Minnesota Twins for LHP Dasan Hill, 2B Dameury Pena, RHP John Klein and Other Considerations."
+2026,T24,Dasan Hill,verified,2026-08-03,"Toronto Blue Jays traded RHP Jeff Hoffman and Other Considerations to Minnesota Twins for LHP Dasan Hill, 2B Dameury Pena, RHP John Klein and Other Considerations."
+2026,T24,John Klein,verified,2026-08-03,"Toronto Blue Jays traded RHP Jeff Hoffman and Other Considerations to Minnesota Twins for LHP Dasan Hill, 2B Dameury Pena, RHP John Klein and Other Considerations."
+2026,T24,Dameury Pena,verified,2026-08-03,"Toronto Blue Jays traded RHP Jeff Hoffman and Other Considerations to Minnesota Twins for LHP Dasan Hill, 2B Dameury Pena, RHP John Klein and Other Considerations."
+2026,T24,International bonus pool space (MIN to TOR),not applicable (cash/PTBNL),,
+2026,T25,Kris Bubic,verified,2026-08-03,Kansas City Royals traded LHP Kris Bubic to Los Angeles Dodgers for RHP Carlos Duran.
+2026,T25,Carlos Duran,verified,2026-08-03,Kansas City Royals traded LHP Kris Bubic to Los Angeles Dodgers for RHP Carlos Duran.
+2026,T26,Nathaniel Lowe,verified,2026-08-03,Cincinnati Reds traded DH Nathaniel Lowe and cash to Cleveland Guardians for RHP Alejandro Rivera and 2B Juan Brito.
+2026,T26,Alejandro Rivera,verified,2026-08-03,Cincinnati Reds traded DH Nathaniel Lowe and cash to Cleveland Guardians for RHP Alejandro Rivera and 2B Juan Brito.
+2026,T26,Juan Brito,verified,2026-08-03,Cincinnati Reds traded DH Nathaniel Lowe and cash to Cleveland Guardians for RHP Alejandro Rivera and 2B Juan Brito.
+historical,H01,Andrew Miller,verified,2014-07-31,Boston Red Sox traded LHP Andrew Miller to Baltimore Orioles for LHP Eduardo Rodriguez.
+historical,H01,Eduardo Rodriguez,verified,2014-07-31,Boston Red Sox traded LHP Andrew Miller to Baltimore Orioles for LHP Eduardo Rodriguez.
+historical,H02,David Price,verified,2014-07-31,Detroit Tigers Traded LHP Drew Smyly and SS Willy Adames to Tampa Bay Rays; Tampa Bay Rays Traded LHP David Price to Detroit Tigers; Seattle Mariners Traded SS Nick Franklin to Tampa Bay Rays and Detroit Tigers Traded Austin Jackson to Seat
+historical,H02,Drew Smyly,verified,2014-07-31,Detroit Tigers Traded LHP Drew Smyly and SS Willy Adames to Tampa Bay Rays; Tampa Bay Rays Traded LHP David Price to Detroit Tigers; Seattle Mariners Traded SS Nick Franklin to Tampa Bay Rays and Detroit Tigers Traded Austin Jackson to Seat
+historical,H02,Willy Adames,verified,2014-07-31,Detroit Tigers Traded LHP Drew Smyly and SS Willy Adames to Tampa Bay Rays; Tampa Bay Rays Traded LHP David Price to Detroit Tigers; Seattle Mariners Traded SS Nick Franklin to Tampa Bay Rays and Detroit Tigers Traded Austin Jackson to Seat
+historical,H02,Nick Franklin,verified,2014-07-31,Detroit Tigers Traded LHP Drew Smyly and SS Willy Adames to Tampa Bay Rays; Tampa Bay Rays Traded LHP David Price to Detroit Tigers; Seattle Mariners Traded SS Nick Franklin to Tampa Bay Rays and Detroit Tigers Traded Austin Jackson to Seat
+historical,H02,Austin Jackson,verified,2014-07-31,Detroit Tigers Traded LHP Drew Smyly and SS Willy Adames to Tampa Bay Rays; Tampa Bay Rays Traded LHP David Price to Detroit Tigers; Seattle Mariners Traded SS Nick Franklin to Tampa Bay Rays and Detroit Tigers Traded Austin Jackson to Seat
+historical,H03,Johnny Cueto,verified,2015-07-26,"Cincinnati Reds traded RHP Johnny Cueto and cash to Kansas City Royals for LHP Brandon Finnegan, LHP Cody Reed and LHP John Lamb."
+historical,H03,Brandon Finnegan,verified,2015-07-26,"Cincinnati Reds traded RHP Johnny Cueto and cash to Kansas City Royals for LHP Brandon Finnegan, LHP Cody Reed and LHP John Lamb."
+historical,H03,John Lamb,verified,2015-07-26,"Cincinnati Reds traded RHP Johnny Cueto and cash to Kansas City Royals for LHP Brandon Finnegan, LHP Cody Reed and LHP John Lamb."
+historical,H03,Cody Reed,verified,2015-07-26,"Cincinnati Reds traded RHP Johnny Cueto and cash to Kansas City Royals for LHP Brandon Finnegan, LHP Cody Reed and LHP John Lamb."
+historical,H04,David Price,verified,2015-07-30,"Detroit Tigers traded LHP David Price to Toronto Blue Jays for LHP Matt Boyd, LHP Daniel Norris and LHP Jairo Labourt."
+historical,H04,Daniel Norris,verified,2015-07-30,"Detroit Tigers traded LHP David Price to Toronto Blue Jays for LHP Matt Boyd, LHP Daniel Norris and LHP Jairo Labourt."
+historical,H04,Matthew Boyd,verified,2015-07-30,"Detroit Tigers traded LHP David Price to Toronto Blue Jays for LHP Matt Boyd, LHP Daniel Norris and LHP Jairo Labourt."
+historical,H04,Jairo Labourt,verified,2015-07-30,"Detroit Tigers traded LHP David Price to Toronto Blue Jays for LHP Matt Boyd, LHP Daniel Norris and LHP Jairo Labourt."
+historical,H05,Carlos Gómez,verified,2015-07-30,"Milwaukee Brewers traded CF Carlos Gomez, RHP Mike Fiers and Other Considerations to Houston Astros for RHP Adrian Houser, OF Brett Phillips, RF Domingo Santana and LHP Josh Hader."
+historical,H05,Mike Fiers,verified,2015-07-30,"Milwaukee Brewers traded CF Carlos Gomez, RHP Mike Fiers and Other Considerations to Houston Astros for RHP Adrian Houser, OF Brett Phillips, RF Domingo Santana and LHP Josh Hader."
+historical,H05,Brett Phillips,verified,2015-07-30,"Milwaukee Brewers traded CF Carlos Gomez, RHP Mike Fiers and Other Considerations to Houston Astros for RHP Adrian Houser, OF Brett Phillips, RF Domingo Santana and LHP Josh Hader."
+historical,H05,Domingo Santana,verified,2015-07-30,"Milwaukee Brewers traded CF Carlos Gomez, RHP Mike Fiers and Other Considerations to Houston Astros for RHP Adrian Houser, OF Brett Phillips, RF Domingo Santana and LHP Josh Hader."
+historical,H05,Josh Hader,verified,2015-07-30,"Milwaukee Brewers traded CF Carlos Gomez, RHP Mike Fiers and Other Considerations to Houston Astros for RHP Adrian Houser, OF Brett Phillips, RF Domingo Santana and LHP Josh Hader."
+historical,H05,Adrian Houser,verified,2015-07-30,"Milwaukee Brewers traded CF Carlos Gomez, RHP Mike Fiers and Other Considerations to Houston Astros for RHP Adrian Houser, OF Brett Phillips, RF Domingo Santana and LHP Josh Hader."
+historical,H05,"International bonus slot No. 76 ($287,500)",not applicable (cash/PTBNL),,
+historical,H06,Aroldis Chapman,verified,2016-07-25,"New York Yankees traded LHP Aroldis Chapman to Chicago Cubs for RHP Adam Warren, SS Gleyber Torres, RF Billy McKinney and OF Rashad Crawford."
+historical,H06,Gleyber Torres,verified,2016-07-25,"New York Yankees traded LHP Aroldis Chapman to Chicago Cubs for RHP Adam Warren, SS Gleyber Torres, RF Billy McKinney and OF Rashad Crawford."
+historical,H06,Billy McKinney,verified,2016-07-25,"New York Yankees traded LHP Aroldis Chapman to Chicago Cubs for RHP Adam Warren, SS Gleyber Torres, RF Billy McKinney and OF Rashad Crawford."
+historical,H06,Adam Warren,verified,2016-07-25,"New York Yankees traded LHP Aroldis Chapman to Chicago Cubs for RHP Adam Warren, SS Gleyber Torres, RF Billy McKinney and OF Rashad Crawford."
+historical,H06,Rashad Crawford,verified,2016-07-25,"New York Yankees traded LHP Aroldis Chapman to Chicago Cubs for RHP Adam Warren, SS Gleyber Torres, RF Billy McKinney and OF Rashad Crawford."
+historical,H07,Andrew Miller,verified,2016-07-31,"New York Yankees traded LHP Andrew Miller to Cleveland Indians for RHP Ben Heller, CF Clint Frazier, RHP J.P. Feyereisen and LHP Justus Sheffield."
+historical,H07,Clint Frazier,verified,2016-07-31,"New York Yankees traded LHP Andrew Miller to Cleveland Indians for RHP Ben Heller, CF Clint Frazier, RHP J.P. Feyereisen and LHP Justus Sheffield."
+historical,H07,Justus Sheffield,verified,2016-07-31,"New York Yankees traded LHP Andrew Miller to Cleveland Indians for RHP Ben Heller, CF Clint Frazier, RHP J.P. Feyereisen and LHP Justus Sheffield."
+historical,H07,Ben Heller,verified,2016-07-31,"New York Yankees traded LHP Andrew Miller to Cleveland Indians for RHP Ben Heller, CF Clint Frazier, RHP J.P. Feyereisen and LHP Justus Sheffield."
+historical,H07,J.P. Feyereisen,verified,2016-07-31,"New York Yankees traded LHP Andrew Miller to Cleveland Indians for RHP Ben Heller, CF Clint Frazier, RHP J.P. Feyereisen and LHP Justus Sheffield."
+historical,H08,Rich Hill,verified,2016-08-01,"Oakland Athletics traded RF Josh Reddick and Rich Hill to Los Angeles Dodgers for RHP Frankie Montas, RHP Grant Holmes and RHP Jharel Cotton."
+historical,H08,Josh Reddick,verified,2016-08-01,"Oakland Athletics traded RF Josh Reddick and Rich Hill to Los Angeles Dodgers for RHP Frankie Montas, RHP Grant Holmes and RHP Jharel Cotton."
+historical,H08,Frankie Montas,verified,2016-08-01,"Oakland Athletics traded RF Josh Reddick and Rich Hill to Los Angeles Dodgers for RHP Frankie Montas, RHP Grant Holmes and RHP Jharel Cotton."
+historical,H08,Jharel Cotton,verified,2016-08-01,"Oakland Athletics traded RF Josh Reddick and Rich Hill to Los Angeles Dodgers for RHP Frankie Montas, RHP Grant Holmes and RHP Jharel Cotton."
+historical,H08,Grant Holmes,verified,2016-08-01,"Oakland Athletics traded RF Josh Reddick and Rich Hill to Los Angeles Dodgers for RHP Frankie Montas, RHP Grant Holmes and RHP Jharel Cotton."
+historical,H09,Jonathan Lucroy,verified,2016-08-01,"Milwaukee Brewers traded C Jonathan Lucroy and RHP Jeremy Jeffress to Texas Rangers for CF Lewis Brinson, RHP Luis Ortiz and Player To Be Named Later."
+historical,H09,Jeremy Jeffress,verified,2016-08-01,"Milwaukee Brewers traded C Jonathan Lucroy and RHP Jeremy Jeffress to Texas Rangers for CF Lewis Brinson, RHP Luis Ortiz and Player To Be Named Later."
+historical,H09,Lewis Brinson,verified,2016-08-01,"Milwaukee Brewers traded C Jonathan Lucroy and RHP Jeremy Jeffress to Texas Rangers for CF Lewis Brinson, RHP Luis Ortiz and Player To Be Named Later."
+historical,H09,Luis Ortiz,verified,2016-08-01,"Milwaukee Brewers traded C Jonathan Lucroy and RHP Jeremy Jeffress to Texas Rangers for CF Lewis Brinson, RHP Luis Ortiz and Player To Be Named Later."
+historical,H09,Ryan Cordell,verified,2016-09-05,Texas Rangers traded CF Ryan Cordell to Milwaukee Brewers. PTBN in the August 1 trade involving Jonathan Lucroy and Jeremy Jeffress.
+historical,H10,Mark Melancon,verified,2016-07-30,Washington Nationals traded LHP Felipe Rivero and LHP Taylor Hearn to Pittsburgh Pirates for RHP Mark Melancon.
+historical,H10,Felipe Vázquez,verified,2016-07-30,Washington Nationals traded LHP Felipe Rivero and LHP Taylor Hearn to Pittsburgh Pirates for RHP Mark Melancon.
+historical,H10,Taylor Hearn,verified,2016-07-30,Washington Nationals traded LHP Felipe Rivero and LHP Taylor Hearn to Pittsburgh Pirates for RHP Mark Melancon.
+historical,H10,"Cash (~$500K, reported)",not applicable (cash/PTBNL),,
+historical,H11,José Quintana,verified,2017-07-13,"Chicago White Sox traded LHP Jose Quintana to Chicago Cubs for 2B Bryant Flete, RHP Dylan Cease, LF Eloy Jimenez and 1B Matt Rose."
+historical,H11,Eloy Jiménez,verified,2017-07-13,"Chicago White Sox traded LHP Jose Quintana to Chicago Cubs for 2B Bryant Flete, RHP Dylan Cease, LF Eloy Jimenez and 1B Matt Rose."
+historical,H11,Dylan Cease,verified,2017-07-13,"Chicago White Sox traded LHP Jose Quintana to Chicago Cubs for 2B Bryant Flete, RHP Dylan Cease, LF Eloy Jimenez and 1B Matt Rose."
+historical,H11,Matt Rose,verified,2017-07-13,"Chicago White Sox traded LHP Jose Quintana to Chicago Cubs for 2B Bryant Flete, RHP Dylan Cease, LF Eloy Jimenez and 1B Matt Rose."
+historical,H11,Bryant Flete,verified,2017-07-13,"Chicago White Sox traded LHP Jose Quintana to Chicago Cubs for 2B Bryant Flete, RHP Dylan Cease, LF Eloy Jimenez and 1B Matt Rose."
+historical,H12,Sonny Gray,verified,2017-07-31,"Oakland Athletics traded Sonny Gray and Future Considerations to New York Yankees for CF Dustin Fowler, RHP James Kaprielian and SS Jorge Mateo."
+historical,H12,Jorge Mateo,verified,2017-07-31,"Oakland Athletics traded Sonny Gray and Future Considerations to New York Yankees for CF Dustin Fowler, RHP James Kaprielian and SS Jorge Mateo."
+historical,H12,Dustin Fowler,verified,2017-07-31,"Oakland Athletics traded Sonny Gray and Future Considerations to New York Yankees for CF Dustin Fowler, RHP James Kaprielian and SS Jorge Mateo."
+historical,H12,James Kaprielian,verified,2017-07-31,"Oakland Athletics traded Sonny Gray and Future Considerations to New York Yankees for CF Dustin Fowler, RHP James Kaprielian and SS Jorge Mateo."
+historical,H12,International bonus pool money ($1.5M),not applicable (cash/PTBNL),,
+historical,H13,Yu Darvish,verified,2017-07-31,"Texas Rangers traded RHP Yu Darvish to Los Angeles Dodgers for 2B Willie Calhoun, RHP A.J. Alexy and SS Brendon Davis."
+historical,H13,Willie Calhoun,verified,2017-07-31,"Texas Rangers traded RHP Yu Darvish to Los Angeles Dodgers for 2B Willie Calhoun, RHP A.J. Alexy and SS Brendon Davis."
+historical,H13,A.J. Alexy,verified,2017-07-31,"Texas Rangers traded RHP Yu Darvish to Los Angeles Dodgers for 2B Willie Calhoun, RHP A.J. Alexy and SS Brendon Davis."
+historical,H13,Brendon Davis,verified,2017-07-31,"Texas Rangers traded RHP Yu Darvish to Los Angeles Dodgers for 2B Willie Calhoun, RHP A.J. Alexy and SS Brendon Davis."
+historical,H14,Justin Verlander,verified,2017-08-31,"Detroit Tigers traded RHP Justin Verlander, cash and Player To Be Named Later to Houston Astros for CF Daz Cameron, RHP Franklin Perez and C Jake Rogers."
+historical,H14,Franklin Pérez,verified,2017-08-31,"Detroit Tigers traded RHP Justin Verlander, cash and Player To Be Named Later to Houston Astros for CF Daz Cameron, RHP Franklin Perez and C Jake Rogers."
+historical,H14,Daz Cameron,verified,2017-08-31,"Detroit Tigers traded RHP Justin Verlander, cash and Player To Be Named Later to Houston Astros for CF Daz Cameron, RHP Franklin Perez and C Jake Rogers."
+historical,H14,Jake Rogers,verified,2017-08-31,"Detroit Tigers traded RHP Justin Verlander, cash and Player To Be Named Later to Houston Astros for CF Daz Cameron, RHP Franklin Perez and C Jake Rogers."
+historical,H14,Juan Ramírez (PTBNL),not applicable (cash/PTBNL),,
+historical,H15,Manny Machado,verified,2018-07-18,"Baltimore Orioles traded SS Manny Machado to Los Angeles Dodgers for 2B Breyvic Valera, RF Yusniel Diaz, RHP Zach Pop, RHP Dean Kremer and 3B Rylan Bannon."
+historical,H15,Yusniel Díaz,verified,2018-07-18,"Baltimore Orioles traded SS Manny Machado to Los Angeles Dodgers for 2B Breyvic Valera, RF Yusniel Diaz, RHP Zach Pop, RHP Dean Kremer and 3B Rylan Bannon."
+historical,H15,Dean Kremer,verified,2018-07-18,"Baltimore Orioles traded SS Manny Machado to Los Angeles Dodgers for 2B Breyvic Valera, RF Yusniel Diaz, RHP Zach Pop, RHP Dean Kremer and 3B Rylan Bannon."
+historical,H15,Rylan Bannon,verified,2018-07-18,"Baltimore Orioles traded SS Manny Machado to Los Angeles Dodgers for 2B Breyvic Valera, RF Yusniel Diaz, RHP Zach Pop, RHP Dean Kremer and 3B Rylan Bannon."
+historical,H15,Breyvic Valera,verified,2018-07-18,"Baltimore Orioles traded SS Manny Machado to Los Angeles Dodgers for 2B Breyvic Valera, RF Yusniel Diaz, RHP Zach Pop, RHP Dean Kremer and 3B Rylan Bannon."
+historical,H15,Zach Pop,verified,2018-07-18,"Baltimore Orioles traded SS Manny Machado to Los Angeles Dodgers for 2B Breyvic Valera, RF Yusniel Diaz, RHP Zach Pop, RHP Dean Kremer and 3B Rylan Bannon."
+historical,H16,Chris Archer,verified,2018-07-31,"Tampa Bay Rays traded RHP Chris Archer to Pittsburgh Pirates for RHP Tyler Glasnow, CF Austin Meadows and Player To Be Named Later."
+historical,H16,Tyler Glasnow,verified,2018-07-31,"Tampa Bay Rays traded RHP Chris Archer to Pittsburgh Pirates for RHP Tyler Glasnow, CF Austin Meadows and Player To Be Named Later."
+historical,H16,Austin Meadows,verified,2018-07-31,"Tampa Bay Rays traded RHP Chris Archer to Pittsburgh Pirates for RHP Tyler Glasnow, CF Austin Meadows and Player To Be Named Later."
+historical,H16,Shane Baz,verified,2018-08-14,Pittsburgh Pirates traded RHP Shane Baz to Tampa Bay Rays.
+historical,H17,Marcus Stroman,verified,2019-07-28,Toronto Blue Jays traded RHP Marcus Stroman and cash to New York Mets for LHP Anthony Kay and RHP Simeon Woods Richardson.
+historical,H17,Anthony Kay,verified,2019-07-28,Toronto Blue Jays traded RHP Marcus Stroman and cash to New York Mets for LHP Anthony Kay and RHP Simeon Woods Richardson.
+historical,H17,Simeon Woods Richardson,verified,2019-07-28,Toronto Blue Jays traded RHP Marcus Stroman and cash to New York Mets for LHP Anthony Kay and RHP Simeon Woods Richardson.
+historical,H17,Cash (TOR to NYM),not applicable (cash/PTBNL),,
+historical,H18,Max Scherzer,verified,2021-07-30,"Washington Nationals traded RHP Max Scherzer and SS Trea Turner to Los Angeles Dodgers for C Keibert Ruiz, RHP Josiah Gray, RHP Gerardo Carrillo and OF Donovan Casey."
+historical,H18,Trea Turner,verified,2021-07-30,"Washington Nationals traded RHP Max Scherzer and SS Trea Turner to Los Angeles Dodgers for C Keibert Ruiz, RHP Josiah Gray, RHP Gerardo Carrillo and OF Donovan Casey."
+historical,H18,Keibert Ruiz,verified,2021-07-30,"Washington Nationals traded RHP Max Scherzer and SS Trea Turner to Los Angeles Dodgers for C Keibert Ruiz, RHP Josiah Gray, RHP Gerardo Carrillo and OF Donovan Casey."
+historical,H18,Josiah Gray,verified,2021-07-30,"Washington Nationals traded RHP Max Scherzer and SS Trea Turner to Los Angeles Dodgers for C Keibert Ruiz, RHP Josiah Gray, RHP Gerardo Carrillo and OF Donovan Casey."
+historical,H18,Gerardo Carrillo,verified,2021-07-30,"Washington Nationals traded RHP Max Scherzer and SS Trea Turner to Los Angeles Dodgers for C Keibert Ruiz, RHP Josiah Gray, RHP Gerardo Carrillo and OF Donovan Casey."
+historical,H18,Donovan Casey,verified,2021-07-30,"Washington Nationals traded RHP Max Scherzer and SS Trea Turner to Los Angeles Dodgers for C Keibert Ruiz, RHP Josiah Gray, RHP Gerardo Carrillo and OF Donovan Casey."
+historical,H19,Javier Báez,verified,2021-07-30,"Chicago Cubs traded SS Javier Baez, RHP Trevor Williams and cash to New York Mets for OF Pete Crow-Armstrong."
+historical,H19,Trevor Williams,verified,2021-07-30,"Chicago Cubs traded SS Javier Baez, RHP Trevor Williams and cash to New York Mets for OF Pete Crow-Armstrong."
+historical,H19,Pete Crow-Armstrong,verified,2021-07-30,"Chicago Cubs traded SS Javier Baez, RHP Trevor Williams and cash to New York Mets for OF Pete Crow-Armstrong."
+historical,H20,Adam Frazier,verified,2021-07-26,"Pittsburgh Pirates traded 2B Adam Frazier and cash to San Diego Padres for SS Tucupita Marcano, RHP Michell Miliano and CF Jack Suwinski."
+historical,H20,Tucupita Marcano,verified,2021-07-26,"Pittsburgh Pirates traded 2B Adam Frazier and cash to San Diego Padres for SS Tucupita Marcano, RHP Michell Miliano and CF Jack Suwinski."
+historical,H20,Michell Miliano,verified,2021-07-26,"Pittsburgh Pirates traded 2B Adam Frazier and cash to San Diego Padres for SS Tucupita Marcano, RHP Michell Miliano and CF Jack Suwinski."
+historical,H20,Jack Suwinski,verified,2021-07-26,"Pittsburgh Pirates traded 2B Adam Frazier and cash to San Diego Padres for SS Tucupita Marcano, RHP Michell Miliano and CF Jack Suwinski."
+historical,H20,Cash (PIT to SD),not applicable (cash/PTBNL),,
+historical,H21,Juan Soto,verified,2022-08-02,"Washington Nationals traded LF Juan Soto and 1B Josh Bell to San Diego Padres for 1B Luke Voit, LHP MacKenzie Gore, SS C.J. Abrams, OF Robert Hassell III, OF James Wood and RHP Jarlin Susana."
+historical,H21,Josh Bell,verified,2022-08-02,"Washington Nationals traded LF Juan Soto and 1B Josh Bell to San Diego Padres for 1B Luke Voit, LHP MacKenzie Gore, SS C.J. Abrams, OF Robert Hassell III, OF James Wood and RHP Jarlin Susana."
+historical,H21,Luke Voit,verified,2022-08-02,"Washington Nationals traded LF Juan Soto and 1B Josh Bell to San Diego Padres for 1B Luke Voit, LHP MacKenzie Gore, SS C.J. Abrams, OF Robert Hassell III, OF James Wood and RHP Jarlin Susana."
+historical,H21,MacKenzie Gore,verified,2022-08-02,"Washington Nationals traded LF Juan Soto and 1B Josh Bell to San Diego Padres for 1B Luke Voit, LHP MacKenzie Gore, SS C.J. Abrams, OF Robert Hassell III, OF James Wood and RHP Jarlin Susana."
+historical,H21,CJ Abrams,verified,2022-08-02,"Washington Nationals traded LF Juan Soto and 1B Josh Bell to San Diego Padres for 1B Luke Voit, LHP MacKenzie Gore, SS C.J. Abrams, OF Robert Hassell III, OF James Wood and RHP Jarlin Susana."
+historical,H21,Robert Hassell III,verified,2022-08-02,"Washington Nationals traded LF Juan Soto and 1B Josh Bell to San Diego Padres for 1B Luke Voit, LHP MacKenzie Gore, SS C.J. Abrams, OF Robert Hassell III, OF James Wood and RHP Jarlin Susana."
+historical,H21,James Wood,verified,2022-08-02,"Washington Nationals traded LF Juan Soto and 1B Josh Bell to San Diego Padres for 1B Luke Voit, LHP MacKenzie Gore, SS C.J. Abrams, OF Robert Hassell III, OF James Wood and RHP Jarlin Susana."
+historical,H21,Jarlin Susana,verified,2022-08-02,"Washington Nationals traded LF Juan Soto and 1B Josh Bell to San Diego Padres for 1B Luke Voit, LHP MacKenzie Gore, SS C.J. Abrams, OF Robert Hassell III, OF James Wood and RHP Jarlin Susana."
+historical,H22,Christian Vázquez,verified,2022-08-01,Boston Red Sox traded C Christian Vazquez to Houston Astros for 2B Enmanuel Valdez and OF Wilyer Abreu.
+historical,H22,Wilyer Abreu,verified,2022-08-01,Boston Red Sox traded C Christian Vazquez to Houston Astros for 2B Enmanuel Valdez and OF Wilyer Abreu.
+historical,H22,Enmanuel Valdez,verified,2022-08-01,Boston Red Sox traded C Christian Vazquez to Houston Astros for 2B Enmanuel Valdez and OF Wilyer Abreu.
+historical,H23,José Quintana,verified,2022-08-01,Pittsburgh Pirates traded LHP Jose Quintana and RHP Chris Stratton to St. Louis Cardinals for RHP Johan Oviedo and 3B Malcom Nunez.
+historical,H23,Chris Stratton,verified,2022-08-01,Pittsburgh Pirates traded LHP Jose Quintana and RHP Chris Stratton to St. Louis Cardinals for RHP Johan Oviedo and 3B Malcom Nunez.
+historical,H23,Johan Oviedo,verified,2022-08-01,Pittsburgh Pirates traded LHP Jose Quintana and RHP Chris Stratton to St. Louis Cardinals for RHP Johan Oviedo and 3B Malcom Nunez.
+historical,H23,Malcom Nuñez,verified,2022-08-01,Pittsburgh Pirates traded LHP Jose Quintana and RHP Chris Stratton to St. Louis Cardinals for RHP Johan Oviedo and 3B Malcom Nunez.
+historical,H24,Jordan Montgomery,verified,2023-07-30,"St. Louis Cardinals traded LHP Jordan Montgomery and RHP Chris Stratton to Texas Rangers for LHP John King, RHP Tekoah Roby and SS Thomas Saggese."
+historical,H24,Chris Stratton,verified,2023-07-30,"St. Louis Cardinals traded LHP Jordan Montgomery and RHP Chris Stratton to Texas Rangers for LHP John King, RHP Tekoah Roby and SS Thomas Saggese."
+historical,H24,Tekoah Roby,verified,2023-07-30,"St. Louis Cardinals traded LHP Jordan Montgomery and RHP Chris Stratton to Texas Rangers for LHP John King, RHP Tekoah Roby and SS Thomas Saggese."
+historical,H24,Thomas Saggese,verified,2023-07-30,"St. Louis Cardinals traded LHP Jordan Montgomery and RHP Chris Stratton to Texas Rangers for LHP John King, RHP Tekoah Roby and SS Thomas Saggese."
+historical,H24,John King,verified,2023-07-30,"St. Louis Cardinals traded LHP Jordan Montgomery and RHP Chris Stratton to Texas Rangers for LHP John King, RHP Tekoah Roby and SS Thomas Saggese."
+historical,H25,Michael Lorenzen,verified,2023-08-01,Detroit Tigers traded RHP Michael Lorenzen to Philadelphia Phillies for 2B Hao-Yu  Lee.
+historical,H25,Hao-Yu Lee,verified,2023-08-01,Detroit Tigers traded RHP Michael Lorenzen to Philadelphia Phillies for 2B Hao-Yu  Lee.

@@ -1,0 +1,9570 @@
+[
+ {
+  "scenario": "Base case",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.3002,
+  "context_net": 104.0871
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3002,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 73.4255,
+  "context_net": 76.9793
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -73.4255,
+  "context_net": -77.4123
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.679,
+  "context_net": -3.5194
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.679,
+  "context_net": 4.2148
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 1.2553,
+  "context_net": -3.7888
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.2553,
+  "context_net": 1.9358
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -35.011,
+  "context_net": -34.7102
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 35.011,
+  "context_net": 34.7642
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -0.0581,
+  "context_net": -1.6164
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 0.0581,
+  "context_net": 1.8431
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.662,
+  "context_net": -40.1122
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.662,
+  "context_net": 41.1776
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.3514,
+  "context_net": -31.1515
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.3514,
+  "context_net": 30.5829
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 6.3819,
+  "context_net": 15.4154
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -6.3819,
+  "context_net": -14.5685
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.9481,
+  "context_net": 17.0615
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.4481,
+  "context_net": -17.5107
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.3954,
+  "context_net": -17.8764
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.3954,
+  "context_net": 17.5858
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.3054,
+  "context_net": 8.5319
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.8054,
+  "context_net": -10.0441
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.6073,
+  "context_net": -27.5876
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.6073,
+  "context_net": 30.8469
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -39.3813,
+  "context_net": -36.5937
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 39.3813,
+  "context_net": 33.596
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -3.9041,
+  "context_net": -7.0919
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 3.9041,
+  "context_net": 10.6033
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -17.2502,
+  "context_net": -20.0274
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 16.7502,
+  "context_net": 21.6102
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 15.0703,
+  "context_net": 10.3172
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -15.0703,
+  "context_net": -10.1952
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.5984,
+  "context_net": 4.2225
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.5984,
+  "context_net": -2.1606
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.3204,
+  "context_net": -8.3874
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.3204,
+  "context_net": 9.5469
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 3.3922,
+  "context_net": 1.326
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -3.3922,
+  "context_net": 1.0579
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 6.9909,
+  "context_net": 10.4726
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -6.9909,
+  "context_net": -9.228
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0708,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0708,
+  "context_net": 17.6806
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -23.5921,
+  "context_net": -23.3546
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 23.5921,
+  "context_net": 23.3204
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -24.0634,
+  "context_net": -25.295
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 24.0634,
+  "context_net": 25.9154
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3454,
+  "context_net": 2.8953
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3454,
+  "context_net": -2.8953
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.263,
+  "context_net": 5.8309
+ },
+ {
+  "scenario": "Base case",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.263,
+  "context_net": -4.0117
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 42.5502,
+  "context_net": 50.3371
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -48.5502,
+  "context_net": -63.8241
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 41.4255,
+  "context_net": 44.9793
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -41.4255,
+  "context_net": -45.4123
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 4.029,
+  "context_net": -0.1694
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -5.029,
+  "context_net": 0.8648
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 7.5053,
+  "context_net": 2.4612
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -7.5053,
+  "context_net": -4.3142
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -35.011,
+  "context_net": -34.7102
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 35.011,
+  "context_net": 34.7642
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -3.5581,
+  "context_net": -5.1164
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 3.5581,
+  "context_net": 5.3431
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -14.662,
+  "context_net": -22.1122
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 14.662,
+  "context_net": 23.1776
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -25.8514,
+  "context_net": -27.6515
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 25.8514,
+  "context_net": 27.0829
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -18.7181,
+  "context_net": -9.6846
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": 18.7181,
+  "context_net": 10.5315
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 2.4481,
+  "context_net": 9.5615
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -2.9481,
+  "context_net": -10.0107
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -4.6454,
+  "context_net": -12.1264
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 4.6454,
+  "context_net": 11.8358
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": -0.6946,
+  "context_net": 2.5319
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -0.8054,
+  "context_net": -4.0441
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -11.1073,
+  "context_net": -14.0876
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 11.1073,
+  "context_net": 17.3469
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -46.8813,
+  "context_net": -44.0937
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 46.8813,
+  "context_net": 41.096
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": 2.0959,
+  "context_net": -1.0919
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -2.0959,
+  "context_net": 4.6033
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -17.2502,
+  "context_net": -20.0274
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 16.7502,
+  "context_net": 21.6102
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 24.0703,
+  "context_net": 19.3172
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -24.0703,
+  "context_net": -19.1952
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -3.5984,
+  "context_net": 3.2225
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 3.5984,
+  "context_net": -1.1606
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": 0.9296,
+  "context_net": -1.1374
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": -0.9296,
+  "context_net": 2.2969
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 6.8922,
+  "context_net": 4.826
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -6.8922,
+  "context_net": -2.4421
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": -1.0091,
+  "context_net": 2.4726
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": 1.0091,
+  "context_net": -1.228
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -6.0708,
+  "context_net": -12.2763
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.0708,
+  "context_net": 10.6806
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -20.8421,
+  "context_net": -20.6046
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 20.8421,
+  "context_net": 20.5704
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -15.2134,
+  "context_net": -16.445
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 15.2134,
+  "context_net": 17.0654
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.8454,
+  "context_net": 2.3953
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.8454,
+  "context_net": -2.3953
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": -0.487,
+  "context_net": 3.0809
+ },
+ {
+  "scenario": "Prospect values x0.5",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.487,
+  "context_net": -1.2617
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 150.0502,
+  "context_net": 157.8371
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -156.0502,
+  "context_net": -171.3241
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 105.4255,
+  "context_net": 108.9793
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -105.4255,
+  "context_net": -109.4123
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.671,
+  "context_net": -6.8694
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": 1.671,
+  "context_net": 7.5648
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": -4.9947,
+  "context_net": -10.0388
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": 4.9947,
+  "context_net": 8.1858
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -35.011,
+  "context_net": -34.7102
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 35.011,
+  "context_net": 34.7642
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": 3.4419,
+  "context_net": 1.8836
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": -3.4419,
+  "context_net": -1.6569
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -50.662,
+  "context_net": -58.1122
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 50.662,
+  "context_net": 59.1776
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -32.8514,
+  "context_net": -34.6515
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 32.8514,
+  "context_net": 34.0829
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 31.4819,
+  "context_net": 40.5154
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -31.4819,
+  "context_net": -39.6685
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 17.4481,
+  "context_net": 24.5615
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -17.9481,
+  "context_net": -25.0107
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -16.1454,
+  "context_net": -23.6264
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 16.1454,
+  "context_net": 23.3358
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 11.3054,
+  "context_net": 14.5319
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -12.8054,
+  "context_net": -16.0441
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -38.1073,
+  "context_net": -41.0876
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 38.1073,
+  "context_net": 44.3469
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -31.8813,
+  "context_net": -29.0937
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 31.8813,
+  "context_net": 26.096
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -9.9041,
+  "context_net": -13.0919
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 9.9041,
+  "context_net": 16.6033
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -17.2502,
+  "context_net": -20.0274
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 16.7502,
+  "context_net": 21.6102
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 6.0703,
+  "context_net": 1.3172
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -6.0703,
+  "context_net": -1.1952
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -1.5984,
+  "context_net": 5.2225
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 1.5984,
+  "context_net": -3.1606
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -13.5704,
+  "context_net": -15.6374
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.5704,
+  "context_net": 16.7969
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -0.1078,
+  "context_net": -2.174
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 0.1078,
+  "context_net": 4.5579
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 14.9909,
+  "context_net": 18.4726
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -14.9909,
+  "context_net": -17.228
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -20.0708,
+  "context_net": -26.2763
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 20.0708,
+  "context_net": 24.6806
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -26.3421,
+  "context_net": -26.1046
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 26.3421,
+  "context_net": 26.0704
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -32.9134,
+  "context_net": -34.145
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 32.9134,
+  "context_net": 34.7654
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": 0.1546,
+  "context_net": 3.3953
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -0.1546,
+  "context_net": -3.3953
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 5.013,
+  "context_net": 8.5809
+ },
+ {
+  "scenario": "Prospect values x1.5",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -5.013,
+  "context_net": -6.7617
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 77.855,
+  "context_net": 82.5871
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -83.855,
+  "context_net": -96.0741
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 59.0356,
+  "context_net": 61.6744
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -59.0356,
+  "context_net": -62.1074
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.2105,
+  "context_net": -2.1794
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.2105,
+  "context_net": 2.8748
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": -1.0713,
+  "context_net": -5.0673
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": 1.0713,
+  "context_net": 3.2143
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -27.1319,
+  "context_net": -26.9201
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 27.1319,
+  "context_net": 26.9741
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -0.053,
+  "context_net": -1.2536
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 0.053,
+  "context_net": 1.4803
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -27.1666,
+  "context_net": -32.9122
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 27.1666,
+  "context_net": 33.9776
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.2635,
+  "context_net": -30.583
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.2635,
+  "context_net": 30.0144
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 9.0423,
+  "context_net": 16.2691
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -9.0423,
+  "context_net": -15.4222
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 8.372,
+  "context_net": 14.0615
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -8.872,
+  "context_net": -14.5107
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -9.7645,
+  "context_net": -15.5764
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 9.7645,
+  "context_net": 15.2858
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 4.2639,
+  "context_net": 6.1319
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -5.7639,
+  "context_net": -7.6441
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -20.4575,
+  "context_net": -22.1876
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 20.4575,
+  "context_net": 25.4469
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -27.3989,
+  "context_net": -25.7872
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 27.3989,
+  "context_net": 22.7895
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -4.2152,
+  "context_net": -6.0607
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 4.2152,
+  "context_net": 9.5721
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -12.9309,
+  "context_net": -14.6355
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 12.4309,
+  "context_net": 16.2183
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 8.1358,
+  "context_net": 4.3595
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -8.1358,
+  "context_net": -4.2374
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -1.2422,
+  "context_net": 3.8225
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 1.2422,
+  "context_net": -1.7606
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.9162,
+  "context_net": -8.1145
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.9162,
+  "context_net": 9.274
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.9383,
+  "context_net": -0.2378
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -0.9383,
+  "context_net": 2.6218
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 6.546,
+  "context_net": 9.3308
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -6.546,
+  "context_net": -8.0862
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -11.5119,
+  "context_net": -16.4763
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 11.5119,
+  "context_net": 14.8806
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -17.6232,
+  "context_net": -17.4401
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 17.6232,
+  "context_net": 17.4059
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -22.0161,
+  "context_net": -22.839
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 22.0161,
+  "context_net": 23.4594
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": 0.1033,
+  "context_net": 2.6953
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -0.1033,
+  "context_net": -2.6953
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 1.9163,
+  "context_net": 4.7309
+ },
+ {
+  "scenario": "$/WAR -20%",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -1.9163,
+  "context_net": -2.9117
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 114.7454,
+  "context_net": 125.5871
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -120.7454,
+  "context_net": -139.0741
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 87.8154,
+  "context_net": 92.2842
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -87.8154,
+  "context_net": -92.7172
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 1.1475,
+  "context_net": -4.8594
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -2.1475,
+  "context_net": 5.5548
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 3.582,
+  "context_net": -2.5103
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -3.582,
+  "context_net": 0.6573
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -42.8902,
+  "context_net": -42.5003
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 42.8902,
+  "context_net": 42.5544
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -0.0632,
+  "context_net": -1.9791
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 0.0632,
+  "context_net": 2.2058
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -38.1573,
+  "context_net": -47.3122
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 38.1573,
+  "context_net": 48.3776
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.4392,
+  "context_net": -31.72
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.4392,
+  "context_net": 31.1514
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 3.7215,
+  "context_net": 14.5617
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -3.7215,
+  "context_net": -13.7148
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 11.5241,
+  "context_net": 20.0615
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -12.0241,
+  "context_net": -20.5107
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -11.0264,
+  "context_net": -20.1764
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 11.0264,
+  "context_net": 19.8858
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 6.3468,
+  "context_net": 10.9319
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -7.8468,
+  "context_net": -12.4441
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -28.7572,
+  "context_net": -32.9876
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 28.7572,
+  "context_net": 36.2469
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -51.3637,
+  "context_net": -47.4001
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 51.3637,
+  "context_net": 44.4025
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -3.3403,
+  "context_net": -7.8704
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 3.3403,
+  "context_net": 11.3817
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -21.5696,
+  "context_net": -25.4193
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 21.0696,
+  "context_net": 27.0021
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 22.0048,
+  "context_net": 16.2749
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -22.0048,
+  "context_net": -16.1529
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -3.9546,
+  "context_net": 4.6225
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 3.9546,
+  "context_net": -2.5606
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -5.7247,
+  "context_net": -8.6603
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 5.7247,
+  "context_net": 9.8198
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 5.8461,
+  "context_net": 2.8899
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -5.8461,
+  "context_net": -0.506
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 7.4357,
+  "context_net": 11.6144
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -7.4357,
+  "context_net": -10.3699
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -14.6297,
+  "context_net": -22.0763
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 14.6297,
+  "context_net": 20.4806
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -29.5609,
+  "context_net": -29.2691
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 29.5609,
+  "context_net": 29.2349
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -26.1106,
+  "context_net": -27.751
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 26.1106,
+  "context_net": 28.3714
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.7941,
+  "context_net": 3.0953
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.7941,
+  "context_net": -3.0953
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.6098,
+  "context_net": 6.9309
+ },
+ {
+  "scenario": "$/WAR +20%",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.6098,
+  "context_net": -5.1117
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.3002,
+  "context_net": 104.0871
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3002,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 77.1598,
+  "context_net": 80.7136
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -77.1598,
+  "context_net": -81.1466
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.679,
+  "context_net": -3.5194
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.679,
+  "context_net": 4.2148
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 2.2889,
+  "context_net": -2.7552
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -2.2889,
+  "context_net": 0.9023
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -47.4465,
+  "context_net": -47.1457
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 47.4465,
+  "context_net": 47.1997
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -4.1119,
+  "context_net": -5.6702
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 4.1119,
+  "context_net": 5.897
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.662,
+  "context_net": -40.1122
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.662,
+  "context_net": 41.1776
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.9129,
+  "context_net": -31.713
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.9129,
+  "context_net": 31.1444
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 1.1495,
+  "context_net": 10.183
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -1.1495,
+  "context_net": -9.3361
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.9481,
+  "context_net": 17.0615
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.4481,
+  "context_net": -17.5107
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.3954,
+  "context_net": -17.8764
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.3954,
+  "context_net": 17.5858
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.3054,
+  "context_net": 8.5319
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.8054,
+  "context_net": -10.0441
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.6073,
+  "context_net": -27.5876
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.6073,
+  "context_net": 30.8469
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -49.8768,
+  "context_net": -47.0891
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 49.8768,
+  "context_net": 44.0915
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -3.1464,
+  "context_net": -6.3342
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 3.1464,
+  "context_net": 9.8456
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -20.9401,
+  "context_net": -23.7172
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 20.4401,
+  "context_net": 25.3001
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 20.4277,
+  "context_net": 15.6746
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -20.4277,
+  "context_net": -15.5525
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.5984,
+  "context_net": 4.2225
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.5984,
+  "context_net": -2.1606
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -5.7217,
+  "context_net": -7.7886
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 5.7217,
+  "context_net": 8.9481
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 4.1437,
+  "context_net": 2.0775
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -4.1437,
+  "context_net": 0.3065
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 6.4163,
+  "context_net": 9.8981
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -6.4163,
+  "context_net": -8.6535
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0708,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0708,
+  "context_net": 17.6806
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -30.2481,
+  "context_net": -30.0106
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 30.2481,
+  "context_net": 29.9764
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -24.5213,
+  "context_net": -25.753
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 24.5213,
+  "context_net": 26.3734
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3454,
+  "context_net": 2.8953
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3454,
+  "context_net": -2.8953
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.263,
+  "context_net": 5.8309
+ },
+ {
+  "scenario": "Discount rate 0%",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.263,
+  "context_net": -4.0117
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.3002,
+  "context_net": 104.0871
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3002,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 72.0167,
+  "context_net": 75.5705
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -72.0167,
+  "context_net": -76.0035
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.679,
+  "context_net": -3.5194
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.679,
+  "context_net": 4.2148
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 0.806,
+  "context_net": -4.2381
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -0.806,
+  "context_net": 2.3852
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -30.5771,
+  "context_net": -30.2763
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 30.5771,
+  "context_net": 30.3303
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": 1.3599,
+  "context_net": -0.1984
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": -1.3599,
+  "context_net": 0.4251
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.662,
+  "context_net": -40.1122
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.662,
+  "context_net": 41.1776
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.1072,
+  "context_net": -30.9073
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.1072,
+  "context_net": 30.3388
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 8.5625,
+  "context_net": 17.5959
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -8.5625,
+  "context_net": -16.749
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.9481,
+  "context_net": 17.0615
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.4481,
+  "context_net": -17.5107
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.3954,
+  "context_net": -17.8764
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.3954,
+  "context_net": 17.5858
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.3054,
+  "context_net": 8.5319
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.8054,
+  "context_net": -10.0441
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.6073,
+  "context_net": -27.5876
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.6073,
+  "context_net": 30.8469
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -35.2788,
+  "context_net": -32.4912
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 35.2788,
+  "context_net": 29.4935
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -4.2208,
+  "context_net": -7.4086
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 4.2208,
+  "context_net": 10.92
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -15.771,
+  "context_net": -18.5481
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 15.271,
+  "context_net": 20.131
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 12.922,
+  "context_net": 8.1689
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -12.922,
+  "context_net": -8.0468
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.5984,
+  "context_net": 4.2225
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.5984,
+  "context_net": -2.1606
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.5808,
+  "context_net": -8.6477
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.5808,
+  "context_net": 9.8072
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 3.0654,
+  "context_net": 0.9993
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -3.0654,
+  "context_net": 1.3847
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 7.2407,
+  "context_net": 10.7224
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -7.2407,
+  "context_net": -9.4778
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0708,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0708,
+  "context_net": 17.6806
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -21.2162,
+  "context_net": -20.9787
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 21.2162,
+  "context_net": 20.9445
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -23.8642,
+  "context_net": -25.0959
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 23.8642,
+  "context_net": 25.7163
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3454,
+  "context_net": 2.8953
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3454,
+  "context_net": -2.8953
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.263,
+  "context_net": 5.8309
+ },
+ {
+  "scenario": "Discount rate 15%",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.263,
+  "context_net": -4.0117
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.3216,
+  "context_net": 104.0976
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3216,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 73.4255,
+  "context_net": 76.9793
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -73.4255,
+  "context_net": -77.4123
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 2.535,
+  "context_net": -2.525
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -3.535,
+  "context_net": 3.5685
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 3.089,
+  "context_net": -3.0072
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -3.089,
+  "context_net": 0.7678
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -53.726,
+  "context_net": -52.4524
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 53.726,
+  "context_net": 52.6812
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": 3.3797,
+  "context_net": 1.369
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": -3.3797,
+  "context_net": -1.0765
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.1197,
+  "context_net": -40.0439
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.1197,
+  "context_net": 41.1771
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.075,
+  "context_net": -30.9239
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.075,
+  "context_net": 30.3399
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 7.0948,
+  "context_net": 15.9988
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -7.0948,
+  "context_net": -15.1641
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.2115,
+  "context_net": 17.0609
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -9.7115,
+  "context_net": -17.5048
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -11.5661,
+  "context_net": -17.9977
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 11.5661,
+  "context_net": 17.7478
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.4597,
+  "context_net": 8.613
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.9597,
+  "context_net": -10.1248
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -23.2295,
+  "context_net": -26.8666
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 23.2295,
+  "context_net": 30.8444
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -39.3813,
+  "context_net": -36.5937
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 39.3813,
+  "context_net": 33.596
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -5.9979,
+  "context_net": -9.0425
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 5.9979,
+  "context_net": 12.3961
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -21.2257,
+  "context_net": -23.8198
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 20.7257,
+  "context_net": 25.2654
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 15.0703,
+  "context_net": 10.3172
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -15.0703,
+  "context_net": -10.1952
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.5984,
+  "context_net": 4.2225
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.5984,
+  "context_net": -2.1606
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.3204,
+  "context_net": -8.3874
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.3204,
+  "context_net": 9.5469
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 3.3922,
+  "context_net": 1.326
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -3.3922,
+  "context_net": 1.0579
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 4.7147,
+  "context_net": 8.7092
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -4.7147,
+  "context_net": -7.2813
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.8963,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.8963,
+  "context_net": 17.8929
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -20.9977,
+  "context_net": -21.0377
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 20.9977,
+  "context_net": 21.0435
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -26.7963,
+  "context_net": -27.6609
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 26.7963,
+  "context_net": 28.0964
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3173,
+  "context_net": 2.8953
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3173,
+  "context_net": -2.8953
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.263,
+  "context_net": 5.8309
+ },
+ {
+  "scenario": "Pitchers: ERA-based only",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.263,
+  "context_net": -4.0117
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.2788,
+  "context_net": 104.0767
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.2788,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 73.4255,
+  "context_net": 76.9793
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -73.4255,
+  "context_net": -77.4123
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -1.1771,
+  "context_net": -4.5137
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": 0.1771,
+  "context_net": 4.8611
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": -4.2977,
+  "context_net": -8.2898
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": 4.2977,
+  "context_net": 6.8233
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -16.2961,
+  "context_net": -16.968
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 16.2961,
+  "context_net": 16.8473
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -3.4958,
+  "context_net": -4.6018
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 3.4958,
+  "context_net": 4.7627
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -33.2042,
+  "context_net": -40.1804
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 33.2042,
+  "context_net": 41.1781
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.6277,
+  "context_net": -31.379
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.6277,
+  "context_net": 30.8259
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 5.669,
+  "context_net": 14.8319
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -5.669,
+  "context_net": -13.9729
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 10.6846,
+  "context_net": 17.0622
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -11.1846,
+  "context_net": -17.5166
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -9.2248,
+  "context_net": -17.7552
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 9.2248,
+  "context_net": 17.4238
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.151,
+  "context_net": 8.4509
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.651,
+  "context_net": -9.9633
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -25.9852,
+  "context_net": -28.3085
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 25.9852,
+  "context_net": 30.8493
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -39.3813,
+  "context_net": -36.5937
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 39.3813,
+  "context_net": 33.596
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -1.1638,
+  "context_net": -4.4949
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 1.1638,
+  "context_net": 8.1641
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -13.2748,
+  "context_net": -16.235
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 12.7748,
+  "context_net": 17.9551
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 15.0703,
+  "context_net": 10.3172
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -15.0703,
+  "context_net": -10.1952
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.5984,
+  "context_net": 4.2225
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.5984,
+  "context_net": -2.1606
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.3204,
+  "context_net": -8.3874
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.3204,
+  "context_net": 9.5469
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 3.3922,
+  "context_net": 1.326
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -3.3922,
+  "context_net": 1.0579
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.2671,
+  "context_net": 12.2361
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -9.2671,
+  "context_net": -11.1748
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -12.2452,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 12.2452,
+  "context_net": 17.4683
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -26.1865,
+  "context_net": -25.6715
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 26.1865,
+  "context_net": 25.5974
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -21.3304,
+  "context_net": -22.9291
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 21.3304,
+  "context_net": 23.7344
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3734,
+  "context_net": 2.8952
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3734,
+  "context_net": -2.8952
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.263,
+  "context_net": 5.8309
+ },
+ {
+  "scenario": "Pitchers: FIP-based only",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.263,
+  "context_net": -4.0117
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.3002,
+  "context_net": 104.0871
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3002,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 79.6391,
+  "context_net": 82.3582
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -79.6391,
+  "context_net": -82.6895
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.679,
+  "context_net": -3.5194
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.679,
+  "context_net": 4.2148
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 0.5045,
+  "context_net": -4.333
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -0.5045,
+  "context_net": 2.556
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -33.0911,
+  "context_net": -32.9512
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 33.0911,
+  "context_net": 32.9763
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -8.3006,
+  "context_net": -9.5477
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 8.3006,
+  "context_net": 9.7292
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.5862,
+  "context_net": -40.1026
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.5862,
+  "context_net": 41.1775
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.3514,
+  "context_net": -31.1515
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.3514,
+  "context_net": 30.5829
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 6.3819,
+  "context_net": 15.4154
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -6.3819,
+  "context_net": -14.5685
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.9481,
+  "context_net": 17.0615
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.4481,
+  "context_net": -17.5107
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.3954,
+  "context_net": -17.8764
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.3954,
+  "context_net": 17.5858
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.3054,
+  "context_net": 8.5319
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.8054,
+  "context_net": -10.0441
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.6073,
+  "context_net": -27.5876
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.6073,
+  "context_net": 30.8469
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -59.1532,
+  "context_net": -55.4777
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 59.1532,
+  "context_net": 51.5253
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -2.334,
+  "context_net": -6.2676
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 2.334,
+  "context_net": 10.6005
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -15.8442,
+  "context_net": -19.3495
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 15.3442,
+  "context_net": 21.4784
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 17.4882,
+  "context_net": 12.3917
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -17.4882,
+  "context_net": -12.2608
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.4325,
+  "context_net": 4.2596
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.4325,
+  "context_net": -2.2366
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -8.7232,
+  "context_net": -10.4633
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 8.7232,
+  "context_net": 11.4394
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.1072,
+  "context_net": -3.4927
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 2.1072,
+  "context_net": 5.0912
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 6.9909,
+  "context_net": 10.4726
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -6.9909,
+  "context_net": -9.228
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0708,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0708,
+  "context_net": 17.6806
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -27.0321,
+  "context_net": -26.5449
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 27.0321,
+  "context_net": 26.4748
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -24.0634,
+  "context_net": -25.295
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 24.0634,
+  "context_net": 25.9154
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3454,
+  "context_net": 2.8953
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3454,
+  "context_net": -2.8953
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 1.6714,
+  "context_net": 5.7998
+ },
+ {
+  "scenario": "Hitters: results only (no xwOBA)",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -1.6714,
+  "context_net": -3.6947
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.3002,
+  "context_net": 104.0871
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3002,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 67.2118,
+  "context_net": 71.6004
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -67.2118,
+  "context_net": -72.1351
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.679,
+  "context_net": -3.5194
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.679,
+  "context_net": 4.2148
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 2.0062,
+  "context_net": -3.2445
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -2.0062,
+  "context_net": 1.3157
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -36.931,
+  "context_net": -36.4692
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 36.931,
+  "context_net": 36.5522
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": 8.1844,
+  "context_net": 6.315
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": -8.1844,
+  "context_net": -6.043
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.7378,
+  "context_net": -40.1217
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.7378,
+  "context_net": 41.1776
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.3514,
+  "context_net": -31.1515
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.3514,
+  "context_net": 30.5829
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 6.3819,
+  "context_net": 15.4154
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -6.3819,
+  "context_net": -14.5685
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.9481,
+  "context_net": 17.0615
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.4481,
+  "context_net": -17.5107
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.3954,
+  "context_net": -17.8764
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.3954,
+  "context_net": 17.5858
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.3054,
+  "context_net": 8.5319
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.8054,
+  "context_net": -10.0441
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.6073,
+  "context_net": -27.5876
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.6073,
+  "context_net": 30.8469
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -19.6094,
+  "context_net": -17.7096
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 19.6094,
+  "context_net": 15.6667
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -5.4743,
+  "context_net": -7.9163
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 5.4743,
+  "context_net": 10.6061
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -18.6563,
+  "context_net": -20.7053
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 18.1563,
+  "context_net": 21.7421
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 12.6524,
+  "context_net": 8.2428
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -12.6524,
+  "context_net": -8.1295
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.7644,
+  "context_net": 4.1855
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.7644,
+  "context_net": -2.0845
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -3.9177,
+  "context_net": -6.3115
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 3.9177,
+  "context_net": 7.6543
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 8.8916,
+  "context_net": 6.1448
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -8.8916,
+  "context_net": -2.9753
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 6.9909,
+  "context_net": 10.4726
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -6.9909,
+  "context_net": -9.228
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0708,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0708,
+  "context_net": 17.6806
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -20.1521,
+  "context_net": -20.1643
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 20.1521,
+  "context_net": 20.1661
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -24.0634,
+  "context_net": -25.295
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 24.0634,
+  "context_net": 25.9154
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3454,
+  "context_net": 2.8953
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3454,
+  "context_net": -2.8953
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.8546,
+  "context_net": 5.8621
+ },
+ {
+  "scenario": "Hitters: xwOBA-based only",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.8546,
+  "context_net": -4.3286
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 94.9198,
+  "context_net": 103.4105
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -100.9198,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 72.1635,
+  "context_net": 75.9042
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -72.1635,
+  "context_net": -76.36
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 1.5945,
+  "context_net": -3.0289
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -2.5945,
+  "context_net": 3.896
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 1.4394,
+  "context_net": -3.6582
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.4394,
+  "context_net": 1.7856
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -40.2859,
+  "context_net": -39.6531
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 40.2859,
+  "context_net": 39.7668
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": 9.235,
+  "context_net": 7.1187
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": -9.235,
+  "context_net": -6.8108
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.2449,
+  "context_net": -40.0597
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.2449,
+  "context_net": 41.1772
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -30.7719,
+  "context_net": -32.298
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 30.7719,
+  "context_net": 31.816
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 3.6935,
+  "context_net": 13.2152
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -3.6935,
+  "context_net": -12.3225
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.795,
+  "context_net": 17.0614
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.295,
+  "context_net": -17.5095
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.0745,
+  "context_net": -17.8432
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.0745,
+  "context_net": 17.5414
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 4.8686,
+  "context_net": 8.3026
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.3686,
+  "context_net": -9.8156
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.4492,
+  "context_net": -27.5048
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.4492,
+  "context_net": 30.8466
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -40.5902,
+  "context_net": -37.7483
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 40.5902,
+  "context_net": 34.6923
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -3.0759,
+  "context_net": -6.2784
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 3.0759,
+  "context_net": 9.8061
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -13.4353,
+  "context_net": -16.5446
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 12.9353,
+  "context_net": 18.3766
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 14.6719,
+  "context_net": 9.9754
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -14.6719,
+  "context_net": -9.8548
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.8056,
+  "context_net": 4.1763
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.8056,
+  "context_net": -2.0657
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.2561,
+  "context_net": -8.3318
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.2561,
+  "context_net": 9.4962
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 2.8239,
+  "context_net": 0.8281
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -2.8239,
+  "context_net": 1.4747
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 5.2228,
+  "context_net": 9.1029
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -5.2228,
+  "context_net": -7.7159
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.1297,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.1297,
+  "context_net": 17.6957
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -20.2984,
+  "context_net": -20.3264
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 20.2984,
+  "context_net": 20.3304
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -23.4301,
+  "context_net": -24.7468
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 23.4301,
+  "context_net": 25.41
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.7148,
+  "context_net": 2.8949
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.7148,
+  "context_net": -2.8949
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.3997,
+  "context_net": 5.8381
+ },
+ {
+  "scenario": "Half regression to the mean",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.3997,
+  "context_net": -4.0849
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 98.2174,
+  "context_net": 105.0269
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -104.2174,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 75.3469,
+  "context_net": 78.6027
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -75.3469,
+  "context_net": -78.9994
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -0.3181,
+  "context_net": -4.0535
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -0.6819,
+  "context_net": 4.562
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 0.941,
+  "context_net": -4.0133
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -0.941,
+  "context_net": 2.1934
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -29.0608,
+  "context_net": -29.1468
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 29.0608,
+  "context_net": 29.1313
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -10.5074,
+  "context_net": -11.4344
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 10.5074,
+  "context_net": 11.5693
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -33.1907,
+  "context_net": -40.1787
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 33.1907,
+  "context_net": 41.178
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -27.4509,
+  "context_net": -29.6177
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 27.4509,
+  "context_net": 28.9333
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 10.0548,
+  "context_net": 18.4213
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -10.0548,
+  "context_net": -17.6369
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 10.1604,
+  "context_net": 17.0617
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.6604,
+  "context_net": -17.5124
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.8508,
+  "context_net": -17.9236
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.8508,
+  "context_net": 17.6488
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.867,
+  "context_net": 8.8268
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -7.367,
+  "context_net": -10.3379
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.8192,
+  "context_net": -27.6984
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.8192,
+  "context_net": 30.8472
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -37.6883,
+  "context_net": -34.9766
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 37.6883,
+  "context_net": 32.0607
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -4.4845,
+  "context_net": -7.678
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 4.4845,
+  "context_net": 11.1958
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -21.8022,
+  "context_net": -24.139
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 21.3022,
+  "context_net": 25.3915
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 15.6936,
+  "context_net": 10.852
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -15.6936,
+  "context_net": -10.7276
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.262,
+  "context_net": 4.2976
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.262,
+  "context_net": -2.3147
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.4154,
+  "context_net": -8.4694
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.4154,
+  "context_net": 9.6217
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 4.283,
+  "context_net": 2.1066
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -4.283,
+  "context_net": 0.4046
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.2941,
+  "context_net": 12.257
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -9.2941,
+  "context_net": -11.1979
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0025,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0025,
+  "context_net": 17.663
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -27.0207,
+  "context_net": -26.5018
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 27.0207,
+  "context_net": 26.4271
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -24.889,
+  "context_net": -26.0097
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 24.889,
+  "context_net": 26.5743
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": 0.0656,
+  "context_net": 2.8956
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -0.0656,
+  "context_net": -2.8956
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.0519,
+  "context_net": 5.8198
+ },
+ {
+  "scenario": "Double regression to the mean",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.0519,
+  "context_net": -3.8986
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.3002,
+  "context_net": 92.8568
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3002,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 73.4255,
+  "context_net": 75.4475
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -73.4255,
+  "context_net": -76.53
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.679,
+  "context_net": 3.747
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.679,
+  "context_net": -0.5083
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 1.2553,
+  "context_net": -3.494
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.2553,
+  "context_net": -1.1384
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -35.011,
+  "context_net": -34.9266
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 35.011,
+  "context_net": 35.0617
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -0.0581,
+  "context_net": -1.2715
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 0.0581,
+  "context_net": 1.8383
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.662,
+  "context_net": -38.5027
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.662,
+  "context_net": 41.1662
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.3514,
+  "context_net": -30.2471
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.3514,
+  "context_net": 28.8257
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 6.3819,
+  "context_net": 15.4154
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -6.3819,
+  "context_net": -13.2982
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.9481,
+  "context_net": 17.052
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.4481,
+  "context_net": -17.4249
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.3954,
+  "context_net": -16.5799
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.3954,
+  "context_net": 15.8534
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.3054,
+  "context_net": 3.1826
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.8054,
+  "context_net": -4.713
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.6073,
+  "context_net": -22.6819
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.6073,
+  "context_net": 30.8301
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -39.3813,
+  "context_net": -41.2319
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 39.3813,
+  "context_net": 33.7378
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -3.9041,
+  "context_net": -1.8069
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 3.9041,
+  "context_net": 10.5854
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -17.2502,
+  "context_net": -16.149
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 16.7502,
+  "context_net": 20.8561
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 15.0703,
+  "context_net": 10.5135
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -15.0703,
+  "context_net": -10.2082
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.5984,
+  "context_net": 1.2825
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.5984,
+  "context_net": 3.8724
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.3204,
+  "context_net": -4.9729
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.3204,
+  "context_net": 7.8716
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 3.3922,
+  "context_net": 4.902
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -3.3922,
+  "context_net": 1.0579
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 6.9909,
+  "context_net": 10.468
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -6.9909,
+  "context_net": -7.3565
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0708,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0708,
+  "context_net": 15.287
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -23.5921,
+  "context_net": -23.4059
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 23.5921,
+  "context_net": 23.3204
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -24.0634,
+  "context_net": -24.077
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 24.0634,
+  "context_net": 25.628
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3454,
+  "context_net": 2.8909
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3454,
+  "context_net": -2.8909
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.263,
+  "context_net": 5.5333
+ },
+ {
+  "scenario": "Playoff berth worth $150M",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.263,
+  "context_net": -0.9852
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.3002,
+  "context_net": 74.1394
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3002,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 73.4255,
+  "context_net": 72.8945
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -73.4255,
+  "context_net": -75.0594
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.679,
+  "context_net": 15.8576
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.679,
+  "context_net": -8.3802
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 1.2553,
+  "context_net": -3.0027
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.2553,
+  "context_net": -6.262
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -35.011,
+  "context_net": -35.2873
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 35.011,
+  "context_net": 35.5575
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -0.0581,
+  "context_net": -0.6967
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 0.0581,
+  "context_net": 1.8303
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.662,
+  "context_net": -35.8201
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.662,
+  "context_net": 41.1471
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.3514,
+  "context_net": -28.7399
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.3514,
+  "context_net": 25.897
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 6.3819,
+  "context_net": 15.4154
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -6.3819,
+  "context_net": -11.1809
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.9481,
+  "context_net": 17.0361
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.4481,
+  "context_net": -17.2818
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.3954,
+  "context_net": -14.4191
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.3954,
+  "context_net": 12.9661
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.3054,
+  "context_net": -5.7329
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.8054,
+  "context_net": 4.1722
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.6073,
+  "context_net": -14.5057
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.6073,
+  "context_net": 30.8022
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -39.3813,
+  "context_net": -48.9622
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 39.3813,
+  "context_net": 33.974
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -3.9041,
+  "context_net": 7.0015
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 3.9041,
+  "context_net": 10.5554
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -17.2502,
+  "context_net": -9.6849
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 16.7502,
+  "context_net": 19.5992
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 15.0703,
+  "context_net": 10.8405
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -15.0703,
+  "context_net": -10.23
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.5984,
+  "context_net": -3.6176
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.5984,
+  "context_net": 13.9274
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.3204,
+  "context_net": 0.718
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.3204,
+  "context_net": 5.0795
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 3.3922,
+  "context_net": 10.862
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -3.3922,
+  "context_net": 1.0579
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 6.9909,
+  "context_net": 10.4602
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -6.9909,
+  "context_net": -4.2372
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0708,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0708,
+  "context_net": 11.2978
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -23.5921,
+  "context_net": -23.4914
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 23.5921,
+  "context_net": 23.3204
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -24.0634,
+  "context_net": -22.0471
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 24.0634,
+  "context_net": 25.149
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3454,
+  "context_net": 2.8837
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3454,
+  "context_net": -2.8837
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.263,
+  "context_net": 5.0373
+ },
+ {
+  "scenario": "Playoff berth worth $300M",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.263,
+  "context_net": 4.059
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.3002,
+  "context_net": 104.0871
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3002,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 72.3588,
+  "context_net": 75.9126
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -72.3588,
+  "context_net": -76.3455
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.679,
+  "context_net": -3.5194
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.679,
+  "context_net": 4.2148
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 1.8444,
+  "context_net": -3.1997
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.8444,
+  "context_net": 1.3467
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -35.011,
+  "context_net": -34.7102
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 35.011,
+  "context_net": 34.7642
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -0.4678,
+  "context_net": -2.0261
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 0.4678,
+  "context_net": 2.2528
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.662,
+  "context_net": -40.1122
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.662,
+  "context_net": 41.1776
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -30.6015,
+  "context_net": -32.4016
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 30.6015,
+  "context_net": 31.8331
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 6.3819,
+  "context_net": 15.4154
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -6.3819,
+  "context_net": -14.5685
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.9481,
+  "context_net": 17.0615
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.4481,
+  "context_net": -17.5107
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.3954,
+  "context_net": -17.8764
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.3954,
+  "context_net": 17.5858
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.3054,
+  "context_net": 8.5319
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.8054,
+  "context_net": -10.0441
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.6073,
+  "context_net": -27.5876
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.6073,
+  "context_net": 30.8469
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -37.7161,
+  "context_net": -34.9285
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 37.7161,
+  "context_net": 31.9308
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -4.5166,
+  "context_net": -7.7045
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 4.5166,
+  "context_net": 11.2158
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -17.2502,
+  "context_net": -20.0274
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 16.7502,
+  "context_net": 21.6102
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 15.0703,
+  "context_net": 10.3172
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -15.0703,
+  "context_net": -10.1952
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.5984,
+  "context_net": 4.2225
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.5984,
+  "context_net": -2.1606
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.3204,
+  "context_net": -8.3874
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.3204,
+  "context_net": 9.5469
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 3.3922,
+  "context_net": 1.326
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -3.3922,
+  "context_net": 1.0579
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 7.8314,
+  "context_net": 11.3132
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -7.8314,
+  "context_net": -10.0686
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0708,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0708,
+  "context_net": 17.6806
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -24.1318,
+  "context_net": -23.8944
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 24.1318,
+  "context_net": 23.8602
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -24.9165,
+  "context_net": -26.1482
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 24.9165,
+  "context_net": 26.7686
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3454,
+  "context_net": 2.8953
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3454,
+  "context_net": -2.8953
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.263,
+  "context_net": 5.8309
+ },
+ {
+  "scenario": "Steeper aging after 30",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.263,
+  "context_net": -4.0117
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.3002,
+  "context_net": 104.0871
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3002,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 73.4255,
+  "context_net": 76.9793
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -73.4255,
+  "context_net": -77.4123
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.679,
+  "context_net": -3.5194
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.679,
+  "context_net": 4.2148
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": -0.2851,
+  "context_net": -5.3292
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": 0.2851,
+  "context_net": 3.4763
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -29.2395,
+  "context_net": -28.9387
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 29.2395,
+  "context_net": 28.9927
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": 10.3663,
+  "context_net": 8.808
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": -10.3663,
+  "context_net": -8.5812
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.662,
+  "context_net": -40.1122
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.662,
+  "context_net": 41.1776
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.3514,
+  "context_net": -31.1515
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.3514,
+  "context_net": 30.5829
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 6.3819,
+  "context_net": 15.4154
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -6.3819,
+  "context_net": -14.5685
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.9481,
+  "context_net": 17.0615
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.4481,
+  "context_net": -17.5107
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.3954,
+  "context_net": -17.8764
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.3954,
+  "context_net": 17.5858
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.3054,
+  "context_net": 8.5319
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.8054,
+  "context_net": -10.0441
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.6073,
+  "context_net": -27.5876
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.6073,
+  "context_net": 30.8469
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -39.3813,
+  "context_net": -36.5937
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 39.3813,
+  "context_net": 33.596
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -3.9041,
+  "context_net": -7.0919
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 3.9041,
+  "context_net": 10.6033
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -13.4589,
+  "context_net": -16.236
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 12.9589,
+  "context_net": 17.8189
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 11.4876,
+  "context_net": 6.7345
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -11.4876,
+  "context_net": -6.6124
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.5984,
+  "context_net": 4.2225
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.5984,
+  "context_net": -2.1606
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.3204,
+  "context_net": -8.3874
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.3204,
+  "context_net": 9.5469
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 3.3922,
+  "context_net": 1.326
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -3.3922,
+  "context_net": 1.0579
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 6.9909,
+  "context_net": 10.4726
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -6.9909,
+  "context_net": -9.228
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0708,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0708,
+  "context_net": 17.6806
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -15.0253,
+  "context_net": -14.7878
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 15.0253,
+  "context_net": 14.7536
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -24.0634,
+  "context_net": -25.295
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 24.0634,
+  "context_net": 25.9154
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3454,
+  "context_net": 2.8953
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3454,
+  "context_net": -2.8953
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.263,
+  "context_net": 5.8309
+ },
+ {
+  "scenario": "No aging gains before 27",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.263,
+  "context_net": -4.0117
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.3002,
+  "context_net": 104.0871
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3002,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 71.2283,
+  "context_net": 76.4888
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -71.2283,
+  "context_net": -77.1298
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.679,
+  "context_net": -3.5194
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.679,
+  "context_net": 4.2148
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 1.2553,
+  "context_net": -3.7888
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.2553,
+  "context_net": 1.9358
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -35.011,
+  "context_net": -34.7102
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 35.011,
+  "context_net": 34.7642
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -0.0581,
+  "context_net": -1.6164
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 0.0581,
+  "context_net": 1.8431
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.662,
+  "context_net": -40.1122
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.662,
+  "context_net": 41.1776
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.3514,
+  "context_net": -31.1515
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.3514,
+  "context_net": 30.5829
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 6.3819,
+  "context_net": 15.4154
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -6.3819,
+  "context_net": -14.5685
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.9481,
+  "context_net": 17.0615
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.4481,
+  "context_net": -17.5107
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.3954,
+  "context_net": -17.8764
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.3954,
+  "context_net": 17.5858
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.3054,
+  "context_net": 8.5319
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.8054,
+  "context_net": -10.0441
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.6073,
+  "context_net": -27.5876
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.6073,
+  "context_net": 30.8469
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -39.3813,
+  "context_net": -36.5937
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 39.3813,
+  "context_net": 33.596
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -3.9041,
+  "context_net": -7.0919
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 3.9041,
+  "context_net": 10.6033
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -17.2502,
+  "context_net": -20.0274
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 16.7502,
+  "context_net": 21.6102
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 15.0703,
+  "context_net": 10.3172
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -15.0703,
+  "context_net": -10.1952
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.5984,
+  "context_net": 4.2225
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.5984,
+  "context_net": -2.1606
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.3204,
+  "context_net": -8.3874
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.3204,
+  "context_net": 9.5469
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 3.3922,
+  "context_net": 1.326
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -3.3922,
+  "context_net": 1.0579
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 6.9909,
+  "context_net": 10.4726
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -6.9909,
+  "context_net": -9.228
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0708,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0708,
+  "context_net": 17.6806
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -23.5921,
+  "context_net": -23.3546
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 23.5921,
+  "context_net": 23.3204
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -24.0634,
+  "context_net": -25.295
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 24.0634,
+  "context_net": 25.9154
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3454,
+  "context_net": 2.8953
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3454,
+  "context_net": -2.8953
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.263,
+  "context_net": 5.8309
+ },
+ {
+  "scenario": "Rutschman misses 0 more games",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.263,
+  "context_net": -4.0117
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.3002,
+  "context_net": 104.0871
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3002,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 76.2988,
+  "context_net": 77.6206
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -76.2988,
+  "context_net": -77.7817
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.679,
+  "context_net": -3.5194
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.679,
+  "context_net": 4.2148
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 1.2553,
+  "context_net": -3.7888
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.2553,
+  "context_net": 1.9358
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -35.011,
+  "context_net": -34.7102
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 35.011,
+  "context_net": 34.7642
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -0.0581,
+  "context_net": -1.6164
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 0.0581,
+  "context_net": 1.8431
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.662,
+  "context_net": -40.1122
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.662,
+  "context_net": 41.1776
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.3514,
+  "context_net": -31.1515
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.3514,
+  "context_net": 30.5829
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 6.3819,
+  "context_net": 15.4154
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -6.3819,
+  "context_net": -14.5685
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.9481,
+  "context_net": 17.0615
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.4481,
+  "context_net": -17.5107
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.3954,
+  "context_net": -17.8764
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.3954,
+  "context_net": 17.5858
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.3054,
+  "context_net": 8.5319
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.8054,
+  "context_net": -10.0441
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.6073,
+  "context_net": -27.5876
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.6073,
+  "context_net": 30.8469
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -39.3813,
+  "context_net": -36.5937
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 39.3813,
+  "context_net": 33.596
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -3.9041,
+  "context_net": -7.0919
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 3.9041,
+  "context_net": 10.6033
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -17.2502,
+  "context_net": -20.0274
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 16.7502,
+  "context_net": 21.6102
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 15.0703,
+  "context_net": 10.3172
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -15.0703,
+  "context_net": -10.1952
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.5984,
+  "context_net": 4.2225
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.5984,
+  "context_net": -2.1606
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.3204,
+  "context_net": -8.3874
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.3204,
+  "context_net": 9.5469
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 3.3922,
+  "context_net": 1.326
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -3.3922,
+  "context_net": 1.0579
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 6.9909,
+  "context_net": 10.4726
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -6.9909,
+  "context_net": -9.228
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0708,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0708,
+  "context_net": 17.6806
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -23.5921,
+  "context_net": -23.3546
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 23.5921,
+  "context_net": 23.3204
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -24.0634,
+  "context_net": -25.295
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 24.0634,
+  "context_net": 25.9154
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3454,
+  "context_net": 2.8953
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3454,
+  "context_net": -2.8953
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.263,
+  "context_net": 5.8309
+ },
+ {
+  "scenario": "Rutschman misses 30 more games",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.263,
+  "context_net": -4.0117
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.3002,
+  "context_net": 104.0871
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3002,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 75.1169,
+  "context_net": 78.6707
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -75.1169,
+  "context_net": -79.1037
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.679,
+  "context_net": -3.5194
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.679,
+  "context_net": 4.2148
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 1.2553,
+  "context_net": -3.7888
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.2553,
+  "context_net": 1.9358
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -35.011,
+  "context_net": -34.7102
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 35.011,
+  "context_net": 34.7642
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -0.0581,
+  "context_net": -1.6164
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 0.0581,
+  "context_net": 1.8431
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.662,
+  "context_net": -40.1122
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.662,
+  "context_net": 41.1776
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.3514,
+  "context_net": -31.1515
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.3514,
+  "context_net": 30.5829
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 6.3819,
+  "context_net": 15.4154
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -6.3819,
+  "context_net": -14.5685
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.9481,
+  "context_net": 17.0615
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.4481,
+  "context_net": -17.5107
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.3954,
+  "context_net": -17.8764
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.3954,
+  "context_net": 17.5858
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.3054,
+  "context_net": 8.5319
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.8054,
+  "context_net": -10.0441
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.6073,
+  "context_net": -27.5876
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.6073,
+  "context_net": 30.8469
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -39.3813,
+  "context_net": -36.5937
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 39.3813,
+  "context_net": 33.596
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -3.9041,
+  "context_net": -7.0919
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 3.9041,
+  "context_net": 10.6033
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -17.2502,
+  "context_net": -20.0274
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 16.7502,
+  "context_net": 21.6102
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 15.0703,
+  "context_net": 10.3172
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -15.0703,
+  "context_net": -10.1952
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.5984,
+  "context_net": 4.2225
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.5984,
+  "context_net": -2.1606
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.3204,
+  "context_net": -8.3874
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.3204,
+  "context_net": 9.5469
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 3.3922,
+  "context_net": 1.326
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -3.3922,
+  "context_net": 1.0579
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 6.9909,
+  "context_net": 10.4726
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -6.9909,
+  "context_net": -9.228
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0708,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0708,
+  "context_net": 17.6806
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -23.5921,
+  "context_net": -23.3546
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 23.5921,
+  "context_net": 23.3204
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -24.0634,
+  "context_net": -25.295
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 24.0634,
+  "context_net": 25.9154
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3454,
+  "context_net": 2.8953
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3454,
+  "context_net": -2.8953
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.263,
+  "context_net": 5.8309
+ },
+ {
+  "scenario": "Rutschman 2027 salary $14M",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.263,
+  "context_net": -4.0117
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.3002,
+  "context_net": 104.0871
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3002,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 45.0299,
+  "context_net": 51.392
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -45.0299,
+  "context_net": -52.1671
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.679,
+  "context_net": -3.5194
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.679,
+  "context_net": 4.2148
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 1.2553,
+  "context_net": -3.7888
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.2553,
+  "context_net": 1.9358
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -35.011,
+  "context_net": -34.7102
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 35.011,
+  "context_net": 34.7642
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -0.0581,
+  "context_net": -1.6164
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 0.0581,
+  "context_net": 1.8431
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.662,
+  "context_net": -40.1122
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.662,
+  "context_net": 41.1776
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.3514,
+  "context_net": -31.1515
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.3514,
+  "context_net": 30.5829
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 6.3819,
+  "context_net": 15.4154
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -6.3819,
+  "context_net": -14.5685
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.9481,
+  "context_net": 17.0615
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.4481,
+  "context_net": -17.5107
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.3954,
+  "context_net": -17.8764
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.3954,
+  "context_net": 17.5858
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.3054,
+  "context_net": 8.5319
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.8054,
+  "context_net": -10.0441
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.6073,
+  "context_net": -27.5876
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.6073,
+  "context_net": 30.8469
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -39.3813,
+  "context_net": -36.5937
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 39.3813,
+  "context_net": 33.596
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -3.9041,
+  "context_net": -7.0919
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 3.9041,
+  "context_net": 10.6033
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -17.2502,
+  "context_net": -20.0274
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 16.7502,
+  "context_net": 21.6102
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 15.0703,
+  "context_net": 10.3172
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -15.0703,
+  "context_net": -10.1952
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.5984,
+  "context_net": 4.2225
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.5984,
+  "context_net": -2.1606
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.3204,
+  "context_net": -8.3874
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.3204,
+  "context_net": 9.5469
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 3.3922,
+  "context_net": 1.326
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -3.3922,
+  "context_net": 1.0579
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 6.9909,
+  "context_net": 10.4726
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -6.9909,
+  "context_net": -9.228
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0708,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0708,
+  "context_net": 17.6806
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -23.5921,
+  "context_net": -23.3546
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 23.5921,
+  "context_net": 23.3204
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -24.0634,
+  "context_net": -25.295
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 24.0634,
+  "context_net": 25.9154
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3454,
+  "context_net": 2.8953
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3454,
+  "context_net": -2.8953
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.263,
+  "context_net": 5.8309
+ },
+ {
+  "scenario": "Narváez valued at zero",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.263,
+  "context_net": -4.0117
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 87.3002,
+  "context_net": 95.0871
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3002,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 73.4255,
+  "context_net": 76.9793
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -73.4255,
+  "context_net": -77.4123
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.679,
+  "context_net": -3.5194
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.679,
+  "context_net": 4.2148
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 1.2553,
+  "context_net": -3.7888
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.2553,
+  "context_net": 1.9358
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -35.011,
+  "context_net": -34.7102
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 35.011,
+  "context_net": 34.7642
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -0.0581,
+  "context_net": -1.6164
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 0.0581,
+  "context_net": 1.8431
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.662,
+  "context_net": -40.1122
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.662,
+  "context_net": 41.1776
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.3514,
+  "context_net": -31.1515
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.3514,
+  "context_net": 30.5829
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 6.3819,
+  "context_net": 15.4154
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -6.3819,
+  "context_net": -14.5685
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.9481,
+  "context_net": 17.0615
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.4481,
+  "context_net": -17.5107
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.3954,
+  "context_net": -17.8764
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.3954,
+  "context_net": 17.5858
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.3054,
+  "context_net": 8.5319
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.8054,
+  "context_net": -10.0441
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.6073,
+  "context_net": -27.5876
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.6073,
+  "context_net": 30.8469
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -39.3813,
+  "context_net": -36.5937
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 39.3813,
+  "context_net": 33.596
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -3.9041,
+  "context_net": -7.0919
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 3.9041,
+  "context_net": 10.6033
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -17.2502,
+  "context_net": -20.0274
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 16.7502,
+  "context_net": 21.6102
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 15.0703,
+  "context_net": 10.3172
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -15.0703,
+  "context_net": -10.1952
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.5984,
+  "context_net": 4.2225
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.5984,
+  "context_net": -2.1606
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.3204,
+  "context_net": -8.3874
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.3204,
+  "context_net": 9.5469
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 3.3922,
+  "context_net": 1.326
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -3.3922,
+  "context_net": 1.0579
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 6.9909,
+  "context_net": 10.4726
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -6.9909,
+  "context_net": -9.228
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0708,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0708,
+  "context_net": 17.6806
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -23.5921,
+  "context_net": -23.3546
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 23.5921,
+  "context_net": 23.3204
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -24.0634,
+  "context_net": -25.295
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 24.0634,
+  "context_net": 25.9154
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3454,
+  "context_net": 2.8953
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3454,
+  "context_net": -2.8953
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.263,
+  "context_net": 5.8309
+ },
+ {
+  "scenario": "Detroit QO pick worth $15M",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.263,
+  "context_net": -4.0117
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T01",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 96.3002,
+  "context_net": 103.9644
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T01",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": -102.3002,
+  "context_net": -117.5741
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T02",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": 73.4255,
+  "context_net": 75.5455
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T02",
+  "team": "BOS",
+  "role": "buyer",
+  "market_net": -73.4255,
+  "context_net": -77.2203
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T03",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 0.679,
+  "context_net": -3.6647
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T03",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.679,
+  "context_net": 7.2183
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T04",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 1.2553,
+  "context_net": -3.7888
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T04",
+  "team": "WSH",
+  "role": "seller",
+  "market_net": -1.2553,
+  "context_net": 3.9011
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T05",
+  "team": "BOS",
+  "role": "swap",
+  "market_net": -35.011,
+  "context_net": -34.6418
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T05",
+  "team": "WSH",
+  "role": "swap",
+  "market_net": 35.011,
+  "context_net": 34.5731
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T06",
+  "team": "BOS",
+  "role": "seller",
+  "market_net": -0.0581,
+  "context_net": -1.5413
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T06",
+  "team": "SF",
+  "role": "buyer",
+  "market_net": 0.0581,
+  "context_net": 1.8431
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T07",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -32.662,
+  "context_net": -39.8306
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T07",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 32.662,
+  "context_net": 41.1776
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T08",
+  "team": "CWS",
+  "role": "buyer",
+  "market_net": -29.3514,
+  "context_net": -30.4906
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T08",
+  "team": "SEA",
+  "role": "seller",
+  "market_net": 29.3514,
+  "context_net": 30.5829
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T09",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 6.3819,
+  "context_net": 15.4154
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T09",
+  "team": "TOR",
+  "role": "buyer",
+  "market_net": -6.3819,
+  "context_net": -14.5685
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T10",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 9.9481,
+  "context_net": 17.0615
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T10",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": -10.4481,
+  "context_net": -16.5699
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T11",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -10.3954,
+  "context_net": -17.4144
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T11",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 10.3954,
+  "context_net": 17.5858
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T12",
+  "team": "DET",
+  "role": "seller",
+  "market_net": 5.3054,
+  "context_net": 8.7139
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T12",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -6.8054,
+  "context_net": -10.1472
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T13",
+  "team": "SD",
+  "role": "buyer",
+  "market_net": -24.6073,
+  "context_net": -27.6824
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T13",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 24.6073,
+  "context_net": 30.8469
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T14",
+  "team": "MIA",
+  "role": "seller",
+  "market_net": -39.3813,
+  "context_net": -36.5937
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T14",
+  "team": "TB",
+  "role": "buyer",
+  "market_net": 39.3813,
+  "context_net": 34.3257
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T15",
+  "team": "PHI",
+  "role": "buyer",
+  "market_net": -3.9041,
+  "context_net": -7.0919
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T15",
+  "team": "SF",
+  "role": "seller",
+  "market_net": 3.9041,
+  "context_net": 10.6033
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T16",
+  "team": "HOU",
+  "role": "buyer",
+  "market_net": -17.2502,
+  "context_net": -20.0274
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T16",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 16.7502,
+  "context_net": 21.6102
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T17",
+  "team": "NYY",
+  "role": "buyer",
+  "market_net": 15.0703,
+  "context_net": 10.3172
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T17",
+  "team": "SF",
+  "role": "seller",
+  "market_net": -15.0703,
+  "context_net": -10.1952
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T18",
+  "team": "BAL",
+  "role": "seller",
+  "market_net": -2.5984,
+  "context_net": 1.4706
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T18",
+  "team": "SEA",
+  "role": "buyer",
+  "market_net": 2.5984,
+  "context_net": -2.1606
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T19",
+  "team": "ARI",
+  "role": "buyer",
+  "market_net": -6.3204,
+  "context_net": -8.3874
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T19",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 6.3204,
+  "context_net": 9.5469
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T20",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": 3.3922,
+  "context_net": 1.2545
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T20",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": -3.3922,
+  "context_net": 1.0579
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T21",
+  "team": "NYM",
+  "role": "seller",
+  "market_net": 6.9909,
+  "context_net": 10.4726
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T21",
+  "team": "PIT",
+  "role": "buyer",
+  "market_net": -6.9909,
+  "context_net": -9.228
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T22",
+  "team": "MIL",
+  "role": "buyer",
+  "market_net": -13.0708,
+  "context_net": -19.2763
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T22",
+  "team": "STL",
+  "role": "seller",
+  "market_net": 13.0708,
+  "context_net": 17.6806
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T23",
+  "team": "CHC",
+  "role": "buyer",
+  "market_net": -23.5921,
+  "context_net": -23.3636
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T23",
+  "team": "LAA",
+  "role": "seller",
+  "market_net": 23.5921,
+  "context_net": 23.3204
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T24",
+  "team": "MIN",
+  "role": "buyer",
+  "market_net": -24.0634,
+  "context_net": -25.295
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T24",
+  "team": "TOR",
+  "role": "seller",
+  "market_net": 24.0634,
+  "context_net": 25.9154
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T25",
+  "team": "KC",
+  "role": "seller",
+  "market_net": -0.3454,
+  "context_net": 2.8953
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T25",
+  "team": "LAD",
+  "role": "buyer",
+  "market_net": 0.3454,
+  "context_net": -2.8981
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T26",
+  "team": "CIN",
+  "role": "seller",
+  "market_net": 2.263,
+  "context_net": 5.8309
+ },
+ {
+  "scenario": "Playoff odds calibrated to ZiPS",
+  "trade_id": "T26",
+  "team": "CLE",
+  "role": "buyer",
+  "market_net": -2.263,
+  "context_net": -4.0722
+ }
+]
