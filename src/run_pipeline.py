@@ -7,7 +7,7 @@ Usage (from the repository root):
 
 Stages
   1. verify   - every traded player is matched to MLB's official transaction record
-  2. ex ante  - value assets and score every trade side (2026 shortlist + 25 historical)
+  2. ex ante  - value assets and score every trade side (26 trades from 2026 + 25 historical)
   3. ex post  - realized value of historical trades (and a separate 2026 retrospective)
   4. backtest - rank/sign agreement, bias checks, prospect-tier calibration (LOO)
   5. analogs  - nearest historical deadline trades for each 2026 trade (+ stability)
@@ -126,7 +126,7 @@ def main(fast: bool = False, refresh: bool = False):
     n_bad = int((ver.status == "NOT FOUND").sum())
     log(f"    verified {int((ver.status == 'verified').sum())} assets; not found: {n_bad}")
 
-    log("2/7 ex ante valuation (2026 shortlist)")
+    log("2/7 ex ante valuation (2026 trades)")
     v26 = value_assets(as26, tr26)
     e26 = evaluate_trades(as26, tr26, v26, n_sim=C.SIM_N)
     e26["verdict"] = e26.apply(verdict, axis=1)
@@ -279,7 +279,7 @@ def main(fast: bool = False, refresh: bool = False):
     db = db.rename(columns={"market_net": "ex_ante", "real_net": "ex_post"})
     fin_analogs = set(top[top.target.isin(["T01", "T02"])].analog)
     FG.dumbbell(db, fin_analogs)
-    FG.playoff_context(e26, {"BOS", "DET", "WSH", "LAD", "BAL"})
+    FG.playoff_context(e26, {"BOS", "DET", "LAD", "BAL", "CWS"})
     log(f"done in {time.time() - t0:.0f}s")
 
 

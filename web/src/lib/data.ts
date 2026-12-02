@@ -43,6 +43,6 @@ export const contextFor = (trade: string, team: string) =>
 
 /** The two decisions the lab singles out (see the overview page for the reasoning). */
 export const FEATURED = {
-  agree: { trade: "T01", team: "DET" },
-  disagree: { trade: "T02", team: "BOS" },
+  favorable: { trade: "T01", team: "DET" },
+  unfavorable: { trade: "T02", team: "BOS" },
 };

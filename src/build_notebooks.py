@@ -40,7 +40,7 @@ def nb_overview():
            "cell is explicitly labelled **retrospective**. Sources and cutoff rules: "
            "`data/README.md`."),
         code(SETUP),
-        md("## 1. The shortlist (18 trades) and verification against MLB's transaction records"),
+        md("## 1. The 26 trades and verification against MLB's transaction records"),
         code("trades = pd.read_csv(ROOT/'data/manual/trades_2026.csv')\n"
              "ver = pd.read_csv(T/'verification.csv')\n"
              "print(ver.groupby(['set','status']).size())\n"
@@ -56,7 +56,7 @@ def nb_overview():
              "ctx['zips_playoff_before'] = ctx.team.map(zips.playoff_before / 100)\n"
              "ctx.sort_values('p_playoffs', ascending=False)"),
         md("Note the large gaps for Washington, Baltimore and the White Sox: a standings-only "
-           "model cannot see roster projections. For the two finalists (Detroit, Boston) the "
+           "model cannot see roster projections. For the two featured clubs (Detroit, Boston) the "
            "two sources agree within about five points. The sensitivity analysis re-runs the "
            "context with leverage calibrated to ZiPS."),
         md("## 3. Underlying indicators before the trade (Statcast, pitches before the trade date)"),
@@ -115,9 +115,9 @@ def nb_backtest():
     return cells
 
 
-def nb_finalists():
+def nb_case_studies():
     cells = [
-        md("# 03 - Finalists: Detroit sells Skubal; Boston buys Rutschman\n\n"
+        md("# 03 - Case studies: Detroit sells Skubal; Boston buys Rutschman\n\n"
            "Analogs, contemporaneous projections, sensitivity, and a separated retrospective."),
         code(SETUP),
         md("## 1. Trade-side values"),
@@ -159,4 +159,4 @@ def build(name, cells):
 if __name__ == "__main__":
     build("01_deadline_2026_overview.ipynb", nb_overview())
     build("02_historical_backtest.ipynb", nb_backtest())
-    build("03_finalists_analogs_sensitivity.ipynb", nb_finalists())
+    build("03_case_studies_analogs_sensitivity.ipynb", nb_case_studies())

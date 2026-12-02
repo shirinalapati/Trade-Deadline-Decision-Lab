@@ -1,4 +1,4 @@
-## Shortlist
+## All 26 trades (both sides)
 
 | Trade | Club (role) | Record | Sim. playoff odds | ZiPS odds (before) | ROS WAR in/out | Market net $M (unfav, central, fav) | Context net $M | Verdict |
 |---|---|---|---|---|---|---|---|---|
@@ -87,7 +87,7 @@
 | H25 2023 Michael Lorenzen (DET→PHI) | 66% | -13 | -10 | -0.1 / 0.8 | yes | sign-and-flip |
 
 
-## Finalist analogs
+## Featured-trade analogs
 
 | 2026 trade | Analog | Distance | Stability | Largest difference | Buyer net ex ante $M | Buyer net ex post $M | Seller net ex post $M |
 |---|---|---|---|---|---|---|---|

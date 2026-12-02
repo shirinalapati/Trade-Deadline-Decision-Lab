@@ -30,7 +30,7 @@ def md_table(df: pd.DataFrame) -> str:
     return "\n".join(out)
 
 
-def shortlist() -> str:
+def trades_table() -> str:
     ev = pd.read_csv(T / "trade_sides_2026.csv")
     tr = pd.read_csv(M / "trades_2026.csv").set_index("trade_id")
     zips = pd.read_csv(M / "zips_deadline_2026.csv").set_index("team")
@@ -144,8 +144,8 @@ def retrospective_table() -> str:
 
 if __name__ == "__main__":
     bt = json.loads((T / "backtest_summary.json").read_text())
-    parts = ["## Shortlist\n", shortlist(), "\n\n## Historical sample\n", hist_table(),
-             "\n\n## Finalist analogs\n", analog_table(), "\n\n## All analogs\n", all_analogs(),
+    parts = ["## All 26 trades (both sides)\n", trades_table(), "\n\n## Historical sample\n", hist_table(),
+             "\n\n## Featured-trade analogs\n", analog_table(), "\n\n## All analogs\n", all_analogs(),
              "\n\n## Sensitivity\n", sensitivity_table(), "\n\n## Tier calibration\n",
              calibration_table(), "\n\n## Retrospective\n", retrospective_table(),
              "\n\n## Backtest summary\n```\n" + json.dumps(bt, indent=1) + "\n```\n"]

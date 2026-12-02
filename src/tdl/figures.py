@@ -120,7 +120,7 @@ def dumbbell(df: pd.DataFrame, highlight: set[str], name: str = "fig2_analogs_du
     ax.grid(axis="y", visible=False)
     ax.set_xlabel("Net value to the acquiring club ($M surplus; >0 = acquirer came out ahead)")
     ax.set_title(title, pad=22)
-    ax.text(0, 1.01, "Blue rows: the nearest historical analogs to the two finalist trades "
+    ax.text(0, 1.01, "Blue rows: the nearest historical analogs to the two featured trades "
             "(Detroit-Skubal, Boston-Rutschman).", transform=ax.transAxes, fontsize=8.5,
             color=INK_2)
     from matplotlib.lines import Line2D
@@ -178,13 +178,16 @@ def playoff_context(ev: pd.DataFrame, highlight: set[str], name: str = "fig4_pla
     ax.scatter(base.p_playoffs, base.lev, s=40, color=MUTED, edgecolor=SURFACE,
                linewidth=1.5, zorder=3)
     out = base[base.p_playoffs < 0.01]
-    for _, r in base[base.p_playoffs >= 0.01].iterrows():
+    placed: list[tuple[float, float]] = []  # label anchors already used (data coords)
+    for _, r in base[base.p_playoffs >= 0.01].sort_values("p_playoffs").iterrows():
         near_hl = any(abs(r.p_playoffs - h.p_playoffs) < 0.07 and abs(r.lev - h.lev) < 0.8
                       for _, h in d[d.team.isin(highlight)].iterrows())
         if near_hl:
             continue
-        ax.annotate(r.team, (r.p_playoffs, r.lev), xytext=(4, 3),
+        clash = any(abs(r.p_playoffs - x) < 0.06 and abs(r.lev - y) < 0.6 for x, y in placed)
+        ax.annotate(r.team, (r.p_playoffs, r.lev), xytext=(4, -10) if clash else (4, 3),
                     textcoords="offset points", fontsize=7.5, color=INK_2)
+        placed.append((r.p_playoffs, r.lev))
     if len(out):
         ax.annotate("Out of the race: " + ", ".join(sorted(out.team)), (0.0, 0.0),
                     xytext=(8, 10), textcoords="offset points", fontsize=7.5, color=INK_2)

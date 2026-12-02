@@ -25,7 +25,7 @@ function FeaturedCard({ s, label }: { s: SideValue; label: string }) {
         {s.role === "seller" ? `to the ${teamName(counter)}` : `from the ${teamName(counter)}`} · {t.type}
       </div>
       <div className="grid g3">
-        <Stat label="Context-adjusted net" value={<span className={s.context.central >= 0 ? "pos" : "neg"}>{money(s.context.central)}</span>} sub={`range ${money(s.context.unfav)} to ${money(s.context.fav)}`} />
+        <Stat label="Context-adjusted net" value={<span className={s.context.central >= 0 ? "pos" : "neg"}>{money(s.context.central)}</span>} sub={`case range ${money(s.context.unfav)} to ${money(s.context.fav)}`} />
         <Stat label="Playoff odds on deadline day" value={pct(s.pPlayoffs)} sub={`one win = ${num(s.leverage * 100, 1)} pts`} />
         <Stat label="Break-even berth value" value={s.breakeven && s.breakeven > 0 ? moneyPlain(s.breakeven, 0) : "none"} sub={`assumed ${moneyPlain(a.berth, 0)}`} />
       </div>
@@ -40,8 +40,8 @@ function FeaturedCard({ s, label }: { s: SideValue; label: string }) {
 export default function Overview() {
   const { result, a, isDefault } = useAssumptions();
   const side = (trade: string, team: string) => result.sides.find((s) => s.trade === trade && s.team === team)!;
-  const agree = side(FEATURED.agree.trade, FEATURED.agree.team);
-  const disagree = side(FEATURED.disagree.trade, FEATURED.disagree.team);
+  const favorable = side(FEATURED.favorable.trade, FEATURED.favorable.team);
+  const unfavorable = side(FEATURED.unfavorable.trade, FEATURED.unfavorable.team);
   const buyers = result.sides.filter((s) => s.team === tradeById(s.trade)!.acquirer);
   const clubsN = new Set(result.sides.map((s) => s.team)).size;
   const robustFav = result.sides.filter((s) => s.verdict === "robustly favorable").length;
@@ -51,7 +51,7 @@ export default function Overview() {
     const t = tradeById(s.trade)!;
     const d = s.rosIn - s.rosOut;
     const cost = -s.nonRos;
-    const hl = s.trade === FEATURED.disagree.trade ? "accent" : "muted";
+    const hl = s.trade === FEATURED.unfavorable.trade ? "accent" : "muted";
     return {
       id: s.trade, x: d, y: cost, color: hl as "accent" | "muted",
       label: `${s.team} · ${t.headline.split(" ").slice(-1)[0]}`,
@@ -118,8 +118,8 @@ export default function Overview() {
 
       <Section kicker="the two clearest calls" title="One sale that held up under every assumption, one purchase that never did">
         <div className="grid g2">
-          <FeaturedCard s={agree} label="strongest agree" />
-          <FeaturedCard s={disagree} label="strongest disagree" />
+          <FeaturedCard s={favorable} label="clearest favorable call" />
+          <FeaturedCard s={unfavorable} label="clearest unfavorable call" />
         </div>
         <p className="muted small" style={{ marginTop: 12 }}>
           The two verdicts mirror each other: a rest-of-season win is worth most to a club on the playoff bubble and

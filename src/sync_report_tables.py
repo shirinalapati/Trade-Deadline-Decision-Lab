@@ -29,8 +29,8 @@ def swap(text: str, new_table: str) -> tuple[str, bool]:
 
 def main():
     text = REPORT.read_text()
-    tables = {"shortlist": RT.shortlist(), "historical": RT.hist_table(),
-              "finalist analogs": RT.analog_table(),
+    tables = {"all trades": RT.trades_table(), "historical": RT.hist_table(),
+              "featured analogs": RT.analog_table(),
               "all analogs": RT.all_analogs(), "sensitivity": RT.sensitivity_table(),
               "calibration": RT.calibration_table(), "retrospective": RT.retrospective_table()}
     for name, tbl in tables.items():
